@@ -736,7 +736,7 @@ void Task_BattleUIBounceLastBallIcon(u8 taskId)
         if (sprite->sLBI_Moving) return;
         tLBI_Y2 = sprite->sLBI_Y2;
         DestroyLastUsedBallGfx(sprite);
-        // fallthrough
+        [[fallthrough]];
     case LBI_STATE_CREATE:
         gBattleStruct->ballSpriteIds[0] = AddItemIconSprite(102, 102, gBallToDisplay);
         sprite = &gSprites[gBattleStruct->ballSpriteIds[0]];
@@ -744,7 +744,7 @@ void Task_BattleUIBounceLastBallIcon(u8 taskId)
         sprite->sLBI_Y2 = tLBI_Y2;
         sprite->y2 = tLBI_Y2 - 2; // bounced up
         sprite->callback = SpriteCallbackDummy;
-        // fallthrough
+        [[fallthrough]];
     case LBI_STATE_BOUNCE_DOWN:
         if (sprite->sLBI_Moving) return;
         sprite->sLBI_Bounce = FALSE;
@@ -945,7 +945,7 @@ static void Task_BattleUIHandleAbilityPopUp(u8 taskId)
         PlaySE(SE_M_HARDEN);
         BeginNormalPaletteFade(1 << (16 + sprite1->oam.paletteNum), 0, 0, 16, RGB_WHITE);
         tAPU_State = APU_STATE_FADE;
-        // fallthrough
+        [[fallthrough]];
     }
     case APU_STATE_FADE:
     {
@@ -1531,7 +1531,7 @@ static void BattleUI_PrintSafariBallText(u32 spriteId)
     s16 data1 = sprite1->data[1], data2 = sprite2->data[1];
     sprite1->data[1] = sprite1->oam.affineParam, sprite2->data[1] = SPRITE_NONE;
 
-    CopyItemNameHandlePlural(ITEM_SAFARI_BALL, gDisplayedStringBattle, gNumSafariBalls);
+    CopyItemNameHandlePlural(ITEM_SAFARI_BALL, gDisplayedStringBattle, GetSafariBallCount());
     BattleUI_AddSpriteTextPrinter(spriteId, FONT_OUTLINED_NARROW, TILE_TO_PIXELS(2), 0, BUI_TXTCLR_HBOX_SAFARI, gDisplayedStringBattle);
 
     sprite1->data[1] = data1, sprite2->data[1] = data2;
@@ -1546,7 +1546,7 @@ static void BattleUI_PrintNumOfSafariBallsText(u32 spriteId)
     s16 data1 = sprite1->data[1], data2 = sprite2->data[1];
     sprite1->data[1] = spriteId2, sprite2->data[1] = SPRITE_NONE;
 
-    ConvertIntToDecimalStringN(gDisplayedStringBattle, gNumSafariBalls, STR_CONV_MODE_RIGHT_ALIGN, 2);
+    ConvertIntToDecimalStringN(gDisplayedStringBattle, GetSafariBallCount(), STR_CONV_MODE_RIGHT_ALIGN, 2);
     u32 x = GetStringRightAlignXOffset(FONT_OUTLINED, gDisplayedStringBattle, TILE_TO_PIXELS(2));
 
     BattleUI_AddSpriteTextPrinter(spriteId2, FONT_OUTLINED,

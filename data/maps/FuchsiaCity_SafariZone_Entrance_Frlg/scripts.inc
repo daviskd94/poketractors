@@ -11,257 +11,257 @@ FuchsiaCity_SafariZone_Entrance_Frlg_MapScripts::
 # 6 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 FuchsiaCity_SafariZone_Entrance_OnFrame::
 # 7 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	map_script_2 VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 1, FuchsiaCity_SafariZone_Entrance_EventScript_ExitWarpIn
+	map_script_2 VAR_SAFARI_WARP_STATE, SAFARI_WARP_MANUAL_EXIT, FuchsiaCity_SafariZone_Entrance_EventScript_ExitEarly
 # 8 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	map_script_2 VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 2, FuchsiaCity_SafariZone_Entrance_EventScript_ExitEarly
+	map_script_2 VAR_SAFARI_WARP_STATE, SAFARI_WARP_NO_BALLS, FuchsiaCity_SafariZone_Entrance_EventScript_ExitWarpIn
 # 9 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	map_script_2 VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 3, FuchsiaCity_SafariZone_Entrance_EventScript_ExitWalkIn
+	map_script_2 VAR_SAFARI_WARP_STATE, SAFARI_WARP_NO_STEPS, FuchsiaCity_SafariZone_Entrance_EventScript_ExitWarpIn
 # 10 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	.2byte 0
+	map_script_2 VAR_SAFARI_WARP_STATE, SAFARI_WARP_NO_BALLS_MID_BATTLE, FuchsiaCity_SafariZone_Entrance_EventScript_ExitWalkIn
 # 11 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-
+	map_script_2 VAR_SAFARI_WARP_STATE, SAFARI_WARP_RETIRING, FuchsiaCity_SafariZone_Entrance_EventScript_ExitWarpIn
 # 12 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-@ When player runs out of balls mid-battle
+	map_script_2 VAR_SAFARI_WARP_STATE, SAFARI_WARP_WHITEOUT, FuchsiaCity_SafariZone_Entrance_EventScript_ExitWarpIn
 # 13 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_EventScript_ExitWalkIn::
+	.2byte 0
 # 14 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	lockall
+
 # 15 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
+@ When player runs out of balls mid-battle
 # 16 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_ApproachCounter
+FuchsiaCity_SafariZone_Entrance_EventScript_ExitWalkIn::
 # 17 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	waitmovement 0
+	lockall
 # 18 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Entrance_Text_CatchFairShareComeAgain
+	textcolor NPC_TEXT_COLOR_MALE
 # 19 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	closemessage
+	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_ApproachCounter
 # 20 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_Exit2
+	waitmovement 0
 # 21 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	waitmovement 0
-# 22 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	special ExitSafariMode
-# 23 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	setvar VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 0
-# 24 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	releaseall
-# 25 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	end
-# 26 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-
-# 27 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-@ When player runs of out balls after catching a pokemon, or runs out of steps
-# 28 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_EventScript_ExitWarpIn::
-# 29 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	lockall
-# 30 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
-# 31 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	msgbox FuchsiaCity_SafariZone_Entrance_Text_CatchFairShareComeAgain
-# 32 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 22 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	closemessage
-# 33 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_Exit
-# 34 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 23 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_Exit2
+# 24 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	waitmovement 0
-# 35 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	special ExitSafariMode
-# 36 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	setvar VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 0
-# 37 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 25 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	setvar VAR_SAFARI_WARP_STATE, 0
+# 26 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	releaseall
-# 38 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 27 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	end
-# 39 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 28 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 
-# 40 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-@ When player re-enters the entrance building with balls/steps remaining
-# 41 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_EventScript_ExitEarly::
-# 42 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 29 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+@ When player runs of out balls after catching a pokemon, or runs out of steps
+# 30 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+FuchsiaCity_SafariZone_Entrance_EventScript_ExitWarpIn::
+# 31 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	lockall
-# 43 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 32 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
-# 44 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Entrance_Text_GoingToLeaveSafariZoneEarly, MSGBOX_YESNO
-# 45 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, FuchsiaCity_SafariZone_Entrance_EventScript_ReturnToSafariZone
-# 46 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Entrance_Text_PleaseReturnSafariBalls
-# 47 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 33 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_CatchFairShareComeAgain
+# 34 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	closemessage
-# 48 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 35 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_Exit
-# 49 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 36 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	waitmovement 0
-# 50 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	special ExitSafariMode
-# 51 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	setvar VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 0
-# 52 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 37 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	setvar VAR_SAFARI_WARP_STATE, 0
+# 38 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	releaseall
-# 53 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 39 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	end
-# 54 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 40 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 
-# 55 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_EventScript_ReturnToSafariZone::
-# 56 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Entrance_Text_GoodLuck
-# 57 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 41 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+@ When player re-enters the entrance building with balls/steps remaining
+# 42 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+FuchsiaCity_SafariZone_Entrance_EventScript_ExitEarly::
+# 43 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	lockall
+# 44 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 45 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_GoingToLeaveSafariZoneEarly, MSGBOX_YESNO
+# 46 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	goto_if_eq VAR_RESULT, NO, FuchsiaCity_SafariZone_Entrance_EventScript_ReturnToSafariZone
+# 47 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_PleaseReturnSafariBalls
+# 48 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	closemessage
-# 58 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_ReEnter
-# 59 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 49 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_Exit
+# 50 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	waitmovement 0
-# 60 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	warp MAP_SAFARI_ZONE_CENTER, 26, 30
-# 61 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	waitstate
-# 62 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 51 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	safari_exitnowarp
+# 52 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	setvar VAR_SAFARI_WARP_STATE, 0
+# 53 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	releaseall
+# 54 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	end
-# 63 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 55 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 
+# 56 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+FuchsiaCity_SafariZone_Entrance_EventScript_ReturnToSafariZone::
+# 57 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_GoodLuck
+# 58 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	closemessage
+# 59 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_ReEnter
+# 60 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	waitmovement 0
+# 61 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	warp MAP_SAFARI_ZONE_CENTER, 26, 30
+# 62 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	waitstate
+# 63 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	end
 # 64 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_Movement_Exit::
+
 # 65 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	walk_down
+FuchsiaCity_SafariZone_Entrance_Movement_Exit::
 # 66 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	walk_down
 # 67 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	step_end
-# 68 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-
-# 69 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_Movement_ReEnter::
-# 70 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	walk_up
-# 71 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	step_end
-# 72 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-
-# 73 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_Movement_Exit2::
-# 74 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	walk_down
+# 68 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	step_end
+# 69 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+
+# 70 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+FuchsiaCity_SafariZone_Entrance_Movement_ReEnter::
+# 71 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	walk_up
+# 72 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	step_end
+# 73 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+
+# 74 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+FuchsiaCity_SafariZone_Entrance_Movement_Exit2::
 # 75 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	walk_down
 # 76 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	step_end
-# 77 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-
-# 78 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_Movement_ApproachCounter::
-# 79 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	walk_down
-# 80 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	delay_8
-# 81 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 77 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	step_end
+# 78 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+
+# 79 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+FuchsiaCity_SafariZone_Entrance_Movement_ApproachCounter::
+# 80 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	walk_down
+# 81 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	delay_8
 # 82 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-
+	step_end
 # 83 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_EventScript_EntryTriggerMid::
+
 # 84 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	lockall
+FuchsiaCity_SafariZone_Entrance_EventScript_EntryTriggerMid::
 # 85 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	setvar VAR_TEMP_2, 0
+	lockall
 # 86 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	goto FuchsiaCity_SafariZone_Entrance_EventScript_AskEnterSafariZone
+	setvar VAR_TEMP_2, 0
 # 87 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	end
+	goto FuchsiaCity_SafariZone_Entrance_EventScript_AskEnterSafariZone
 # 88 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-
+	end
 # 89 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_EventScript_EntryTriggerRight::
+
 # 90 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	lockall
+FuchsiaCity_SafariZone_Entrance_EventScript_EntryTriggerRight::
 # 91 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	setvar VAR_TEMP_2, 1
-# 92 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	goto FuchsiaCity_SafariZone_Entrance_EventScript_AskEnterSafariZone
-# 93 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	end
-# 94 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-
-# 95 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_EventScript_EntryTriggerLeft::
-# 96 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	lockall
-# 97 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	setvar VAR_TEMP_2, 2
-# 98 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 92 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	setvar VAR_TEMP_2, 1
+# 93 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	goto FuchsiaCity_SafariZone_Entrance_EventScript_AskEnterSafariZone
+# 94 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	end
+# 95 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+
+# 96 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+FuchsiaCity_SafariZone_Entrance_EventScript_EntryTriggerLeft::
+# 97 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	lockall
+# 98 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	setvar VAR_TEMP_2, 2
 # 99 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	end
+	goto FuchsiaCity_SafariZone_Entrance_EventScript_AskEnterSafariZone
 # 100 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-
-# 101 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_EventScript_AskEnterSafariZone::
-# 102 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_MALE
-# 103 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone
-# 104 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
-# 105 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	waitmovement 0
-# 106 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	showmoneybox 0, 0
-# 107 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500, MSGBOX_YESNO
-# 108 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	goto_if_eq VAR_RESULT, YES, FuchsiaCity_SafariZone_Entrance_EventScript_TryEnterSafariZone
-# 109 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Entrance_Text_OkayPleaseComeAgain
-# 110 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	goto FuchsiaCity_SafariZone_Entrance_EventScript_ForcePlayerBack
-# 111 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	end
-# 112 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+# 101 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 
+# 102 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+FuchsiaCity_SafariZone_Entrance_EventScript_AskEnterSafariZone::
+# 103 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	textcolor NPC_TEXT_COLOR_MALE
+# 104 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone
+# 105 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+# 106 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	waitmovement 0
+# 107 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	showmoneybox 0, 0
+# 108 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500, MSGBOX_YESNO
+# 109 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	goto_if_eq VAR_RESULT, YES, FuchsiaCity_SafariZone_Entrance_EventScript_TryEnterSafariZone
+# 110 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_OkayPleaseComeAgain
+# 111 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	goto FuchsiaCity_SafariZone_Entrance_EventScript_ForcePlayerBack
+# 112 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
+	end
 # 113 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-FuchsiaCity_SafariZone_Entrance_EventScript_TryEnterSafariZone::
+
 # 114 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	call FuchsiaCity_SafariZone_Entrance_EventScript_CheckSpaceForMons
+FuchsiaCity_SafariZone_Entrance_EventScript_TryEnterSafariZone::
 # 115 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	checkmoney 500
+	call FuchsiaCity_SafariZone_Entrance_EventScript_CheckSpaceForMons
 # 116 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	goto_if_eq VAR_RESULT, FALSE, FuchsiaCity_SafariZone_Entrance_EventScript_NotEnoughMoney
+	checkmoney 500
 # 117 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	removemoney 500
+	goto_if_eq VAR_RESULT, FALSE, FuchsiaCity_SafariZone_Entrance_EventScript_NotEnoughMoney
 # 118 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	updatemoneybox
+	removemoney 500
 # 119 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls
+	updatemoneybox
 # 120 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls
 # 121 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	playfanfare MUS_LEVEL_UP
+	textcolor NPC_TEXT_COLOR_NEUTRAL
 # 122 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	message FuchsiaCity_SafariZone_Entrance_Text_PlayerReceived30SafariBalls
+	playfanfare MUS_LEVEL_UP
 # 123 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	waitfanfare
+	message FuchsiaCity_SafariZone_Entrance_Text_PlayerReceived30SafariBalls
 # 124 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	call EventScript_RestorePrevTextColor
+	waitfanfare
 # 125 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	msgbox FuchsiaCity_SafariZone_Entrance_Text_CallYouOnPAWhenYouRunOut
+	call EventScript_RestorePrevTextColor
 # 126 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	closemessage
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_CallYouOnPAWhenYouRunOut
 # 127 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	hidemoneybox
+	closemessage
 # 128 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	call_if_eq VAR_TEMP_2, 0, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneMid
+	hidemoneybox
 # 129 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	call_if_eq VAR_TEMP_2, 1, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneRight
+	call_if_eq VAR_TEMP_2, 0, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneMid
 # 130 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	call_if_eq VAR_TEMP_2, 2, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneLeft
+	call_if_eq VAR_TEMP_2, 1, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneRight
 # 131 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	special EnterSafariMode
+	call_if_eq VAR_TEMP_2, 2, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneLeft
 # 132 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
-	setvar VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 2
+	safari_enter SAFARI_EVENT_KANTO
 # 133 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"
 	warp MAP_SAFARI_ZONE_CENTER, 255, 26, 30
 # 134 "data/maps/FuchsiaCity_SafariZone_Entrance_Frlg/scripts.pory"

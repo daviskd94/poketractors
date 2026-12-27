@@ -13,7 +13,7 @@ SafariZone_South_MapScripts::
 # 7 "data/maps/SafariZone_South/scripts.pory"
 SafariZone_South_OnFrame:
 # 8 "data/maps/SafariZone_South/scripts.pory"
-	map_script_2 VAR_SAFARI_ZONE_STATE, 2, SafariZone_South_EventScript_EnterSafariZone
+	map_script_2 VAR_SAFARI_WARP_STATE, SAFARI_WARP_ENTERING, SafariZone_South_EventScript_EnterSafariZone
 # 9 "data/maps/SafariZone_South/scripts.pory"
 	.2byte 0
 # 10 "data/maps/SafariZone_South/scripts.pory"
@@ -33,7 +33,7 @@ SafariZone_South_EventScript_EnterSafariZone::
 # 17 "data/maps/SafariZone_South/scripts.pory"
 	setobjectxyperm LOCALID_SAFARI_EXIT_ATTENDANT, 32, 34
 # 18 "data/maps/SafariZone_South/scripts.pory"
-	setvar VAR_SAFARI_ZONE_STATE, 0
+	setvar VAR_SAFARI_WARP_STATE, 0
 # 19 "data/maps/SafariZone_South/scripts.pory"
 	releaseall
 # 20 "data/maps/SafariZone_South/scripts.pory"
@@ -43,7 +43,7 @@ SafariZone_South_EventScript_EnterSafariZone::
 # 22 "data/maps/SafariZone_South/scripts.pory"
 SafariZone_South_OnTransition:
 # 23 "data/maps/SafariZone_South/scripts.pory"
-	call_if_eq VAR_SAFARI_ZONE_STATE, 2, SafariZone_South_EventScript_SetExitAttendantAside
+	call_if_eq VAR_SAFARI_WARP_STATE, SAFARI_WARP_ENTERING, SafariZone_South_EventScript_SetExitAttendantAside
 # 24 "data/maps/SafariZone_South/scripts.pory"
 	end
 # 25 "data/maps/SafariZone_South/scripts.pory"
@@ -181,9 +181,9 @@ SafariZone_South_EventScript_ExitEarlyEast::
 # 91 "data/maps/SafariZone_South/scripts.pory"
 SafariZone_South_EventScript_Exit::
 # 92 "data/maps/SafariZone_South/scripts.pory"
-	setvar VAR_SAFARI_ZONE_STATE, 1
+	setvar VAR_SAFARI_WARP_STATE, SAFARI_WARP_MANUAL_EXIT
 # 93 "data/maps/SafariZone_South/scripts.pory"
-	special ExitSafariMode
+	safari_exit
 # 94 "data/maps/SafariZone_South/scripts.pory"
 	warpdoor MAP_ROUTE121_SAFARI_ZONE_ENTRANCE, 2, 5
 # 95 "data/maps/SafariZone_South/scripts.pory"

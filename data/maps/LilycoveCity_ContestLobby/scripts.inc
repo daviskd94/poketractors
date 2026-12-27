@@ -1413,7 +1413,7 @@ LilycoveCity_ContestLobby_EventScript_ChooseLinkContestMon::
 # 707 "data/maps/LilycoveCity_ContestLobby/scripts.pory"
 	choosecontestmon
 # 708 "data/maps/LilycoveCity_ContestLobby/scripts.pory"
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, LilycoveCity_ContestLobby_EventScript_CancelLinkContest
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, LilycoveCity_ContestLobby_EventScript_CancelLinkContest
 # 709 "data/maps/LilycoveCity_ContestLobby/scripts.pory"
 	special TryEnterContestMon
 # 710 "data/maps/LilycoveCity_ContestLobby/scripts.pory"

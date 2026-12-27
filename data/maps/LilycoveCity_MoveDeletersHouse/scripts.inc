@@ -37,7 +37,7 @@ LilycoveCity_MoveDeletersHouse_EventScript_ChooseMonAndMoveToForget::
 # 19 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
 	waitstate
 # 20 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, LilycoveCity_MoveDeletersHouse_EventScript_ComeAgain
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, LilycoveCity_MoveDeletersHouse_EventScript_ComeAgain
 # 21 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
 	special IsSelectedMonEgg
 # 22 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"

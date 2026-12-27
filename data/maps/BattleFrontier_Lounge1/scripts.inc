@@ -33,9 +33,9 @@ BattleFrontier_Lounge1_EventScript_ChooseMonToShowBreeder::
 # 17 "data/maps/BattleFrontier_Lounge1/scripts.pory"
 	waitstate
 # 18 "data/maps/BattleFrontier_Lounge1/scripts.pory"
-	goto_if_ne VAR_0x8004, PARTY_NOTHING_CHOSEN, BattleFrontier_Lounge1_EventScript_ShowMonToBreeder
+	goto_if_ne VAR_0x8004, PARTY_SLOT_CANCEL, BattleFrontier_Lounge1_EventScript_ShowMonToBreeder
 # 19 "data/maps/BattleFrontier_Lounge1/scripts.pory"
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, BattleFrontier_Lounge1_EventScript_CancelMonSelect
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, BattleFrontier_Lounge1_EventScript_CancelMonSelect
 # 20 "data/maps/BattleFrontier_Lounge1/scripts.pory"
 	end
 # 21 "data/maps/BattleFrontier_Lounge1/scripts.pory"

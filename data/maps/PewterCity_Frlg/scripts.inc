@@ -1369,219 +1369,219 @@ PewterCity_EventScript_AideGiveRunningShoes::
 # 685 "data/maps/PewterCity_Frlg/scripts.pory"
 	textcolor NPC_TEXT_COLOR_MALE
 # 686 "data/maps/PewterCity_Frlg/scripts.pory"
-	call_if_eq VAR_TEMP_1, 1, PewterCity_EventScript_AideNoticePlayer
+	call_if_between VAR_TEMP_1, 1, 3, PewterCity_EventScript_AideNoticePlayer
 # 687 "data/maps/PewterCity_Frlg/scripts.pory"
-	call_if_eq VAR_TEMP_1, 2, PewterCity_EventScript_AideNoticePlayer
-# 688 "data/maps/PewterCity_Frlg/scripts.pory"
-	call_if_eq VAR_TEMP_1, 3, PewterCity_EventScript_AideNoticePlayer
-# 689 "data/maps/PewterCity_Frlg/scripts.pory"
 	waitse
-# 690 "data/maps/PewterCity_Frlg/scripts.pory"
+# 688 "data/maps/PewterCity_Frlg/scripts.pory"
 	playse SE_PIN
-# 691 "data/maps/PewterCity_Frlg/scripts.pory"
+# 689 "data/maps/PewterCity_Frlg/scripts.pory"
 	applymovement LOCALID_PEWTER_AIDE, Common_Movement_ExclamationMark
+# 690 "data/maps/PewterCity_Frlg/scripts.pory"
+	waitmovement 0
+# 691 "data/maps/PewterCity_Frlg/scripts.pory"
+	applymovement LOCALID_PEWTER_AIDE, Common_Movement_Delay48
 # 692 "data/maps/PewterCity_Frlg/scripts.pory"
 	waitmovement 0
 # 693 "data/maps/PewterCity_Frlg/scripts.pory"
-	applymovement LOCALID_PEWTER_AIDE, Common_Movement_Delay48
-# 694 "data/maps/PewterCity_Frlg/scripts.pory"
-	waitmovement 0
-# 695 "data/maps/PewterCity_Frlg/scripts.pory"
 	msgbox PewterCity_Text_OhPlayer
-# 696 "data/maps/PewterCity_Frlg/scripts.pory"
+# 694 "data/maps/PewterCity_Frlg/scripts.pory"
 	call_if_eq VAR_TEMP_1, 0, PewterCity_EventScript_AideApproachPlayer0
-# 697 "data/maps/PewterCity_Frlg/scripts.pory"
+# 695 "data/maps/PewterCity_Frlg/scripts.pory"
 	call_if_eq VAR_TEMP_1, 1, PewterCity_EventScript_AideApproachPlayer1
-# 698 "data/maps/PewterCity_Frlg/scripts.pory"
+# 696 "data/maps/PewterCity_Frlg/scripts.pory"
 	call_if_eq VAR_TEMP_1, 2, PewterCity_EventScript_AideApproachPlayer2
-# 699 "data/maps/PewterCity_Frlg/scripts.pory"
+# 697 "data/maps/PewterCity_Frlg/scripts.pory"
 	call_if_eq VAR_TEMP_1, 3, PewterCity_EventScript_AideApproachPlayer3
-# 700 "data/maps/PewterCity_Frlg/scripts.pory"
+# 698 "data/maps/PewterCity_Frlg/scripts.pory"
 	msgbox PewterCity_Text_AskedToDeliverThis
-# 701 "data/maps/PewterCity_Frlg/scripts.pory"
+# 699 "data/maps/PewterCity_Frlg/scripts.pory"
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 702 "data/maps/PewterCity_Frlg/scripts.pory"
+# 700 "data/maps/PewterCity_Frlg/scripts.pory"
 	playfanfare MUS_RG_OBTAIN_KEY_ITEM
-# 703 "data/maps/PewterCity_Frlg/scripts.pory"
+# 701 "data/maps/PewterCity_Frlg/scripts.pory"
 	message PewterCity_Text_ReceivedRunningShoesFromAide
-# 704 "data/maps/PewterCity_Frlg/scripts.pory"
+# 702 "data/maps/PewterCity_Frlg/scripts.pory"
 	waitmessage
-# 705 "data/maps/PewterCity_Frlg/scripts.pory"
+# 703 "data/maps/PewterCity_Frlg/scripts.pory"
 	waitfanfare
-# 706 "data/maps/PewterCity_Frlg/scripts.pory"
+# 704 "data/maps/PewterCity_Frlg/scripts.pory"
 	msgbox PewterCity_Text_SwitchedShoesWithRunningShoes
-# 707 "data/maps/PewterCity_Frlg/scripts.pory"
+# 705 "data/maps/PewterCity_Frlg/scripts.pory"
 	special DisableMsgBoxWalkaway
-# 708 "data/maps/PewterCity_Frlg/scripts.pory"
+# 706 "data/maps/PewterCity_Frlg/scripts.pory"
 	signmsg
-# 709 "data/maps/PewterCity_Frlg/scripts.pory"
+# 707 "data/maps/PewterCity_Frlg/scripts.pory"
 	msgbox PewterCity_Text_ExplainRunningShoes
-# 710 "data/maps/PewterCity_Frlg/scripts.pory"
+# 708 "data/maps/PewterCity_Frlg/scripts.pory"
 	normalmsg
-# 711 "data/maps/PewterCity_Frlg/scripts.pory"
+# 709 "data/maps/PewterCity_Frlg/scripts.pory"
 	call EventScript_RestorePrevTextColor
-# 712 "data/maps/PewterCity_Frlg/scripts.pory"
+# 710 "data/maps/PewterCity_Frlg/scripts.pory"
 	msgbox PewterCity_Text_MustBeGoingBackToLab
-# 713 "data/maps/PewterCity_Frlg/scripts.pory"
+# 711 "data/maps/PewterCity_Frlg/scripts.pory"
 	closemessage
-# 714 "data/maps/PewterCity_Frlg/scripts.pory"
+# 712 "data/maps/PewterCity_Frlg/scripts.pory"
 	call_if_eq VAR_TEMP_1, 0, PewterCity_EventScript_AideExit0
-# 715 "data/maps/PewterCity_Frlg/scripts.pory"
+# 713 "data/maps/PewterCity_Frlg/scripts.pory"
 	call_if_eq VAR_TEMP_1, 1, PewterCity_EventScript_AideExit1
-# 716 "data/maps/PewterCity_Frlg/scripts.pory"
+# 714 "data/maps/PewterCity_Frlg/scripts.pory"
 	call_if_eq VAR_TEMP_1, 2, PewterCity_EventScript_AideExit2
-# 717 "data/maps/PewterCity_Frlg/scripts.pory"
+# 715 "data/maps/PewterCity_Frlg/scripts.pory"
 	call_if_eq VAR_TEMP_1, 3, PewterCity_EventScript_AideExit3
-# 718 "data/maps/PewterCity_Frlg/scripts.pory"
+# 716 "data/maps/PewterCity_Frlg/scripts.pory"
 	delay 30
-# 719 "data/maps/PewterCity_Frlg/scripts.pory"
+# 717 "data/maps/PewterCity_Frlg/scripts.pory"
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-# 720 "data/maps/PewterCity_Frlg/scripts.pory"
+# 718 "data/maps/PewterCity_Frlg/scripts.pory"
 	msgbox PewterCity_Text_RunningShoesLetterFromMom
-# 721 "data/maps/PewterCity_Frlg/scripts.pory"
+# 719 "data/maps/PewterCity_Frlg/scripts.pory"
 	closemessage
-# 722 "data/maps/PewterCity_Frlg/scripts.pory"
+# 720 "data/maps/PewterCity_Frlg/scripts.pory"
 	removeobject LOCALID_PEWTER_AIDE
-# 723 "data/maps/PewterCity_Frlg/scripts.pory"
+# 721 "data/maps/PewterCity_Frlg/scripts.pory"
 	setflag FLAG_SYS_B_DASH
-# 724 "data/maps/PewterCity_Frlg/scripts.pory"
+# 722 "data/maps/PewterCity_Frlg/scripts.pory"
 	setvar VAR_MAP_SCENE_PEWTER_CITY, 2
+# 723 "data/maps/PewterCity_Frlg/scripts.pory"
+	return
+# 724 "data/maps/PewterCity_Frlg/scripts.pory"
+
 # 725 "data/maps/PewterCity_Frlg/scripts.pory"
-	return
-# 726 "data/maps/PewterCity_Frlg/scripts.pory"
-
-# 727 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_EventScript_AideNoticePlayer::
-# 728 "data/maps/PewterCity_Frlg/scripts.pory"
+# 726 "data/maps/PewterCity_Frlg/scripts.pory"
 	applymovement LOCALID_PEWTER_AIDE, Common_Movement_WalkInPlaceFasterDown
+# 727 "data/maps/PewterCity_Frlg/scripts.pory"
+	waitmovement 0
+# 728 "data/maps/PewterCity_Frlg/scripts.pory"
+	return
 # 729 "data/maps/PewterCity_Frlg/scripts.pory"
-	waitmovement 0
+
 # 730 "data/maps/PewterCity_Frlg/scripts.pory"
-	return
-# 731 "data/maps/PewterCity_Frlg/scripts.pory"
-
-# 732 "data/maps/PewterCity_Frlg/scripts.pory"
 @ Aide already at player
-# 733 "data/maps/PewterCity_Frlg/scripts.pory"
+# 731 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_EventScript_AideApproachPlayer0::
-# 734 "data/maps/PewterCity_Frlg/scripts.pory"
+# 732 "data/maps/PewterCity_Frlg/scripts.pory"
 	closemessage
-# 735 "data/maps/PewterCity_Frlg/scripts.pory"
+# 733 "data/maps/PewterCity_Frlg/scripts.pory"
 	delay 20
+# 734 "data/maps/PewterCity_Frlg/scripts.pory"
+	return
+# 735 "data/maps/PewterCity_Frlg/scripts.pory"
+
 # 736 "data/maps/PewterCity_Frlg/scripts.pory"
-	return
-# 737 "data/maps/PewterCity_Frlg/scripts.pory"
-
-# 738 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_EventScript_AideApproachPlayer1::
-# 739 "data/maps/PewterCity_Frlg/scripts.pory"
+# 737 "data/maps/PewterCity_Frlg/scripts.pory"
 	closemessage
-# 740 "data/maps/PewterCity_Frlg/scripts.pory"
+# 738 "data/maps/PewterCity_Frlg/scripts.pory"
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
-# 741 "data/maps/PewterCity_Frlg/scripts.pory"
+# 739 "data/maps/PewterCity_Frlg/scripts.pory"
 	waitmovement 0
-# 742 "data/maps/PewterCity_Frlg/scripts.pory"
+# 740 "data/maps/PewterCity_Frlg/scripts.pory"
 	return
-# 743 "data/maps/PewterCity_Frlg/scripts.pory"
+# 741 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 744 "data/maps/PewterCity_Frlg/scripts.pory"
+# 742 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_EventScript_AideApproachPlayer2::
-# 745 "data/maps/PewterCity_Frlg/scripts.pory"
+# 743 "data/maps/PewterCity_Frlg/scripts.pory"
 	closemessage
-# 746 "data/maps/PewterCity_Frlg/scripts.pory"
+# 744 "data/maps/PewterCity_Frlg/scripts.pory"
 	applymovement LOCALID_PEWTER_AIDE, PewterCity_Movement_AideApproachPlayerMid
+# 745 "data/maps/PewterCity_Frlg/scripts.pory"
+	waitmovement 0
+# 746 "data/maps/PewterCity_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 # 747 "data/maps/PewterCity_Frlg/scripts.pory"
 	waitmovement 0
 # 748 "data/maps/PewterCity_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
-# 749 "data/maps/PewterCity_Frlg/scripts.pory"
-	waitmovement 0
-# 750 "data/maps/PewterCity_Frlg/scripts.pory"
 	return
-# 751 "data/maps/PewterCity_Frlg/scripts.pory"
+# 749 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 752 "data/maps/PewterCity_Frlg/scripts.pory"
+# 750 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_EventScript_AideApproachPlayer3::
-# 753 "data/maps/PewterCity_Frlg/scripts.pory"
+# 751 "data/maps/PewterCity_Frlg/scripts.pory"
 	closemessage
-# 754 "data/maps/PewterCity_Frlg/scripts.pory"
+# 752 "data/maps/PewterCity_Frlg/scripts.pory"
 	applymovement LOCALID_PEWTER_AIDE, PewterCity_Movement_AideApproachPlayerBottom
+# 753 "data/maps/PewterCity_Frlg/scripts.pory"
+	waitmovement 0
+# 754 "data/maps/PewterCity_Frlg/scripts.pory"
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 # 755 "data/maps/PewterCity_Frlg/scripts.pory"
 	waitmovement 0
 # 756 "data/maps/PewterCity_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	return
 # 757 "data/maps/PewterCity_Frlg/scripts.pory"
-	waitmovement 0
+
 # 758 "data/maps/PewterCity_Frlg/scripts.pory"
-	return
-# 759 "data/maps/PewterCity_Frlg/scripts.pory"
-
-# 760 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_EventScript_AideExit0::
-# 761 "data/maps/PewterCity_Frlg/scripts.pory"
+# 759 "data/maps/PewterCity_Frlg/scripts.pory"
 	applymovement LOCALID_PEWTER_AIDE, PewterCity_Movement_AideExit0
+# 760 "data/maps/PewterCity_Frlg/scripts.pory"
+	waitmovement 0
+# 761 "data/maps/PewterCity_Frlg/scripts.pory"
+	return
 # 762 "data/maps/PewterCity_Frlg/scripts.pory"
-	waitmovement 0
+
 # 763 "data/maps/PewterCity_Frlg/scripts.pory"
-	return
-# 764 "data/maps/PewterCity_Frlg/scripts.pory"
-
-# 765 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_EventScript_AideExit1::
-# 766 "data/maps/PewterCity_Frlg/scripts.pory"
+# 764 "data/maps/PewterCity_Frlg/scripts.pory"
 	applymovement LOCALID_PEWTER_AIDE, PewterCity_Movement_AideExit1
+# 765 "data/maps/PewterCity_Frlg/scripts.pory"
+	waitmovement 0
+# 766 "data/maps/PewterCity_Frlg/scripts.pory"
+	return
 # 767 "data/maps/PewterCity_Frlg/scripts.pory"
-	waitmovement 0
+
 # 768 "data/maps/PewterCity_Frlg/scripts.pory"
-	return
-# 769 "data/maps/PewterCity_Frlg/scripts.pory"
-
-# 770 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_EventScript_AideExit2::
-# 771 "data/maps/PewterCity_Frlg/scripts.pory"
+# 769 "data/maps/PewterCity_Frlg/scripts.pory"
 	applymovement LOCALID_PEWTER_AIDE, PewterCity_Movement_AideExit2
+# 770 "data/maps/PewterCity_Frlg/scripts.pory"
+	waitmovement 0
+# 771 "data/maps/PewterCity_Frlg/scripts.pory"
+	return
 # 772 "data/maps/PewterCity_Frlg/scripts.pory"
-	waitmovement 0
+
 # 773 "data/maps/PewterCity_Frlg/scripts.pory"
-	return
-# 774 "data/maps/PewterCity_Frlg/scripts.pory"
-
-# 775 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_EventScript_AideExit3::
-# 776 "data/maps/PewterCity_Frlg/scripts.pory"
+# 774 "data/maps/PewterCity_Frlg/scripts.pory"
 	applymovement LOCALID_PEWTER_AIDE, PewterCity_Movement_AideExit3
-# 777 "data/maps/PewterCity_Frlg/scripts.pory"
+# 775 "data/maps/PewterCity_Frlg/scripts.pory"
 	waitmovement 0
-# 778 "data/maps/PewterCity_Frlg/scripts.pory"
+# 776 "data/maps/PewterCity_Frlg/scripts.pory"
 	return
-# 779 "data/maps/PewterCity_Frlg/scripts.pory"
+# 777 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 780 "data/maps/PewterCity_Frlg/scripts.pory"
+# 778 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Movement_AideApproachPlayerMid::
+# 779 "data/maps/PewterCity_Frlg/scripts.pory"
+	delay_4
+# 780 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_down
 # 781 "data/maps/PewterCity_Frlg/scripts.pory"
-	delay_4
+	step_end
 # 782 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_down
+
 # 783 "data/maps/PewterCity_Frlg/scripts.pory"
-	step_end
-# 784 "data/maps/PewterCity_Frlg/scripts.pory"
-
-# 785 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Movement_AideApproachPlayerBottom::
-# 786 "data/maps/PewterCity_Frlg/scripts.pory"
+# 784 "data/maps/PewterCity_Frlg/scripts.pory"
 	delay_4
+# 785 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_down
+# 786 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_down
 # 787 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_down
-# 788 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_down
-# 789 "data/maps/PewterCity_Frlg/scripts.pory"
 	step_end
-# 790 "data/maps/PewterCity_Frlg/scripts.pory"
+# 788 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 791 "data/maps/PewterCity_Frlg/scripts.pory"
+# 789 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Movement_AideExit0::
-# 792 "data/maps/PewterCity_Frlg/scripts.pory"
+# 790 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_down
+# 791 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_left
+# 792 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_left
 # 793 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_left
 # 794 "data/maps/PewterCity_Frlg/scripts.pory"
@@ -1597,19 +1597,19 @@ PewterCity_Movement_AideExit0::
 # 799 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_left
 # 800 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_left
-# 801 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_left
-# 802 "data/maps/PewterCity_Frlg/scripts.pory"
 	step_end
-# 803 "data/maps/PewterCity_Frlg/scripts.pory"
+# 801 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 804 "data/maps/PewterCity_Frlg/scripts.pory"
+# 802 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Movement_AideExit1::
+# 803 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_left
+# 804 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_down
 # 805 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_left
 # 806 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_down
+	walk_left
 # 807 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_left
 # 808 "data/maps/PewterCity_Frlg/scripts.pory"
@@ -1623,15 +1623,15 @@ PewterCity_Movement_AideExit1::
 # 812 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_left
 # 813 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_left
-# 814 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_left
-# 815 "data/maps/PewterCity_Frlg/scripts.pory"
 	step_end
-# 816 "data/maps/PewterCity_Frlg/scripts.pory"
+# 814 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 817 "data/maps/PewterCity_Frlg/scripts.pory"
+# 815 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Movement_AideExit2::
+# 816 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_left
+# 817 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_left
 # 818 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_left
 # 819 "data/maps/PewterCity_Frlg/scripts.pory"
@@ -1647,15 +1647,15 @@ PewterCity_Movement_AideExit2::
 # 824 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_left
 # 825 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_left
-# 826 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_left
-# 827 "data/maps/PewterCity_Frlg/scripts.pory"
 	step_end
-# 828 "data/maps/PewterCity_Frlg/scripts.pory"
+# 826 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 829 "data/maps/PewterCity_Frlg/scripts.pory"
+# 827 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Movement_AideExit3::
+# 828 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_left
+# 829 "data/maps/PewterCity_Frlg/scripts.pory"
+	walk_left
 # 830 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_left
 # 831 "data/maps/PewterCity_Frlg/scripts.pory"
@@ -1671,282 +1671,278 @@ PewterCity_Movement_AideExit3::
 # 836 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_left
 # 837 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_left
+	step_end
 # 838 "data/maps/PewterCity_Frlg/scripts.pory"
-	walk_left
+
 # 839 "data/maps/PewterCity_Frlg/scripts.pory"
-	step_end
-# 840 "data/maps/PewterCity_Frlg/scripts.pory"
-
-# 841 "data/maps/PewterCity_Frlg/scripts.pory"
 @ Unused
-# 842 "data/maps/PewterCity_Frlg/scripts.pory"
+# 840 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Movement_WalkInPlaceLeft::
-# 843 "data/maps/PewterCity_Frlg/scripts.pory"
+# 841 "data/maps/PewterCity_Frlg/scripts.pory"
 	walk_in_place_left
-# 844 "data/maps/PewterCity_Frlg/scripts.pory"
+# 842 "data/maps/PewterCity_Frlg/scripts.pory"
 	step_end
-# 845 "data/maps/PewterCity_Frlg/scripts.pory"
+# 843 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 846 "data/maps/PewterCity_Frlg/scripts.pory"
+# 844 "data/maps/PewterCity_Frlg/scripts.pory"
 Text_DreamEaterTeach::
-# 847 "data/maps/PewterCity_Frlg/scripts.pory"
+# 845 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Yawn!\n"
-# 848 "data/maps/PewterCity_Frlg/scripts.pory"
+# 846 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "I must have dozed off in the sun.\p"
-# 849 "data/maps/PewterCity_Frlg/scripts.pory"
+# 847 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "I had this weird dream about\n"
-# 850 "data/maps/PewterCity_Frlg/scripts.pory"
+# 848 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "a DROWZEE eating my dream.\p"
-# 851 "data/maps/PewterCity_Frlg/scripts.pory"
+# 849 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "And…\n"
-# 852 "data/maps/PewterCity_Frlg/scripts.pory"
+# 850 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "I learned how to eat dreams…\p"
-# 853 "data/maps/PewterCity_Frlg/scripts.pory"
+# 851 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Oogh, this is too spooky!\p"
-# 854 "data/maps/PewterCity_Frlg/scripts.pory"
+# 852 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Let me teach it to a POKéMON so\n"
-# 855 "data/maps/PewterCity_Frlg/scripts.pory"
+# 853 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "I can forget about it!$"
-# 856 "data/maps/PewterCity_Frlg/scripts.pory"
+# 854 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 857 "data/maps/PewterCity_Frlg/scripts.pory"
+# 855 "data/maps/PewterCity_Frlg/scripts.pory"
 Text_DreamEaterDeclined::
-# 858 "data/maps/PewterCity_Frlg/scripts.pory"
+# 856 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "…Snore…$"
-# 859 "data/maps/PewterCity_Frlg/scripts.pory"
+# 857 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 860 "data/maps/PewterCity_Frlg/scripts.pory"
+# 858 "data/maps/PewterCity_Frlg/scripts.pory"
 Text_DreamEaterWhichMon::
-# 861 "data/maps/PewterCity_Frlg/scripts.pory"
+# 859 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Which POKéMON wants to learn\n"
-# 862 "data/maps/PewterCity_Frlg/scripts.pory"
+# 860 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "DREAM EATER?$"
-# 863 "data/maps/PewterCity_Frlg/scripts.pory"
+# 861 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 864 "data/maps/PewterCity_Frlg/scripts.pory"
+# 862 "data/maps/PewterCity_Frlg/scripts.pory"
 Text_DreamEaterTaught::
-# 865 "data/maps/PewterCity_Frlg/scripts.pory"
+# 863 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "…ZZZ…\n"
-# 866 "data/maps/PewterCity_Frlg/scripts.pory"
+# 864 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "I…can't eat…anymore…$"
-# 867 "data/maps/PewterCity_Frlg/scripts.pory"
+# 865 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 868 "data/maps/PewterCity_Frlg/scripts.pory"
+# 866 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_ClefairyCameFromMoon::
-# 869 "data/maps/PewterCity_Frlg/scripts.pory"
+# 867 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "CLEFAIRY came from the moon.\n"
-# 870 "data/maps/PewterCity_Frlg/scripts.pory"
+# 868 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "That's what the rumor is.\p"
-# 871 "data/maps/PewterCity_Frlg/scripts.pory"
+# 869 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "They appeared after MOON STONES\n"
-# 872 "data/maps/PewterCity_Frlg/scripts.pory"
+# 870 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "fell on MT. MOON.$"
-# 873 "data/maps/PewterCity_Frlg/scripts.pory"
+# 871 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 874 "data/maps/PewterCity_Frlg/scripts.pory"
+# 872 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_BrockOnlySeriousTrainerHere::
-# 875 "data/maps/PewterCity_Frlg/scripts.pory"
+# 873 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "There aren't many serious POKéMON\n"
-# 876 "data/maps/PewterCity_Frlg/scripts.pory"
+# 874 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "TRAINERS here.\p"
-# 877 "data/maps/PewterCity_Frlg/scripts.pory"
+# 875 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "They're all like BUG CATCHERS,\n"
-# 878 "data/maps/PewterCity_Frlg/scripts.pory"
+# 876 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "you know, just hobbyists.\p"
-# 879 "data/maps/PewterCity_Frlg/scripts.pory"
+# 877 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "But PEWTER GYM's BROCK isn't like\n"
-# 880 "data/maps/PewterCity_Frlg/scripts.pory"
+# 878 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "that, not one bit.$"
-# 881 "data/maps/PewterCity_Frlg/scripts.pory"
+# 879 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 882 "data/maps/PewterCity_Frlg/scripts.pory"
+# 880 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_DidYouCheckOutMuseum::
-# 883 "data/maps/PewterCity_Frlg/scripts.pory"
+# 881 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Did you check out the MUSEUM?$"
-# 884 "data/maps/PewterCity_Frlg/scripts.pory"
+# 882 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 885 "data/maps/PewterCity_Frlg/scripts.pory"
+# 883 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_WerentThoseFossilsAmazing::
-# 886 "data/maps/PewterCity_Frlg/scripts.pory"
+# 884 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Weren't those fossils from MT. MOON\n"
-# 887 "data/maps/PewterCity_Frlg/scripts.pory"
+# 885 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "amazing?$"
-# 888 "data/maps/PewterCity_Frlg/scripts.pory"
+# 886 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 889 "data/maps/PewterCity_Frlg/scripts.pory"
+# 887 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_ReallyYouHaveToGo::
-# 890 "data/maps/PewterCity_Frlg/scripts.pory"
+# 888 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Really?\n"
-# 891 "data/maps/PewterCity_Frlg/scripts.pory"
+# 889 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "You absolutely have to go!$"
-# 892 "data/maps/PewterCity_Frlg/scripts.pory"
+# 890 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 893 "data/maps/PewterCity_Frlg/scripts.pory"
+# 891 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_ThisIsTheMuseum::
-# 894 "data/maps/PewterCity_Frlg/scripts.pory"
+# 892 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "This is it, the MUSEUM.\p"
-# 895 "data/maps/PewterCity_Frlg/scripts.pory"
+# 893 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "You have to pay to get in, but it's\n"
-# 896 "data/maps/PewterCity_Frlg/scripts.pory"
+# 894 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "worth it. See you around!$"
-# 897 "data/maps/PewterCity_Frlg/scripts.pory"
+# 895 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 898 "data/maps/PewterCity_Frlg/scripts.pory"
+# 896 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_DoYouKnowWhatImDoing::
-# 899 "data/maps/PewterCity_Frlg/scripts.pory"
+# 897 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Psssst!\n"
-# 900 "data/maps/PewterCity_Frlg/scripts.pory"
+# 898 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Do you know what I'm doing?$"
-# 901 "data/maps/PewterCity_Frlg/scripts.pory"
+# 899 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 902 "data/maps/PewterCity_Frlg/scripts.pory"
+# 900 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_ThatsRightItsHardWork::
-# 903 "data/maps/PewterCity_Frlg/scripts.pory"
+# 901 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "That's right!\n"
-# 904 "data/maps/PewterCity_Frlg/scripts.pory"
+# 902 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "It's hard work!$"
-# 905 "data/maps/PewterCity_Frlg/scripts.pory"
+# 903 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 906 "data/maps/PewterCity_Frlg/scripts.pory"
+# 904 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
-# 907 "data/maps/PewterCity_Frlg/scripts.pory"
+# 905 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "I'm spraying REPEL to keep wild\n"
-# 908 "data/maps/PewterCity_Frlg/scripts.pory"
+# 906 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "POKéMON out of my garden!$"
-# 909 "data/maps/PewterCity_Frlg/scripts.pory"
+# 907 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 910 "data/maps/PewterCity_Frlg/scripts.pory"
+# 908 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_BrocksLookingForChallengersFollowMe::
-# 911 "data/maps/PewterCity_Frlg/scripts.pory"
+# 909 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "You're a TRAINER, right?\p"
-# 912 "data/maps/PewterCity_Frlg/scripts.pory"
+# 910 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "BROCK's looking for new\n"
-# 913 "data/maps/PewterCity_Frlg/scripts.pory"
+# 911 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "challengers. Follow me!$"
-# 914 "data/maps/PewterCity_Frlg/scripts.pory"
+# 912 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 915 "data/maps/PewterCity_Frlg/scripts.pory"
+# 913 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_GoTakeOnBrock::
-# 916 "data/maps/PewterCity_Frlg/scripts.pory"
+# 914 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "If you have the right stuff,\n"
-# 917 "data/maps/PewterCity_Frlg/scripts.pory"
+# 915 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "go take on BROCK!$"
-# 918 "data/maps/PewterCity_Frlg/scripts.pory"
+# 916 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 919 "data/maps/PewterCity_Frlg/scripts.pory"
+# 917 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_TrainerTipsEarningEXP::
-# 920 "data/maps/PewterCity_Frlg/scripts.pory"
+# 918 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "TRAINER TIPS\p"
-# 921 "data/maps/PewterCity_Frlg/scripts.pory"
+# 919 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "All POKéMON that appear in battle,\n"
-# 922 "data/maps/PewterCity_Frlg/scripts.pory"
+# 920 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "however briefly, earn EXP Points.$"
-# 923 "data/maps/PewterCity_Frlg/scripts.pory"
+# 921 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 924 "data/maps/PewterCity_Frlg/scripts.pory"
+# 922 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_CallPoliceIfInfoOnThieves::
-# 925 "data/maps/PewterCity_Frlg/scripts.pory"
+# 923 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "NOTICE!\p"
-# 926 "data/maps/PewterCity_Frlg/scripts.pory"
+# 924 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Thieves have been stealing POKéMON\n"
-# 927 "data/maps/PewterCity_Frlg/scripts.pory"
+# 925 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "fossils from MT. MOON.\p"
-# 928 "data/maps/PewterCity_Frlg/scripts.pory"
+# 926 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Please call the PEWTER POLICE if\n"
-# 929 "data/maps/PewterCity_Frlg/scripts.pory"
+# 927 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "you have any information.$"
-# 930 "data/maps/PewterCity_Frlg/scripts.pory"
+# 928 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 931 "data/maps/PewterCity_Frlg/scripts.pory"
+# 929 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_MuseumOfScience::
-# 932 "data/maps/PewterCity_Frlg/scripts.pory"
+# 930 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "PEWTER MUSEUM OF SCIENCE$"
-# 933 "data/maps/PewterCity_Frlg/scripts.pory"
+# 931 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 934 "data/maps/PewterCity_Frlg/scripts.pory"
+# 932 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_GymSign::
-# 935 "data/maps/PewterCity_Frlg/scripts.pory"
+# 933 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "PEWTER CITY POKéMON GYM\n"
-# 936 "data/maps/PewterCity_Frlg/scripts.pory"
+# 934 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "LEADER: BROCK\l"
-# 937 "data/maps/PewterCity_Frlg/scripts.pory"
+# 935 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "The Rock-Solid POKéMON TRAINER!$"
-# 938 "data/maps/PewterCity_Frlg/scripts.pory"
+# 936 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 939 "data/maps/PewterCity_Frlg/scripts.pory"
+# 937 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_CitySign::
-# 940 "data/maps/PewterCity_Frlg/scripts.pory"
+# 938 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "PEWTER CITY\n"
-# 941 "data/maps/PewterCity_Frlg/scripts.pory"
+# 939 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "A Stone Gray City$"
-# 942 "data/maps/PewterCity_Frlg/scripts.pory"
+# 940 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 943 "data/maps/PewterCity_Frlg/scripts.pory"
+# 941 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_OhPlayer::
-# 944 "data/maps/PewterCity_Frlg/scripts.pory"
+# 942 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Oh, {PLAYER}{KUN}!$"
-# 945 "data/maps/PewterCity_Frlg/scripts.pory"
+# 943 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 946 "data/maps/PewterCity_Frlg/scripts.pory"
+# 944 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_AskedToDeliverThis::
-# 947 "data/maps/PewterCity_Frlg/scripts.pory"
+# 945 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "I'm glad I caught up to you.\n"
-# 948 "data/maps/PewterCity_Frlg/scripts.pory"
+# 946 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "I'm PROF. OAK's AIDE.\p"
-# 949 "data/maps/PewterCity_Frlg/scripts.pory"
+# 947 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "I've been asked to deliver this,\n"
-# 950 "data/maps/PewterCity_Frlg/scripts.pory"
+# 948 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "so here you go.$"
-# 951 "data/maps/PewterCity_Frlg/scripts.pory"
+# 949 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 952 "data/maps/PewterCity_Frlg/scripts.pory"
+# 950 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_ReceivedRunningShoesFromAide::
-# 953 "data/maps/PewterCity_Frlg/scripts.pory"
+# 951 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "{PLAYER} received the\n"
-# 954 "data/maps/PewterCity_Frlg/scripts.pory"
+# 952 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "RUNNING SHOES from the AIDE.$"
-# 955 "data/maps/PewterCity_Frlg/scripts.pory"
+# 953 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 956 "data/maps/PewterCity_Frlg/scripts.pory"
+# 954 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_SwitchedShoesWithRunningShoes::
-# 957 "data/maps/PewterCity_Frlg/scripts.pory"
+# 955 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "{PLAYER} switched shoes with the\n"
-# 958 "data/maps/PewterCity_Frlg/scripts.pory"
+# 956 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "RUNNING SHOES.$"
-# 959 "data/maps/PewterCity_Frlg/scripts.pory"
+# 957 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 960 "data/maps/PewterCity_Frlg/scripts.pory"
+# 958 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_ExplainRunningShoes::
-# 961 "data/maps/PewterCity_Frlg/scripts.pory"
+# 959 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Press the B Button to run.\n"
-# 962 "data/maps/PewterCity_Frlg/scripts.pory"
+# 960 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "But only where there's room to run!$"
-# 963 "data/maps/PewterCity_Frlg/scripts.pory"
+# 961 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 964 "data/maps/PewterCity_Frlg/scripts.pory"
+# 962 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_MustBeGoingBackToLab::
-# 965 "data/maps/PewterCity_Frlg/scripts.pory"
+# 963 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Well, I must be going back to\n"
-# 966 "data/maps/PewterCity_Frlg/scripts.pory"
+# 964 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "the LAB.\p"
-# 967 "data/maps/PewterCity_Frlg/scripts.pory"
+# 965 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Bye-bye!$"
-# 968 "data/maps/PewterCity_Frlg/scripts.pory"
+# 966 "data/maps/PewterCity_Frlg/scripts.pory"
 
-# 969 "data/maps/PewterCity_Frlg/scripts.pory"
+# 967 "data/maps/PewterCity_Frlg/scripts.pory"
 PewterCity_Text_RunningShoesLetterFromMom::
-# 970 "data/maps/PewterCity_Frlg/scripts.pory"
+# 968 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "There's a letter attached…\p"
-# 971 "data/maps/PewterCity_Frlg/scripts.pory"
+# 969 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Dear {PLAYER},\p"
-# 972 "data/maps/PewterCity_Frlg/scripts.pory"
+# 970 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Here is a pair of RUNNING SHOES\n"
-# 973 "data/maps/PewterCity_Frlg/scripts.pory"
+# 971 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "for my beloved challenger.\p"
-# 974 "data/maps/PewterCity_Frlg/scripts.pory"
+# 972 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "Remember, I'll always cheer for\n"
-# 975 "data/maps/PewterCity_Frlg/scripts.pory"
+# 973 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "you! Don't ever give up!\p"
-# 976 "data/maps/PewterCity_Frlg/scripts.pory"
+# 974 "data/maps/PewterCity_Frlg/scripts.pory"
 	.string "From Mom$"

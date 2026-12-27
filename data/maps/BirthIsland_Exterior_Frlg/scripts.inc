@@ -27,9 +27,9 @@ BirthIsland_Exterior_Frlg_OnTransition::
 # 14 "data/maps/BirthIsland_Exterior_Frlg/scripts.pory"
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_DEOXYS_N
 # 15 "data/maps/BirthIsland_Exterior_Frlg/scripts.pory"
-	setvar VAR_DEOXYS_INTERACTION_STEP_COUNTER, 0
+	setvar VAR_DEOXYS_ROCK_STEP_COUNT, 0
 # 16 "data/maps/BirthIsland_Exterior_Frlg/scripts.pory"
-	setvar VAR_DEOXYS_INTERACTION_NUM, 0
+	setvar VAR_DEOXYS_ROCK_LEVEL, 0
 # 17 "data/maps/BirthIsland_Exterior_Frlg/scripts.pory"
 	call_if_set FLAG_FOUGHT_DEOXYS, BirthIsland_Exterior_Frlg_EventScript_HideDeoxysAndPuzzle
 # 18 "data/maps/BirthIsland_Exterior_Frlg/scripts.pory"

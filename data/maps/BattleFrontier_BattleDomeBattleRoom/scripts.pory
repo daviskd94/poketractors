@@ -76,7 +76,6 @@ BattleFrontier_BattleDomeBattleRoom_EventScript_BattleOpponent::
 	tower_getopponentintro 0
 	msgbox gStringVar4, MSGBOX_DEFAULT
 	closemessage
-	dome_initopponentparty
 	call BattleFrontier_BattleDomeBattleRoom_EventScript_DoDomeBattle
 	setvar VAR_TEMP_2, NO_DRAW
 	switch VAR_RESULT
@@ -1177,4 +1176,5 @@ BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTucker:
 	.string "It's TUCKER!\p"
 	.string "Congratulations! And thank you!\n"
 	.string "Let's hear it for the DOME ACE, TUCKER!$"
+
 `

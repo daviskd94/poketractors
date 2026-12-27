@@ -243,82 +243,80 @@ LilycoveCity_DepartmentStore_5F_EventScript_Woman::
 # 122 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	waitmovement 0
 # 123 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 0, LilycoveCity_DepartmentStore_5F_EventScript_WomanNormal
+	goto_if_notbetween VAR_SOOTOPOLIS_CITY_STATE, 1, 3, LilycoveCity_DepartmentStore_5F_EventScript_WomanNormal
 # 124 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	goto_if_ge VAR_SOOTOPOLIS_CITY_STATE, 4, LilycoveCity_DepartmentStore_5F_EventScript_WomanNormal
-# 125 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	goto LilycoveCity_DepartmentStore_5F_EventScript_WomanLegendaryWeather
+# 125 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+	end
 # 126 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	end
+
 # 127 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-
-# 128 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 LilycoveCity_DepartmentStore_5F_EventScript_WomanNormal::
-# 129 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 128 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	msgbox LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere, MSGBOX_DEFAULT
+# 129 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+	closemessage
 # 130 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	closemessage
+	releaseall
 # 131 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	releaseall
+	end
 # 132 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	end
+
 # 133 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-
-# 134 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 LilycoveCity_DepartmentStore_5F_EventScript_WomanLegendaryWeather::
-# 135 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 134 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	msgbox LilycoveCity_DepartmentStore_5F_Text_ClosedRooftopForWeather, MSGBOX_DEFAULT
-# 136 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 135 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	closemessage
-# 137 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 136 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	applymovement LOCALID_DEPARTMENT_STORE_STAIRS_WOMAN, Common_Movement_WalkInPlaceFasterUp
-# 138 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 137 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	waitmovement 0
-# 139 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 138 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	releaseall
+# 139 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+	end
 # 140 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	end
+
 # 141 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-
-# 142 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 LilycoveCity_DepartmentStore_5F_EventScript_LittleGirl::
-# 143 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 142 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	msgbox LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon, MSGBOX_NPC
-# 144 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 143 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	end
+# 144 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+
 # 145 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-
-# 146 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
-# 147 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 146 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "This place is full of cute DOLLS.\p"
-# 148 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 147 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "I should buy some for me, instead of\n"
-# 149 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 148 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "just for my children.$"
+# 149 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+
 # 150 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-
-# 151 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
-# 152 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 151 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "I'm not big enough to raise POKéMON,\n"
-# 153 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 152 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "so I'm getting a cute DOLL instead.$"
+# 153 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+
 # 154 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-
-# 155 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere:
-# 156 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 155 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "They sell many cute MATS here.\p"
-# 157 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 156 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "I wonder which one I should get?\n"
-# 158 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 157 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "Maybe I'll buy them all…$"
-# 159 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 158 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 
-# 160 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 159 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 LilycoveCity_DepartmentStore_5F_Text_ClosedRooftopForWeather:
-# 161 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 160 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "I think they closed the rooftop\n"
-# 162 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
+# 161 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "because the weather is wild today.$"

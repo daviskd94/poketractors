@@ -31,9 +31,9 @@ SlateportCity_NameRatersHouse_EventScript_ChooseMonToRate::
 # 16 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 	waitstate
 # 17 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
-	goto_if_ne VAR_0x8004, PARTY_NOTHING_CHOSEN, SlateportCity_NameRatersHouse_EventScript_RateMonNickname
+	goto_if_ne VAR_0x8004, PARTY_SLOT_CANCEL, SlateportCity_NameRatersHouse_EventScript_RateMonNickname
 # 18 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, SlateportCity_NameRatersHouse_EventScript_DeclineNameRate
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, SlateportCity_NameRatersHouse_EventScript_DeclineNameRate
 # 19 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 	end
 # 20 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"

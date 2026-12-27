@@ -33,6 +33,7 @@
 #include "overworld.h"
 #include "palette.h"
 #include "party_menu.h"
+#include "swsh_menu_compat.h"
 #include "player_pc.h"
 #include "pokemon.h"
 #include "pokemon_summary_screen.h"
@@ -8541,7 +8542,7 @@ static bool8 BagMenu_InBattleSelect(void)
 #if SWSH_ITEM_MENU_IN_BATTLE_USE
 static bool8 BagMenu_IsMultiFull(void)
 {
-    return BagMenu_InBattleSelect() && IsMultiBattle() && AreMultiPartiesFullTeams();
+    return BagMenu_InBattleSelect() && SwSh_IsMultiBattle() && SwSh_AreMultiPartiesFullTeams();
 }
 
 static u8 BagMenu_FullMultiPartyId(u8 slot)
@@ -8555,9 +8556,9 @@ static u8 BagMenu_FullMultiPartyId(u8 slot)
 
 static bool8 BagMenu_SlotIsPartner(u8 slot)
 {
-    if (!BagMenu_InBattleSelect() || !IsMultiBattle())
+    if (!BagMenu_InBattleSelect() || !SwSh_IsMultiBattle())
         return FALSE;
-    if (AreMultiPartiesFullTeams())
+    if (SwSh_AreMultiPartiesFullTeams())
         return gBagMenu->multiFullPage != 0;
     return slot >= MULTI_PARTY_SIZE;
 }
@@ -8592,10 +8593,10 @@ static u8 BagMenu_PartyIdFromSlot(u8 slot)
     if (!BagMenu_InBattleSelect())
         return slot;
 
-    if (IsMultiBattle())
+    if (SwSh_IsMultiBattle())
     {
 #if SWSH_ITEM_MENU_IN_BATTLE_USE
-        if (AreMultiPartiesFullTeams())
+        if (SwSh_AreMultiPartiesFullTeams())
             return BagMenu_FullMultiPartyId(slot);
 #endif
         if (slot >= MULTI_PARTY_SIZE)
@@ -8618,9 +8619,9 @@ static u8 BagMenu_PanelSlotLimit(void)
 {
     if (gBagPosition.location == ITEMMENULOCATION_PARTY)
         return 1;
-    if (BagMenu_InBattleSelect() && IsMultiBattle())
+    if (BagMenu_InBattleSelect() && SwSh_IsMultiBattle())
     {
-        if (AreMultiPartiesFullTeams())
+        if (SwSh_AreMultiPartiesFullTeams())
             return (gBagMenu->multiFullPage != 0) ? CalculatePartnerPartyCount() : CalculatePartyCount(B_TRAINER_PLAYER);
         return PARTY_SIZE;
     }
@@ -8774,7 +8775,7 @@ static void Task_BagMenu_MultiFullSwap(u8 taskId)
 #if SWSH_ITEM_MENU_IN_BATTLE_USE
 static u8 BagMenu_BattleTargetSlotId(bool8 partner, u8 partyIndex)
 {
-    if (IsMultiBattle())
+    if (SwSh_IsMultiBattle())
     {
         u8 battler = partner ? GetPartnerBattler(gBattlerInMenuId) : gBattlerInMenuId;
         if (gBattlerPartyIndexes[battler] != partyIndex)

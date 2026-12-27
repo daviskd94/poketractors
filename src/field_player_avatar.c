@@ -805,9 +805,9 @@ static void WindUpSpinTimer(enum Direction direction)
 
 bool32 CanTriggerSpinEvolution()
 {
-    gSpecialVar_0x8000 = EVO_NONE;
     if (gPlayerSpinData.triggerEvo)
     {
+        gSpecialVar_0x8000 = SPIN_NONE;
         u32 seconds = gPlayerSpinData.VBlanksSpinning / 60;
         u32 direction = gPlayerSpinData.spinDirection;
         if (seconds >= 10)
@@ -830,9 +830,10 @@ bool32 CanTriggerSpinEvolution()
                 gSpecialVar_0x8000 = SPIN_CCW_SHORT;
         }
         gPlayerSpinData.triggerEvo = FALSE;
+
+        if (gSpecialVar_0x8000 != SPIN_NONE)
+            return TRUE;
     }
-    if (gSpecialVar_0x8000 != EVO_NONE)
-        return TRUE;
 
     return FALSE;
 }
@@ -2071,6 +2072,7 @@ static void Task_DoPlayerSpinExit(u8 taskId)
         sprite->subpriority = 0;
         sprite->subspriteMode = SUBSPRITES_OFF;
         tState++;
+        [[fallthrough]];
     case 1: // Spin while rising
         TrySpinPlayerForWarp(object, &tSpinDelayTimer);
 
@@ -2140,6 +2142,7 @@ static void Task_DoPlayerSpinEntrance(u8 taskId)
         sprite->subpriority = 0;
         sprite->subspriteMode = SUBSPRITES_OFF;
         tState++;
+        [[fallthrough]];
     case 1: // Spin while descending
         TrySpinPlayerForWarp(object, &tSpinDelayTimer);
 
@@ -2244,7 +2247,8 @@ bool8 ObjectMovingOnRockStairs(struct ObjectEvent *objectEvent, enum Direction d
         case DIR_SOUTHEAST:
             // directionOverwrite is only used for sideways stairs motion
             if (objectEvent->directionOverwrite)
-                return TRUE;
+        return TRUE;
+        [[fallthrough]];
         default:
             return FALSE;
         }

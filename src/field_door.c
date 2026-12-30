@@ -267,9 +267,9 @@ static const struct DoorSizeInfo sDoorSizeInfo[DOOR_SIZE_COUNT] =
 };
 
 static const u8 sDoorAnimPalettes_General[] = {1, 1, 1, 1, 1, 1, 1, 1};
-static const u8 sDoorAnimPalettes_PokeCenter[] = {1, 1, 1, 1, 1, 1, 1, 1};
+static const u8 sDoorAnimPalettes_PokeCenter[] = {2, 2, 2, 2, 2, 2, 2, 2};
 static const u8 sDoorAnimPalettes_Gym[] = {5, 5, 5, 5, 5, 5, 5, 5};
-static const u8 sDoorAnimPalettes_PokeMart[] = {0, 0, 1, 1, 1, 1, 1, 1};
+static const u8 sDoorAnimPalettes_PokeMart[] = {3, 3, 3, 3, 3, 3, 3, 3};
 static const u8 sDoorAnimPalettes_Littleroot[] = {10, 10, 6, 6, 6, 6, 6, 6};
 static const u8 sDoorAnimPalettes_BirchsLab[] = {8, 8, 8, 8, 8, 8, 8, 8};
 static const u8 sDoorAnimPalettes_RustboroTan[] = {11, 11, 11, 11, 11, 11, 11, 11};
@@ -810,6 +810,46 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .size = DOOR_SIZE_1x2,
         .tiles = sDoorAnimTiles_South_Campus_Dorm,
         .palettes = sDoorAnimPalettes_SouthCampusDorm
+    },
+    {
+        .metatileNum = METATILE_DormHallway_SouthCampus_Door,
+        .tileset = &gTileset_DormHallway,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_DormHallway_Door,
+        .palettes = sDoorAnimPalettes_DormHallwayDoor
+    },
+    {
+        .metatileNum = METATILE_Dewford_SouthCampus_Cafeteria,
+        .tileset = &gTileset_Dewford,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Cafeteria_Door,
+        .palettes = sDoorAnimPalettes_SouthCampusCafeteria
+    },
+    {
+        .metatileNum = METATILE_TractorUniversity_Door_Main_Hall,
+        .tileset = &gTileset_TractorUniversity,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_NorthCampus_MainHall,
+        .palettes = sDoorAnimPalettes_NorthCampus_MainHall
+    },
+    {
+        .metatileNum = METATILE_TractorUniversity_Door_Main_Hall_2,
+        .tileset = &gTileset_TractorUniversity,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_NorthCampus_MainHall_2,
+        .palettes = sDoorAnimPalettes_NorthCampus_MainHall_2
+    },
+    {
+        .metatileNum = METATILE_MainHall_Main_Hall_Classroom_Door,
+        .tileset = &gTileset_MainHall,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_MainHall_Classroom_Door,
+        .palettes = sDoorAnimPalettes_MainHall_Classroom_Door
     },
 #else
     {

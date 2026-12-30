@@ -97,9 +97,6 @@ static const struct SpriteFrameImage sPicTable_FatMan[] = {
     overworld_ascending_frames(gObjectEventPic_FatMan, 4, 4),
 };
 
-static const struct SpriteFrameImage sPicTable_PokefanF[] = {
-    overworld_ascending_frames(gObjectEventPic_PokefanF, 2, 4),
-};
 
 static const struct SpriteFrameImage sPicTable_Man1[] = {
     overworld_ascending_frames(gObjectEventPic_Man1, 2, 4),
@@ -125,9 +122,6 @@ static const struct SpriteFrameImage sPicTable_Woman3[] = {
     overworld_ascending_frames(gObjectEventPic_Woman3, 2, 4),
 };
 
-static const struct SpriteFrameImage sPicTable_PokefanM[] = {
-    overworld_ascending_frames(gObjectEventPic_PokefanM, 2, 4),
-};
 
 static const struct SpriteFrameImage sPicTable_Woman4[] = {
     overworld_ascending_frames(gObjectEventPic_Woman4, 2, 4),
@@ -1587,6 +1581,23 @@ static const struct SpriteFrameImage sPicTable_Officer[] = {
     overworld_ascending_frames(gObjectEventPic_Officer, 4, 4),
 };
 
+// Restored Tractors frame tables.
+static const struct SpriteFrameImage sPicTable_RubySapphireMayTractors[] = {
+    overworld_ascending_frames(gObjectEventPic_RubySapphireMayTractorsNormal, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_TractorBoatBack[] = {
+    obj_frame_tiles(gObjectEventPic_TractorBoatBack),
+};
+
+static const struct SpriteFrameImage sPicTable_TractorBoatFront[] = {
+    obj_frame_tiles(gObjectEventPic_TractorBoatFront),
+};
+
+static const struct SpriteFrameImage sPicTable_QuestionMark[] = {
+    obj_frame_tiles(gObjectEventPic_QuestionMark),
+};
+
 #if IS_FRLG
 
 static const struct SpriteFrameImage sPicTable_RedNormal[] = {
@@ -1870,9 +1881,6 @@ static const struct SpriteFrameImage sPicTable_SailorFrlg[] = {
     overworld_ascending_frames(gObjectEventPic_SailorFrlg, 2, 4),
 };
 
-static const struct SpriteFrameImage sPicTable_Captain[] = {
-    overworld_ascending_frames(gObjectEventPic_Captain, 2, 4),
-};
 
 static const struct SpriteFrameImage sPicTable_Fisher[] = {
     overworld_ascending_frames(gObjectEventPic_Fisher, 2, 4),
@@ -1898,9 +1906,6 @@ static const struct SpriteFrameImage sPicTable_HikerFrlg[] = {
     overworld_ascending_frames(gObjectEventPic_HikerFrlg, 2, 4),
 };
 
-static const struct SpriteFrameImage sPicTable_Biker[] = {
-    overworld_ascending_frames(gObjectEventPic_Biker, 4, 4),
-};
 
 static const struct SpriteFrameImage sPicTable_GymGuy[] = {
     overworld_ascending_frames(gObjectEventPic_GymGuy, 2, 4),

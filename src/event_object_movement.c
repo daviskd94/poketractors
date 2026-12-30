@@ -619,6 +619,8 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_YoungCouple,           OBJ_EVENT_PAL_TAG_YOUNG_COUPLE},
     {gObjectEventPal_Youngster,             OBJ_EVENT_PAL_TAG_YOUNGSTER},
     {gObjectEventPal_ItemBall,              OBJ_EVENT_PAL_TAG_ITEM_BALL},
+    {gObjectEventPal_TractorBoat,           OBJ_EVENT_PAL_TAG_TRACTOR_BOAT},
+    {gObjectEventPal_RubySapphireMayNarrow, OBJ_EVENT_PAL_TAG_RS_MAY_NARROW},
     {gObjectEventPal_Officer,               OBJ_EVENT_PAL_TAG_OFFICER},
 #if IS_FRLG
     {gObjectEventPal_PlayerFrlg,            OBJ_EVENT_PAL_TAG_PLAYER_RED},

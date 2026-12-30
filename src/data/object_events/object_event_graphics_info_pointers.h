@@ -16,14 +16,12 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Girl3;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RichBoy;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Woman1;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FatMan;
-extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PokefanF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Man1;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Woman2;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ExpertM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ExpertF;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Man2;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Woman3;
-extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PokefanM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Woman4;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cook;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LinkReceptionist;
@@ -453,6 +451,27 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvi
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvilleOldMan2;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ApricornTree;
 
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Boarder;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ChampInTheMaking;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Coach;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Cyrus;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Guard;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Mario;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TractorBoatBack;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TractorBoatFront;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_QuestionMark;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RubySapphireMayTractors;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PolicemanFrlg;
+#if OW_FOLLOWERS_POKEBALLS
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GreatBall;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UltraBall;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_NetBall;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DiveBall;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DuskBall;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_QuickBall;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TimerBall;
+#endif // OW_FOLLOWERS_POKEBALLS
+
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,
@@ -472,14 +491,14 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_RICH_BOY] =                 &gObjectEventGraphicsInfo_RichBoy,
     [OBJ_EVENT_GFX_WOMAN_1] =                  &gObjectEventGraphicsInfo_Woman1,
     [OBJ_EVENT_GFX_FAT_MAN] =                  &gObjectEventGraphicsInfo_FatMan,
-    [OBJ_EVENT_GFX_POKEFAN_F] =                &gObjectEventGraphicsInfo_PokefanF,
+    [OBJ_EVENT_GFX_POKEFAN_F] =                &gObjectEventGraphicsInfo_PokeFanF,
     [OBJ_EVENT_GFX_MAN_1] =                    &gObjectEventGraphicsInfo_Man1,
     [OBJ_EVENT_GFX_WOMAN_2] =                  &gObjectEventGraphicsInfo_Woman2,
     [OBJ_EVENT_GFX_EXPERT_M] =                 &gObjectEventGraphicsInfo_ExpertM,
     [OBJ_EVENT_GFX_EXPERT_F] =                 &gObjectEventGraphicsInfo_ExpertF,
     [OBJ_EVENT_GFX_MAN_2] =                    &gObjectEventGraphicsInfo_Man2,
     [OBJ_EVENT_GFX_WOMAN_3] =                  &gObjectEventGraphicsInfo_Woman3,
-    [OBJ_EVENT_GFX_POKEFAN_M] =                &gObjectEventGraphicsInfo_PokefanM,
+    [OBJ_EVENT_GFX_POKEFAN_M] =                &gObjectEventGraphicsInfo_PokeFanM,
     [OBJ_EVENT_GFX_WOMAN_4] =                  &gObjectEventGraphicsInfo_Woman4,
     [OBJ_EVENT_GFX_COOK] =                     &gObjectEventGraphicsInfo_Cook,
     [OBJ_EVENT_GFX_LINK_RECEPTIONIST] =        &gObjectEventGraphicsInfo_LinkReceptionist,
@@ -744,6 +763,39 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_WORKER] =                  &gObjectEventGraphicsInfo_Worker,
     [OBJ_EVENT_GFX_YOUNG_COUPLE_M] =          &gObjectEventGraphicsInfo_YoungCoupleM,
     [OBJ_EVENT_GFX_YOUNG_COUPLE_F] =          &gObjectEventGraphicsInfo_YoungCoupleF,
+    // Restored Tractors registrations (including shared Captain and Biker).
+    [OBJ_EVENT_GFX_BOARDER] = &gObjectEventGraphicsInfo_Boarder,
+    [OBJ_EVENT_GFX_CHAMPINTHEMAKING] = &gObjectEventGraphicsInfo_ChampInTheMaking,
+    [OBJ_EVENT_GFX_COACH] = &gObjectEventGraphicsInfo_Coach,
+    [OBJ_EVENT_GFX_CYRUS] = &gObjectEventGraphicsInfo_Cyrus,
+    [OBJ_EVENT_GFX_GUARD] = &gObjectEventGraphicsInfo_Guard,
+    [OBJ_EVENT_GFX_MAPLE] = &gObjectEventGraphicsInfo_Maple,
+    [OBJ_EVENT_GFX_MARIO] = &gObjectEventGraphicsInfo_Mario,
+    [OBJ_EVENT_GFX_TRACTOR_BOAT_BACK_HALF] = &gObjectEventGraphicsInfo_TractorBoatBack,
+    [OBJ_EVENT_GFX_TRACTOR_BOAT_FRONT_HALF] = &gObjectEventGraphicsInfo_TractorBoatFront,
+    [OBJ_EVENT_GFX_QUESTION_MARK] = &gObjectEventGraphicsInfo_QuestionMark,
+    [OBJ_EVENT_GFX_POKEFAN_F_TRACTORS] = &gObjectEventGraphicsInfo_PokeFanF,
+    [OBJ_EVENT_GFX_POKEFAN_M_TRACTORS] = &gObjectEventGraphicsInfo_PokeFanM,
+    [OBJ_EVENT_GFX_LINK_RS_MAY_TRACTORS] = &gObjectEventGraphicsInfo_RubySapphireMayTractors,
+    [OBJ_EVENT_GFX_CAPTAIN] = &gObjectEventGraphicsInfo_Captain,
+    [OBJ_EVENT_GFX_BIKER] = &gObjectEventGraphicsInfo_Biker,
+#if OW_FOLLOWERS_POKEBALLS
+    [OBJ_EVENT_GFX_GREAT_BALL] = &gObjectEventGraphicsInfo_GreatBall,
+    [OBJ_EVENT_GFX_ULTRA_BALL] = &gObjectEventGraphicsInfo_UltraBall,
+    [OBJ_EVENT_GFX_NET_BALL] = &gObjectEventGraphicsInfo_NetBall,
+    [OBJ_EVENT_GFX_DIVE_BALL] = &gObjectEventGraphicsInfo_DiveBall,
+    [OBJ_EVENT_GFX_DUSK_BALL] = &gObjectEventGraphicsInfo_DuskBall,
+    [OBJ_EVENT_GFX_QUICK_BALL] = &gObjectEventGraphicsInfo_QuickBall,
+    [OBJ_EVENT_GFX_TIMER_BALL] = &gObjectEventGraphicsInfo_TimerBall,
+#else
+    [OBJ_EVENT_GFX_GREAT_BALL] = &gObjectEventGraphicsInfo_PokeBall,
+    [OBJ_EVENT_GFX_ULTRA_BALL] = &gObjectEventGraphicsInfo_PokeBall,
+    [OBJ_EVENT_GFX_NET_BALL] = &gObjectEventGraphicsInfo_PokeBall,
+    [OBJ_EVENT_GFX_DIVE_BALL] = &gObjectEventGraphicsInfo_PokeBall,
+    [OBJ_EVENT_GFX_DUSK_BALL] = &gObjectEventGraphicsInfo_PokeBall,
+    [OBJ_EVENT_GFX_QUICK_BALL] = &gObjectEventGraphicsInfo_PokeBall,
+    [OBJ_EVENT_GFX_TIMER_BALL] = &gObjectEventGraphicsInfo_PokeBall,
+#endif // OW_FOLLOWERS_POKEBALLS
 #if IS_FRLG
     [OBJ_EVENT_GFX_RED_NORMAL] =               &gObjectEventGraphicsInfo_RedNormal,
     [OBJ_EVENT_GFX_RED_BIKE] =                 &gObjectEventGraphicsInfo_RedBike,
@@ -795,17 +847,15 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_ROCKET_F]                 = &gObjectEventGraphicsInfo_RocketF,
     [OBJ_EVENT_GFX_GBA_KID]                  = &gObjectEventGraphicsInfo_GBAKid,
     [OBJ_EVENT_GFX_POKE_MANIAC_FRLG]         = &gObjectEventGraphicsInfo_PokeManiacFrlg,
-    [OBJ_EVENT_GFX_BIKER]                    = &gObjectEventGraphicsInfo_Biker,
     [OBJ_EVENT_GFX_BLACK_BELT_FRLG]          = &gObjectEventGraphicsInfo_BlackBeltFrlg,
     [OBJ_EVENT_GFX_SCIENTIST]                = &gObjectEventGraphicsInfo_Scientist,
     [OBJ_EVENT_GFX_HIKER_FRLG]               = &gObjectEventGraphicsInfo_HikerFrlg,
     [OBJ_EVENT_GFX_FISHER]                   = &gObjectEventGraphicsInfo_Fisher,
     [OBJ_EVENT_GFX_CHANNELER]                = &gObjectEventGraphicsInfo_Channeler,
     [OBJ_EVENT_GFX_CHEF]                     = &gObjectEventGraphicsInfo_Chef,
-    [OBJ_EVENT_GFX_POLICEMAN]                = &gObjectEventGraphicsInfo_Policeman,
+    [OBJ_EVENT_GFX_POLICEMAN]                = &gObjectEventGraphicsInfo_PolicemanFrlg,
     [OBJ_EVENT_GFX_GENTLEMAN_FRLG]           = &gObjectEventGraphicsInfo_GentlemanFrlg,
     [OBJ_EVENT_GFX_SAILOR_FRLG]              = &gObjectEventGraphicsInfo_SailorFrlg,
-    [OBJ_EVENT_GFX_CAPTAIN]                  = &gObjectEventGraphicsInfo_Captain,
     [OBJ_EVENT_GFX_NURSE_FRLG]               = &gObjectEventGraphicsInfo_NurseFrlg,
     [OBJ_EVENT_GFX_CABLE_CLUB_RECEPTIONIST]  = &gObjectEventGraphicsInfo_CableClubReceptionist,
     [OBJ_EVENT_GFX_UNION_ROOM_RECEPTIONIST]  = &gObjectEventGraphicsInfo_UnionRoomReceptionist,

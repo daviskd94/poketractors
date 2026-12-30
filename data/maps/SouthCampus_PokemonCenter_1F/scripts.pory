@@ -1,1 +1,75 @@
-mapscripts SouthCampus_PokemonCenter_1F_MapScripts {}
+mapscripts SouthCampus_PokemonCenter_1F_MapScripts{
+    MAP_SCRIPT_ON_TRANSITION: SouthCampus_PokemonCenter_1F_OnTransition
+    MAP_SCRIPT_ON_RESUME: CableClub_OnResume
+}
+
+script SouthCampus_PokemonCenter_1F_OnTransition{
+    setrespawn(HEAL_LOCATION_SOUTH_CAMPUS)
+    end
+}
+
+text SouthCampus_PokemonCenter_1F_Joy {
+	"Nurse Joy"
+}
+
+script SouthCampus_PokemonCenter_1F_EventScript_NurseJoy {
+    setvar(VAR_0x800B, LOCALID_SOUTH_CAMPUS_POKEMON_CENTER_1F_NURSE)
+    call(SouthCampus_PokemonCenter_1F_NurseGreeting)
+    waitmessage
+    waitbuttonpress
+    applymovement (OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown)
+    waitmovement(0)
+    release
+    end
+}
+
+// Restore the original daypart greetings here without changing other centers.
+script SouthCampus_PokemonCenter_1F_NurseGreeting {
+    lock
+    faceplayer
+    setvar(VAR_0x8004, 0)
+    specialvar(VAR_RESULT, CountPlayerTrainerStars)
+    setspeaker(SP_NAME_NURSE_JOY)
+    if (var(VAR_RESULT) == 4) {
+        call(EventScript_PkmnCenterNurse_GoldCard)
+    }
+    else {
+        gettimeofday
+        if (var(VAR_0x8000) == TIME_NIGHT) {
+            msgbox(format("Welcome to the Pokémon Center.\nYou're up late!\pWould you like to rest your Pokémon?"), MSGBOX_YESNO)
+        }
+        else {
+            if (var(VAR_0x8000) == TIME_MORNING) {
+                msgbox(format("Good morning! Welcome to\nthe Pokémon Center.\pWould you like to rest your Pokémon?"), MSGBOX_YESNO)
+            }
+            else {
+                msgbox(format("Welcome to the Pokémon Center.\pWould you like to rest your Pokémon?"), MSGBOX_YESNO)
+            }
+        }
+        if (var(VAR_RESULT) == YES) {
+            call(EventScript_PkmnCenterNurse_HealPkmn)
+        }
+        else {
+            call(EventScript_PkmnCenterNurse_Goodbye)
+        }
+    }
+    return
+}
+
+script SouthCampus_PokemonCenter_1F_NPC1 {
+    lock
+    faceplayer
+    msgbox(format("This is a great place to relax in between classes!"))
+    closemessage
+    release
+    end
+}
+
+script SouthCampus_PokemonCenter_1F_NPC2 {
+    lock
+    faceplayer
+    msgbox(format("Talk to Nurse Joy if your Pokémon are injured.\pShe'll heal them up free of charge!"))
+    closemessage
+    release
+    end
+}

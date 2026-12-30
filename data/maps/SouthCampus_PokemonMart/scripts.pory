@@ -1,1 +1,46 @@
-mapscripts SouthCampus_PokemonMart_MapScripts {}
+mapscripts SouthCampus_PokemonMart_MapScripts
+{
+
+}
+
+script SouthCampus_PokemonMart_Clerk {
+    lock
+    faceplayer
+    //setspeaker(SP_NAME_MART_VENDOR)
+    msgbox("Welcome!\nHow may I serve you?")
+    waitmessage
+    if (flag(FLAG_POKEBALLS_UNLOCKED)) {
+        pokemart(SouthCampus_PokemonMart_ExpandedItems)
+    }
+    else {
+        pokemart(SouthCampus_PokemonMart_BasicItems)
+    }
+    //setspeaker(SP_NAME_MART_VENDOR)
+    msgbox("Please come again.")
+    release
+    end
+}
+
+script SouthCampus_PokemonMart_NPC1 {
+    lock
+    faceplayer
+    msgbox(format("So many useful items for sale!"))
+    closemessage
+    release
+    end
+}
+
+mart SouthCampus_PokemonMart_BasicItems {
+    ITEM_POTION
+    ITEM_ANTIDOTE
+    ITEM_PARALYZE_HEAL
+    ITEM_AWAKENING
+}
+
+mart SouthCampus_PokemonMart_ExpandedItems {
+    ITEM_POKE_BALL
+    ITEM_POTION
+    ITEM_ANTIDOTE
+    ITEM_PARALYZE_HEAL
+    ITEM_AWAKENING
+}

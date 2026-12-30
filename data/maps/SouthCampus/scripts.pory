@@ -1,1 +1,335 @@
-mapscripts SouthCampus_MapScripts {}
+mapscripts SouthCampus_MapScripts {
+	 MAP_SCRIPT_ON_TRANSITION {
+        if (var(VAR_SOUTH_CAMPUS_STATE) >= 1) {
+			setobjectxyperm(LOCALID_SOUTH_CAMPUS_FAT_MAN, 26, 30)
+			setobjectmovementtype(LOCALID_SOUTH_CAMPUS_FAT_MAN, MOVEMENT_TYPE_WANDER_AROUND)
+		}
+	 }
+}
+
+script SouthCampus_MoveToBattle1 {
+	call(SouthCampus_HearBattle)
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_left*5, walk_fast_up*11, walk_fast_left*7, face_up))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_fast_left*6, walk_fast_up*11, walk_fast_left*6, face_up))
+	waitmovement(0)
+	call (SouthCampus_ApproachBattle)
+}
+
+script SouthCampus_MoveToBattle2 {
+	call(SouthCampus_HearBattle)
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_left*5, walk_fast_up*12, walk_fast_left*7, face_up))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_fast_left*6, walk_fast_up*12, walk_fast_left*6, face_up))
+	waitmovement(0)
+	call (SouthCampus_ApproachBattle)
+}
+
+script SouthCampus_MoveToBattle3 {
+	call(SouthCampus_HearBattle)
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_left*5, walk_fast_up*13, walk_fast_left*7, face_up))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_fast_left*6, walk_fast_up*13, walk_fast_left*6, face_up))
+	waitmovement(0)
+	call (SouthCampus_ApproachBattle)
+}
+
+script SouthCampus_MoveToBattle4 {
+	call(SouthCampus_HearBattle)
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_left*5, walk_fast_up*14, walk_fast_left*7, face_up))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_fast_left*6, walk_fast_up*14, walk_fast_left*6, face_up))
+	waitmovement(0)
+	call (SouthCampus_ApproachBattle)
+}
+
+script SouthCampus_MoveToBattle5 {
+	call(SouthCampus_HearBattle2)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_down))
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_down, walk_fast_left))
+	waitmovement(0)
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_left*8, walk_fast_up*12, walk_fast_left*7, face_up))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_fast_down, walk_fast_left*8, walk_fast_up*12, walk_fast_left*6, face_up))
+	waitmovement(0)
+	call (SouthCampus_ApproachBattle)
+}
+
+script SouthCampus_MoveToBattle6 {
+	call(SouthCampus_HearBattle2)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_up))
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_up, walk_fast_left))
+	waitmovement(0)
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_left*8, walk_fast_up*11, walk_fast_left*7, face_up))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_fast_up, walk_fast_left*8, walk_fast_up*11, walk_fast_left*6, face_up))
+	waitmovement(0)
+	call (SouthCampus_ApproachBattle)
+}
+
+script SouthCampus_MoveToBattle7 {
+	call(SouthCampus_HearBattle2)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_up))
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_up, walk_fast_left))
+	waitmovement(0)
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_left*8, walk_fast_up*12, walk_fast_left*7, face_up))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_fast_up, walk_fast_left*8, walk_fast_up*12, walk_fast_left*6, face_up))
+	waitmovement(0)
+	call (SouthCampus_ApproachBattle)
+}
+
+script SouthCampus_MoveToBattle8 {
+	call(SouthCampus_HearBattle2)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_up))
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_up, walk_fast_left))
+	waitmovement(0)
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_fast_left*8, walk_fast_up*13, walk_fast_left*7, face_up))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_fast_up, walk_fast_left*8, walk_fast_up*13, walk_fast_left*6, face_up))
+	waitmovement(0)
+	call (SouthCampus_ApproachBattle)
+}
+
+script SouthCampus_HearBattle {
+	lock
+	//applymovement(LOCALID_SOUTH_CAMPUS_FAT_MAN, moves(face_up))
+	setspeaker(SP_NAME_UNKNOWN)
+	msgbox(format("Go, Meowth!"))
+	playmoncry(SPECIES_MEOWTH, 0)
+	waitmoncry
+	delay(10)
+	closemessage
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(emote_exclamation_mark))
+	playse(SE_PIN)
+    waitse
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    waitmovement(0)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(jump_in_place_left))
+	playse(SE_LEDGE)
+	waitmovement(0)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(jump_in_place_left))
+	playse(SE_LEDGE)
+	waitmovement(0)
+	setspeaker(SP_NAME_TRACIE)
+	msgbox(format("{PLAYER}, did you hear that?\pIt sounds like a Pokémon battle\njust started!\pLet's check it out!"))
+	closemessage
+	return
+}
+
+script SouthCampus_HearBattle2 {
+	lock
+	//applymovement(LOCALID_SOUTH_CAMPUS_FAT_MAN, moves(face_up))
+	setspeaker(SP_NAME_UNKNOWN)
+	msgbox(format("Go, Meowth!"))
+	playmoncry(SPECIES_MEOWTH, 0)
+	waitmoncry
+	delay(10)
+	closemessage
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_left, emote_exclamation_mark))
+	playse(SE_PIN)
+    waitse
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
+    waitmovement(0)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(jump_in_place_left))
+	playse(SE_LEDGE)
+	waitmovement(0)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(jump_in_place_left))
+	playse(SE_LEDGE)
+	waitmovement(0)
+	setspeaker(SP_NAME_TRACIE)
+	msgbox(format("{PLAYER}, did you hear that?\pIt sounds like a Pokémon battle\njust started!\pLet's check it out!"))
+	closemessage
+	return
+}
+
+
+
+script SouthCampus_ApproachBattle {
+	setspeaker(SP_NAME_TRACIE)
+	msgbox(format("I knew it!\nLet's watch!"))
+	closemessage
+	special (SpawnCameraObject)
+	setobjectxy(LOCALID_CAMERA, 23, 29)
+	playbgm(CUS_VS_TRAINER, FALSE)
+	applymovement(LOCALID_CAMERA, moves(walk_fast_up*3))
+	waitmovement(0)
+	setspeaker(SP_NAME_YOUNGSTER)
+	msgbox(format("My Meowth is way stronger!\nHe's going to win for sure!"))
+	setspeaker(SP_NAME_LASS)
+	msgbox(format("Don't get overconfident.\pI'll bet you've never seen a\nMeowth like mine before!"))
+	closemessage
+	applymovement(LOCALID_CAMERA, moves(walk_fast_down*3))
+	waitmovement(0)
+	setspeaker(SP_NAME_TRACIE)
+	msgbox(format("I've never seen a Meowth like her's before, either.\pI wonder why it looks so different…"))
+	closemessage
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_left))
+	applymovement(LOCALID_SOUTH_CAMPUS_FAT_MAN, moves(face_right))
+	waitmovement(0)
+	setspeaker(SP_NAME_MAN)
+	msgbox(format("Some Pokémon come in different varieties depending on their habitat.\pHer Meowth is a {COLOR RED}Dark-type {COLOR DARK_GRAY}and his is a {COLOR RED}Normal-type.\p{COLOR DARK_GRAY}Neither Meowth has a type advantage against the other, so it's been a good battle so far!"))
+	setspeaker(SP_NAME_TRACIE)
+	msgbox(format("Oh, that makes sense!\pIt's so neat that Pokémon of the same species can be different types!"))
+	closemessage
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_up))
+	applymovement(LOCALID_SOUTH_CAMPUS_FAT_MAN, moves(face_up))
+	applymovement(LOCALID_CAMERA, moves(walk_fast_up*3))
+	waitmovement(0)
+	call(SouthCampus_MeowthBattle)
+}
+
+script SouthCampus_MeowthBattle {
+	setspeaker(SP_NAME_YOUNGSTER)
+	msgbox(format("Meowth, use Scratch!"))
+	closemessage
+	playmoncry(SPECIES_MEOWTH, 0)
+	waitmoncry
+	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH, moves(slide_right*2))
+	waitmovement(0)
+	playse(SE_M_SCRATCH)
+	waitse
+	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH, moves(slide_left*2, face_right))
+	waitmovement(0)
+	setspeaker(SP_NAME_LASS)
+	msgbox(format("Meowth, use Pay Day!"))
+	closemessage
+	playmoncry(SPECIES_MEOWTH_ALOLA, 0)
+	waitmoncry
+	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, moves(slide_left*2))
+	waitmovement(0)
+	playse(SE_M_PAY_DAY)
+	waitse
+	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, moves(slide_right*2, face_left))
+	waitmovement(0)
+	delay(40)
+	playmoncry(SPECIES_MEOWTH, CRY_MODE_FAINT)
+	waitmoncry
+	playse(SE_FAINT)
+	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH, moves(enter_pokeball))
+	waitmovement(0)
+	hideobjectat(LOCALID_SOUTH_CAMPUS_MEOWTH, MAP_SOUTH_CAMPUS)
+	removeobject(LOCALID_SOUTH_CAMPUS_MEOWTH)
+	delay(40)
+	fadedefaultbgm
+	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, moves(enter_pokeball))
+	waitmovement(0)
+	hideobjectat(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, MAP_SOUTH_CAMPUS)
+	removeobject(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA)
+    setflag(FLAG_HIDE_MEOWTHS)
+	setspeaker(SP_NAME_YOUNGSTER)
+	msgbox(format("Aww, darn!\nOh well.\pCan't win them all.\nThanks for the battle!"))
+	setspeaker(SP_NAME_LASS)
+	msgbox(format("Same to you!\nIt was fun!"))
+	closemessage
+	applymovement(LOCALID_SOUTH_CAMPUS_LASS, moves(walk_right*5))
+	applymovement(LOCALID_SOUTH_CAMPUS_YOUNGSTER, moves(walk_right*12))
+	applymovement(LOCALID_CAMERA, moves(walk_fast_down*3))
+	delay(20)
+	setspeaker(SP_NAME_TRACIE)
+	msgbox(format("That was such a great battle!\nI'm all fired up!"))
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_left))
+	// TODO: Restore Tracie's encounter theme when its song is available.
+	msgbox(format("Hey!\nLet's have a battle!\pIt'll be the first battle of our final year of school, and I can't think of anyone better to have it with!"))
+	closemessage
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up*3, walk_left*3, face_right))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_up*3, walk_right*3, face_left))
+	applymovement(LOCALID_CAMERA, moves(walk_up*3))
+	delay(90)
+	setspeaker(SP_NAME_TRACIE)
+	msgbox(format("Alright, here we go.\nNo holding back!"))
+	closemessage
+	setflag(FLAG_HIDE_SOUTH_CAMPUS_TRAINERS)
+	setflag(FLAG_WHITEOUT_CONTINUE)
+	trainerbattle_no_intro(TRAINER_TRACIE_SOUTH_CAMPUS, format("Looks like I still have some\ncatching up to do!"))
+	clearflag(FLAG_WHITEOUT_CONTINUE)
+	special(RemoveCameraObject)
+	call(SouthCampus_TraciePostBattle)
+
+}
+
+script SouthCampus_TraciePostBattle {
+	special (SpawnCameraObject)
+	hideobjectat(LOCALID_SOUTH_CAMPUS_LASS, MAP_SOUTH_CAMPUS)
+	removeobject(LOCALID_SOUTH_CAMPUS_LASS)
+	hideobjectat(LOCALID_SOUTH_CAMPUS_YOUNGSTER, MAP_SOUTH_CAMPUS)
+	removeobject(LOCALID_SOUTH_CAMPUS_YOUNGSTER)
+	setobjectxy(LOCALID_CAMERA, 23, 26)
+	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_right*3))
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_left*3))
+	waitmovement(0)
+	specialvar(VAR_RESULT, GetBattleOutcome)
+	if (var(VAR_RESULT) == B_OUTCOME_LOST || var(VAR_RESULT) == B_OUTCOME_DREW) {
+		setspeaker(SP_NAME_TRACIE)
+		msgbox(format("Thanks for the battle!\pBut, I could tell you were\nholding back!\pYou better not do that again!\pI can't wait to battle again once our journeys start!\pLet me heal your Pokémon quick!"))
+		closemessage
+		call(SouthCampus_HealParty)
+	}
+	else {
+		setspeaker(SP_NAME_TRACIE)
+		msgbox(format("That was so much fun!\pI can't wait to battle again once our journeys start!\pLet me heal your Pokémon quick!"))
+		closemessage
+		call(SouthCampus_HealParty)
+	}
+	setspeaker(SP_NAME_TRACIE)
+	msgbox(format("I'm going to go on ahead to {COLOR GREEN}North Campus{COLOR DARK_GRAY} for orientation.\pTry not to take too long getting there. You don't want to be late!\pSee you soon!"))
+	closemessage
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_right*8))
+	waitmovement(0)
+	special(RemoveCameraObject)
+	destroyfollowernpc
+	setvar(VAR_SOUTH_CAMPUS_STATE, 1)
+	setrespawn(HEAL_LOCATION_SOUTH_CAMPUS)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
+	release
+	end
+}
+
+script SouthCampus_HealParty {
+		fadescreenswapbuffers(FADE_TO_BLACK)
+		playse(SE_USE_ITEM)
+		waitse
+		fadescreenswapbuffers(FADE_FROM_BLACK)
+		special(HealPlayerParty)
+}
+
+script SouthCampus_NPC1 {
+	lock
+	faceplayer
+	msgbox(format("Hi, {PLAYER}! Hard to believe it's senior year.\pGood luck on your journey ahead!"))
+	closemessage
+	release
+	end
+}
+
+script SouthCampus_NPC2 {
+	lock
+	faceplayer
+	msgbox(format("Hey! Have you heard about “trsfu”?\pIt's the new thing!\nIt means, “I'm ready to go!”"))
+	closemessage
+	release
+	end
+}
+
+script SouthCampus_NPC3 {
+	lock
+	faceplayer
+	msgbox(format("That was a great battle you had back there!\pI hope I can be as good as you one day."))
+	closemessage
+	release
+	end
+}
+
+script SouthCampus_NPC4 {
+	lock
+	faceplayer
+	msgbox(format("Not now, {PLAYER}!\nI'm busy studying for my exams!"))
+	closemessage
+	release
+	end
+}
+
+script SouthCampus_NPC5 {
+	lock
+	faceplayer
+	msgbox(format("I used to hang out here all the time as a freshman.\pMy friends and I would race alongside the shoreline.\pFeels weird knowing this is my last year here."))
+	closemessage
+	release
+	end
+}

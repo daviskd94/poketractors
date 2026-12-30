@@ -73,6 +73,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(MEOWTH_ALOLA)",
       "x": 25,
       "y": 26,
@@ -81,7 +82,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "LIGHT_TYPE_BALL",
+      "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
       "flag": "FLAG_HIDE_MEOWTHS"
     },
@@ -190,6 +191,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_SOUTH_CAMPUS_BOY_2",
       "graphics_id": "OBJ_EVENT_GFX_BOY_2",
       "x": 52,
       "y": 37,
@@ -199,23 +201,25 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "SouthCampus_NPC5",
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_SOUTH_CAMPUS_BEAUTY",
       "graphics_id": "OBJ_EVENT_GFX_BEAUTY",
       "x": 43,
       "y": 22,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
+      "movement_range_x": 1,
+      "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "SouthCampus_NPC2",
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_SOUTH_CAMPUS_SUPER_NERD",
       "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD",
       "x": 34,
       "y": 29,
@@ -225,10 +229,11 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "SouthCampus_NPC4",
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_SOUTH_CAMPUS_YOUNGSTER",
       "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
       "x": 20,
       "y": 26,
@@ -242,6 +247,7 @@
       "flag": "FLAG_HIDE_SOUTH_CAMPUS_TRAINERS"
     },
     {
+      "local_id": "LOCALID_SOUTH_CAMPUS_LASS",
       "graphics_id": "OBJ_EVENT_GFX_LASS",
       "x": 27,
       "y": 26,
@@ -255,6 +261,7 @@
       "flag": "FLAG_HIDE_SOUTH_CAMPUS_TRAINERS"
     },
     {
+      "local_id": "LOCALID_SOUTH_CAMPUS_FAT_MAN",
       "graphics_id": "OBJ_EVENT_GFX_FAT_MAN",
       "x": 21,
       "y": 29,
@@ -264,23 +271,25 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "SouthCampus_NPC3",
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_SOUTH_CAMPUS_GIRL_2",
       "graphics_id": "OBJ_EVENT_GFX_GIRL_2",
       "x": 19,
       "y": 41,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "SouthCampus_NPC1",
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_SOUTH_CAMPUS_MEOWTH",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(MEOWTH)",
       "x": 22,
       "y": 26,
@@ -350,6 +359,96 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
-  "bg_events": []
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 35,
+      "y": 40,
+      "elevation": 0,
+      "var": "VAR_SOUTH_CAMPUS_STATE",
+      "var_value": "0",
+      "script": "SouthCampus_MoveToBattle1"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 42,
+      "elevation": 0,
+      "var": "VAR_SOUTH_CAMPUS_STATE",
+      "var_value": "0",
+      "script": "SouthCampus_MoveToBattle7"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 41,
+      "elevation": 0,
+      "var": "VAR_SOUTH_CAMPUS_STATE",
+      "var_value": "0",
+      "script": "SouthCampus_MoveToBattle6"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 40,
+      "elevation": 0,
+      "var": "VAR_SOUTH_CAMPUS_STATE",
+      "var_value": "0",
+      "script": "SouthCampus_MoveToBattle5"
+    },
+    {
+      "type": "trigger",
+      "x": 35,
+      "y": 43,
+      "elevation": 0,
+      "var": "VAR_SOUTH_CAMPUS_STATE",
+      "var_value": "0",
+      "script": "SouthCampus_MoveToBattle4"
+    },
+    {
+      "type": "trigger",
+      "x": 35,
+      "y": 42,
+      "elevation": 0,
+      "var": "VAR_SOUTH_CAMPUS_STATE",
+      "var_value": "0",
+      "script": "SouthCampus_MoveToBattle3"
+    },
+    {
+      "type": "trigger",
+      "x": 35,
+      "y": 41,
+      "elevation": 0,
+      "var": "VAR_SOUTH_CAMPUS_STATE",
+      "var_value": "0",
+      "script": "SouthCampus_MoveToBattle2"
+    },
+    {
+      "type": "trigger",
+      "x": 39,
+      "y": 43,
+      "elevation": 0,
+      "var": "VAR_SOUTH_CAMPUS_STATE",
+      "var_value": "0",
+      "script": "SouthCampus_MoveToBattle8"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 39,
+      "y": 29,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "LilycoveCity_DepartmentStoreRooftop_EventScript_VendingMachine"
+    },
+    {
+      "type": "sign",
+      "x": 40,
+      "y": 29,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "LilycoveCity_DepartmentStoreRooftop_EventScript_VendingMachine"
+    }
+  ]
 }

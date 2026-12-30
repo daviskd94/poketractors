@@ -645,7 +645,7 @@ BattleFrontier_ScottsHouse_Text_SoGladIBroughtYouHere:
 # 323 "data/maps/BattleFrontier_ScottsHouse/scripts.pory"
 BattleFrontier_ScottsHouse_Text_BerryPocketStuffed:
 # 324 "data/maps/BattleFrontier_ScottsHouse/scripts.pory"
-	.string "Your BERRY POCKET seems to\n"
+	.string "Your Berry Pocket seems to\n"
 # 325 "data/maps/BattleFrontier_ScottsHouse/scripts.pory"
 	.string "be stuffed.$"
 # 326 "data/maps/BattleFrontier_ScottsHouse/scripts.pory"

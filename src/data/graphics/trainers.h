@@ -585,6 +585,9 @@ const union AnimCmd *const sBackAnims_OldManPokedude[] = {
         .animation = anim,                                                                   \
     }}
 
+const u32 gTrainerFrontPic_Tracie[] = INCGFX_U32("graphics/trainers/front_pics/tracie.png", ".4bpp.smol");
+const u16 gTrainerPalette_Tracie[] = INCGFX_U16("graphics/trainers/front_pics/tracie.png", ".gbapal");
+
 const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
 {
     [TRAINER_PIC_NONE] =
@@ -1227,5 +1230,9 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_PAINTER_FRLG] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_PainterFrlg, gTrainerPalette_PainterFrlg),
+    },
+    [TRAINER_PIC_TRACIE] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Tracie, gTrainerPalette_Tracie),
     },
 };

@@ -258,48 +258,46 @@ Player_Dorm_EventScript_CheckPlayersPC::
 # 137 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	special BedroomPC
 # 138 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
-	waitstate
-# 139 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	releaseall
 	end
 
 
 Player_Dorm_Trigger_CantLeave::
-# 144 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 143 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	lock
-# 145 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 144 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	msgbox Player_Dorm_Trigger_CantLeave_Text_0
-# 146 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 145 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	closemessage
-# 147 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 146 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Player_Dorm_Trigger_CantLeave_Movement_0
-# 148 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 147 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	waitmovement 0
-# 149 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 148 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	release
 	end
 
 
 Player_Dorm_NintendoSwitch::
-# 154 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 153 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	msgbox Player_Dorm_NintendoSwitch_Text_0
-# 155 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 154 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	release
 	end
 
 
 Player_Dorm_Drawers::
-# 160 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 159 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	msgbox Player_Dorm_Drawers_Text_0
-# 161 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 160 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	release
 	end
 
 
 EventScript_New_TV::
-# 166 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 165 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	msgbox EventScript_New_TV_Text_0
-# 167 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 166 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	release
 	end
 
@@ -386,9 +384,9 @@ Player_Dorm_Enter_Tracie_Movement_3:
 	walk_fast_left
 	step_end
 
-# 147 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 146 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 Player_Dorm_Trigger_CantLeave_Movement_0:
-# 147 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 146 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	walk_up
 	step_end
 
@@ -414,16 +412,18 @@ Player_Dorm_Enter_Tracie_Text_1:
 
 Player_Dorm_Enter_Tracie_Text_2:
 # 74 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
-	.string "I can’t believe it…\n"
-	.string "Me… Tracie!\p"
-	.string "Soon to be grad and official Pokémon\n"
-	.string "Trainer!$"
+	.string "Remember when we were kids,\n"
+	.string "dreaming about becoming Pokémon\l"
+	.string "Trainers?\p"
+	.string "Just one more year, and we'll actually\n"
+	.string "be doing it!$"
 
 Player_Dorm_Enter_Tracie_Text_3:
 # 79 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
-	.string "Well, what are we waiting for!?\p"
-	.string "Grab {COLOR GREEN}Eevee {COLOR DARK_GRAY}and let's go!\n"
-	.string "I'm so excited!$"
+	.string "Anyway, enough standing around!\p"
+	.string "Grab {COLOR GREEN}Eevee {COLOR DARK_GRAY}and meet me outside!\p"
+	.string "I'm not letting you make us\n"
+	.string "late on our first day!$"
 
 Player_Dorm_Take_Eevee_Text_0:
 # 114 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
@@ -438,22 +438,22 @@ Player_Dorm_EventScript_CheckPlayersPC_Text_0:
 	.string "{PLAYER} booted up the laptop.$"
 
 Player_Dorm_Trigger_CantLeave_Text_0:
-# 145 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 144 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	.string "You can't leave without {COLOR GREEN}Eevee {COLOR DARK_GRAY}.$"
 
 Player_Dorm_NintendoSwitch_Text_0:
-# 154 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 153 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	.string "It's a Nintendo Switch 2.\p"
 	.string "There are two JoyCons\n"
 	.string "attached to the sides.$"
 
 Player_Dorm_Drawers_Text_0:
-# 160 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 159 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	.string "The drawers are filled with clothes and\n"
 	.string "school supplies.$"
 
 EventScript_New_TV_Text_0:
-# 166 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
+# 165 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
 	.string "Mom would like this show…\n"
 	.string "… … …\p"
 	.string "Time to go!$"

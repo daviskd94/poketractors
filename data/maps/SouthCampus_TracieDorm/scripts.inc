@@ -140,9 +140,8 @@ TracieDorm_Enter_Text_1:
 
 TracieDorm_Enter_Text_2:
 # 22 "data/maps/SouthCampus_TracieDorm/scripts.pory"
-	.string "Here {PLAYER}, I actually have a second\n"
-	.string "one.\p"
-	.string "I'd like you to have it!$"
+	.string "Here {PLAYER}, I have an extra one.\p"
+	.string "It's all yours!$"
 
 TracieDorm_Enter_Text_3:
 # 25 "data/maps/SouthCampus_TracieDorm/scripts.pory"
@@ -151,13 +150,15 @@ TracieDorm_Enter_Text_3:
 
 TracieDorm_Enter_Text_4:
 # 28 "data/maps/SouthCampus_TracieDorm/scripts.pory"
-	.string "You can keep track of anything you've\n"
-	.string "been asked to do!\p"
+	.string "You know how I forget things\n"
+	.string "all the time?\n"
+	.string "This helps me keep track of everything!\p"
 	.string "Just press {START_BUTTON} and select {COLOR BLUE}Quest Log {COLOR DARK_GRAY}\n"
 	.string "to view your requests!\p"
-	.string "You can press {R_BUTTON} to filter them too.\p"
-	.string "Why don't we test it out and\n"
-	.string "add one for orientation!$"
+	.string "You can even press {R_BUTTON} to filter\n"
+	.string "them too.\p"
+	.string "Let's add orientation as our\n"
+	.string "first entry!$"
 
 TracieDorm_Enter_Text_5:
 # 33 "data/maps/SouthCampus_TracieDorm/scripts.pory"
@@ -167,12 +168,12 @@ TracieDorm_Enter_Text_5:
 TracieDorm_Enter_Text_6:
 # 37 "data/maps/SouthCampus_TracieDorm/scripts.pory"
 	.string "Easy! Right?\p"
-	.string "Anyways, we can't lag too far behind\n"
-	.string "Rotcart.\p"
-	.string "{COLOR GREEN}Orientation{COLOR DARK_GRAY} is starting soon,\n"
-	.string "after all.\p"
+	.string "Anyway, knowing Rotcart, he's probably\n"
+	.string "halfway to {COLOR GREEN}North Campus{COLOR DARK_GRAY} by now.\p"
+	.string "We'd better get going before\n"
+	.string "{COLOR GREEN}Orientation{COLOR DARK_GRAY} starts!\p"
 	.string "Lead the way!\n"
-	.string "I'll follow.$"
+	.string "I'm right behind you!$"
 
 TracieDorm_TracieFollowDialogue_Text_0:
 # 48 "data/maps/SouthCampus_TracieDorm/scripts.pory"

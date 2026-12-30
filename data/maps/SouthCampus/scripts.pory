@@ -147,23 +147,23 @@ script SouthCampus_ApproachBattle {
 	applymovement(LOCALID_CAMERA, moves(walk_fast_up*3))
 	waitmovement(0)
 	setspeaker(SP_NAME_YOUNGSTER)
-	msgbox(format("My Pidgey is way stronger!\nHe's going to win for sure!"))
+	msgbox(format("My Pidgey and I have been training\nall week!\pThere's no way we're losing!"))
 	setspeaker(SP_NAME_LASS)
-	msgbox(format("Don't get overconfident.\pYou haven't seen what my\nHoothoot can do!"))
+	msgbox(format("Oh, is that so?\pYou haven't even seen what my\nHoothoot can do!"))
 	closemessage
 	applymovement(LOCALID_CAMERA, moves(walk_fast_down*3))
 	waitmovement(0)
 	setspeaker(SP_NAME_TRACIE)
-	msgbox(format("A Hoothoot!\pI've heard they are around, but\nI haven't seen one before."))
+	msgbox(format("Wow, a Hoothoot!\pI've heard they live around here,\nbut I've never actually seen one!"))
 	closemessage
 	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_left))
 	applymovement(LOCALID_SOUTH_CAMPUS_FAT_MAN, moves(face_right))
 	waitmovement(0)
 	setspeaker(SP_NAME_MAN)
-	msgbox(format("Hoothoot can be found all over the place at night!\pPidgey, on the other hand, can only be found during the day."))
+	msgbox(format("That's not too surprising!\pHoothoot are a common sight around here once the sun goes down.\pPidgey, on the other hand, only come\nout during the day."))
 	setspeaker(SP_NAME_TRACIE)
-	msgbox(format("Oh, that makes sense!\pMy Buneary and I only train during the day!"))
+	msgbox(format("Oh, no wonder!\pBuneary and I always finish training before dark.\pMaybe we should start exploring at night, too!"))
 	closemessage
 	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_up))
@@ -225,7 +225,7 @@ script SouthCampus_MeowthBattle {
 	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_left))
 	// TODO: Restore Tracie's encounter theme when its song is available.
-	msgbox(format("Hey!\nLet's have a battle!\pIt'll be the first battle of our final year of school, and I can't think of anyone better to have it with!"))
+	msgbox(format("Hey!\nHow about you and me?\pLet's start our senior year the same way we started freshman year!\pUnless you're scared of losing!"))
 	closemessage
 	applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up*3, walk_left*3, face_right))
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_up*3, walk_right*3, face_left))
@@ -256,18 +256,18 @@ script SouthCampus_TraciePostBattle {
 	specialvar(VAR_RESULT, GetBattleOutcome)
 	if (var(VAR_RESULT) == B_OUTCOME_LOST || var(VAR_RESULT) == B_OUTCOME_DREW) {
 		setspeaker(SP_NAME_TRACIE)
-		msgbox(format("Thanks for the battle!\pBut, I could tell you were\nholding back!\pYou better not do that again!\pI can't wait to battle again once our journeys start!\pLet me heal your Pokémon quick!"))
+		msgbox(format("Thanks for the battle!\pBut, I could tell you were\nholding back!\pYou better not do that again!\nNext time, I want your best!\pLet me heal your Pokémon quick!"))
 		closemessage
 		call(SouthCampus_HealParty)
 	}
 	else {
 		setspeaker(SP_NAME_TRACIE)
-		msgbox(format("That was so much fun!\pI can't wait to battle again once our journeys start!\pLet me heal your Pokémon quick!"))
+		msgbox(format("That was so much fun!\pBuneary and I are going to have to work even harder if we want to catch up!\pLet me heal your Pokémon quick!"))
 		closemessage
 		call(SouthCampus_HealParty)
 	}
 	setspeaker(SP_NAME_TRACIE)
-	msgbox(format("I'm going to go on ahead to {COLOR GREEN}North Campus{COLOR DARK_GRAY} for orientation.\pTry not to take too long getting there. You don't want to be late!\pSee you soon!"))
+	msgbox(format("Oh, shoot! {COLOR GREEN}Orientation{COLOR DARK_GRAY}!\pWe have to get to {COLOR GREEN}North Campus{COLOR DARK_GRAY}\nbefore it's too late!.\pDon't spend all morning battling!\nSee you there!"))
 	closemessage
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_right*8))
 	waitmovement(0)

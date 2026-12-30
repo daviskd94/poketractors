@@ -71,12 +71,12 @@ script Player_Dorm_Enter_Tracie {
     applymovement(LOCALID_TRACIE, moves(walk_right*2))
     waitmovement(0)
     setspeaker(SP_NAME_TRACIE)
-    msgbox(format("I can’t believe it…\nMe… Tracie!\pSoon to be grad and official Pokémon Trainer!"))
+    msgbox(format("Remember when we were kids, dreaming about becoming Pokémon Trainers?\pJust one more year, and we'll\nactually be doing it!"))
     closemessage
     applymovement(LOCALID_TRACIE, moves(walk_fast_left*2))
     waitmovement(0)
     setspeaker(SP_NAME_TRACIE)
-    msgbox(format("Well, what are we waiting for!?\pGrab {COLOR GREEN}Eevee {COLOR DARK_GRAY}and let's go!\nI'm so excited!"))
+    msgbox(format("Anyway, enough standing around!\pGrab {COLOR GREEN}Eevee {COLOR DARK_GRAY}and meet me outside!\pI'm not letting you make us\nlate on our first day!"))
     closemessage
     applymovement(LOCALID_TRACIE, Player_Dorm_Tracie_Leaves)
     waitmovement(0)
@@ -135,7 +135,6 @@ script Player_Dorm_EventScript_CheckPlayersPC {
 	playse(SE_PC_ON)
 	msgbox("{PLAYER} booted up the laptop.", MSGBOX_DEFAULT) 
 	special (BedroomPC)
-	waitstate
 	releaseall
 	end
 }

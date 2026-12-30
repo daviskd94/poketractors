@@ -19,13 +19,13 @@ script TracieDorm_Enter {
     applymovement(LOCALID_TRACIE_TRACIE_DORM, moves(walk_left, walk_down))
     waitmovement(0)
     setspeaker(SP_NAME_TRACIE)
-    msgbox(format("Here {PLAYER}, I actually have a second one.\pI'd like you to have it!"))
+    msgbox(format("Here {PLAYER}, I have an extra one.\pIt's all yours!"))
     closemessage
     playfanfare(MUS_OBTAIN_ITEM)
     msgbox(format("{PLAYER} obtained a {COLOR BLUE}Quest Log{COLOR DARK_GRAY}\nfrom Tracie!"))
     waitfanfare
     setspeaker(SP_NAME_TRACIE)
-    msgbox(format("You can keep track of anything you've been asked to do!\pJust press {START_BUTTON} and select {COLOR BLUE}Quest Log {COLOR DARK_GRAY}\nto view your requests!\pYou can press {R_BUTTON} to filter them too.\pWhy don't we test it out and\nadd one for orientation!"))
+    msgbox(format("You know how I forget things\nall the time?\nThis helps me keep track of everything!\pJust press {START_BUTTON} and select {COLOR BLUE}Quest Log {COLOR DARK_GRAY}\nto view your requests!\pYou can even press {R_BUTTON} to filter\nthem too.\pLet's add the {COLOR GREEN}orientation{COLOR DARK_GRAY} as\nour first entry!"))
     closemessage
     setflag (FLAG_SYS_QUEST_MENU_GET) 
     questmenu(QUEST_MENU_SET_ACTIVE, QUEST_ORIENTATION)
@@ -34,7 +34,7 @@ script TracieDorm_Enter {
     waitse
     openquestmenu_active
     setspeaker(SP_NAME_TRACIE)
-    msgbox(format("Easy! Right?\pAnyways, we can't lag too far behind Rotcart.\p{COLOR GREEN}Orientation{COLOR DARK_GRAY} is starting soon,\nafter all.\p Lead the way!\nI'll follow."))
+    msgbox(format("Easy! Right?\pAnyway, knowing Rotcart, he's probably halfway to {COLOR GREEN}North Campus{COLOR DARK_GRAY} by now.\pWe'd better get going before\n{COLOR GREEN}orientation{COLOR DARK_GRAY} starts!\pLead the way!\nI'm right behind you!"))
     closemessage
     setfollowernpc(LOCALID_TRACIE_TRACIE_DORM, FNPC_ALL, TracieDorm_TracieFollowDialogue, 0)
     setflag(FLAG_HIDE_TRACIE)

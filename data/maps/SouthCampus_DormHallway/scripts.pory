@@ -12,7 +12,7 @@ script DormHallway_LeaveDorm {
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_down))
     waitmovement(0)
     setspeaker(SP_NAME_TRACIE)
-    msgbox(format("Ugh! Rotcart…\nWhat an asshole!\pI know he's one of the strongest Trainers in this school, but does he really have to be such a dick?\pAt least you're able to give him a run for his money…\pHe does have a point though,\nwe need to get going!\pFollow me to my room!"))
+    msgbox(format("Ugh! Rotcart…\nWhat an asshole!\pI know he's one of the strongest Trainers in this school, but he could stand to learn some manners!\pAt least you can give him a run\nfor his money…\pAnyway, he's already heading out.\nWe'd better get moving, too.\pCome on! My room's just down here!"))
     closemessage
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
     applymovement(LOCALID_TRACIE_DORM_HALLWAY, moves(walk_right*9, walk_up))

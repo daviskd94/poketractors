@@ -1735,33 +1735,37 @@ SouthCampus_ApproachBattle_Text_0:
 
 SouthCampus_ApproachBattle_Text_1:
 # 150 "data/maps/SouthCampus/scripts.pory"
-	.string "My Pidgey is way stronger!\n"
-	.string "He's going to win for sure!$"
+	.string "My Pidgey and I have been training\n"
+	.string "all week!\p"
+	.string "There's no way we're losing!$"
 
 SouthCampus_ApproachBattle_Text_2:
 # 152 "data/maps/SouthCampus/scripts.pory"
-	.string "Don't get overconfident.\p"
-	.string "You haven't seen what my\n"
+	.string "Oh, is that so?\p"
+	.string "You haven't even seen what my\n"
 	.string "Hoothoot can do!$"
 
 SouthCampus_ApproachBattle_Text_3:
 # 157 "data/maps/SouthCampus/scripts.pory"
-	.string "A Hoothoot!\p"
-	.string "I've heard they are around, but\n"
-	.string "I haven't seen one before.$"
+	.string "Wow, a Hoothoot!\p"
+	.string "I've heard they live around here,\n"
+	.string "but I've never actually seen one!$"
 
 SouthCampus_ApproachBattle_Text_4:
 # 164 "data/maps/SouthCampus/scripts.pory"
-	.string "Hoothoot can be found all over the\n"
-	.string "place at night!\p"
-	.string "Pidgey, on the other hand, can only be\n"
-	.string "found during the day.$"
+	.string "That's not too surprising!\p"
+	.string "Hoothoot are a common sight around\n"
+	.string "here once the sun goes down.\p"
+	.string "Pidgey, on the other hand, only come\n"
+	.string "out during the day.$"
 
 SouthCampus_ApproachBattle_Text_5:
 # 166 "data/maps/SouthCampus/scripts.pory"
-	.string "Oh, that makes sense!\p"
-	.string "My Buneary and I only train during the\n"
-	.string "day!$"
+	.string "Oh, no wonder!\p"
+	.string "Buneary and I always finish training\n"
+	.string "before dark.\p"
+	.string "Maybe we should start exploring at\n"
+	.string "night, too!$"
 
 SouthCampus_MeowthBattle_Text_0:
 # 178 "data/maps/SouthCampus/scripts.pory"
@@ -1791,10 +1795,10 @@ SouthCampus_MeowthBattle_Text_4:
 SouthCampus_MeowthBattle_Text_5:
 # 228 "data/maps/SouthCampus/scripts.pory"
 	.string "Hey!\n"
-	.string "Let's have a battle!\p"
-	.string "It'll be the first battle of our final\n"
-	.string "year of school, and I can't think of\l"
-	.string "anyone better to have it with!$"
+	.string "LHow about you and me?\p"
+	.string "We might as well start our senior year\n"
+	.string "the same way we started freshman year!\p"
+	.string "Unless you're scared of losing!$"
 
 SouthCampus_MeowthBattle_Text_6:
 # 235 "data/maps/SouthCampus/scripts.pory"
@@ -1811,25 +1815,24 @@ SouthCampus_TraciePostBattle_Text_0:
 	.string "Thanks for the battle!\p"
 	.string "But, I could tell you were\n"
 	.string "holding back!\p"
-	.string "You better not do that again!\p"
-	.string "I can't wait to battle again once our\n"
-	.string "journeys start!\p"
+	.string "You better not do that again!\n"
+	.string "Next time, I want your best!\p"
 	.string "Let me heal your Pokémon quick!$"
 
 SouthCampus_TraciePostBattle_Text_1:
 # 265 "data/maps/SouthCampus/scripts.pory"
 	.string "That was so much fun!\p"
-	.string "I can't wait to battle again once our\n"
-	.string "journeys start!\p"
+	.string "Buneary and I are going to have to work\n"
+	.string "even harder if we want to catch up!\p"
 	.string "Let me heal your Pokémon quick!$"
 
 SouthCampus_TraciePostBattle_Text_2:
 # 270 "data/maps/SouthCampus/scripts.pory"
-	.string "I'm going to go on ahead to {COLOR GREEN}North\n"
-	.string "Campus{COLOR DARK_GRAY} for orientation.\p"
-	.string "Try not to take too long getting there.\n"
-	.string "You don't want to be late!\p"
-	.string "See you soon!$"
+	.string "Oh, shoot! {COLOR GREEN}Orientation!{COLOR DARK_GRAY}We have to get\n"
+	.string "to {COLOR GREEN}North Campus{COLOR DARK_GRAY}\n"
+	.string "before it's too late!.\p"
+	.string "Don't spend all morning battling!\n"
+	.string "See you there!$"
 
 SouthCampus_NPC1_Text_0:
 # 295 "data/maps/SouthCampus/scripts.pory"

@@ -87,8 +87,8 @@ script SouthCampus_HearBattle {
 	lock
 	//applymovement(LOCALID_SOUTH_CAMPUS_FAT_MAN, moves(face_up))
 	setspeaker(SP_NAME_UNKNOWN)
-	msgbox(format("Go, Meowth!"))
-	playmoncry(SPECIES_MEOWTH, 0)
+	msgbox(format("Go, Pidgey!"))
+	playmoncry(SPECIES_PIDGEY, 0)
 	waitmoncry
 	delay(10)
 	closemessage
@@ -113,8 +113,8 @@ script SouthCampus_HearBattle2 {
 	lock
 	//applymovement(LOCALID_SOUTH_CAMPUS_FAT_MAN, moves(face_up))
 	setspeaker(SP_NAME_UNKNOWN)
-	msgbox(format("Go, Meowth!"))
-	playmoncry(SPECIES_MEOWTH, 0)
+	msgbox(format("Go, Pidgey!"))
+	playmoncry(SPECIES_PIDGEY, 0)
 	waitmoncry
 	delay(10)
 	closemessage
@@ -147,23 +147,23 @@ script SouthCampus_ApproachBattle {
 	applymovement(LOCALID_CAMERA, moves(walk_fast_up*3))
 	waitmovement(0)
 	setspeaker(SP_NAME_YOUNGSTER)
-	msgbox(format("My Meowth is way stronger!\nHe's going to win for sure!"))
+	msgbox(format("My Pidgey is way stronger!\nHe's going to win for sure!"))
 	setspeaker(SP_NAME_LASS)
-	msgbox(format("Don't get overconfident.\pI'll bet you've never seen a\nMeowth like mine before!"))
+	msgbox(format("Don't get overconfident.\pYou haven't seen what my\nHoothoot can do!"))
 	closemessage
 	applymovement(LOCALID_CAMERA, moves(walk_fast_down*3))
 	waitmovement(0)
 	setspeaker(SP_NAME_TRACIE)
-	msgbox(format("I've never seen a Meowth like her's before, either.\pI wonder why it looks so different…"))
+	msgbox(format("A Hoothoot!\pI've heard they are around, but\nI haven't seen one before."))
 	closemessage
 	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_left))
 	applymovement(LOCALID_SOUTH_CAMPUS_FAT_MAN, moves(face_right))
 	waitmovement(0)
 	setspeaker(SP_NAME_MAN)
-	msgbox(format("Some Pokémon come in different varieties depending on their habitat.\pHer Meowth is a {COLOR RED}Dark-type {COLOR DARK_GRAY}and his is a {COLOR RED}Normal-type.\p{COLOR DARK_GRAY}Neither Meowth has a type advantage against the other, so it's been a good battle so far!"))
+	msgbox(format("Hoothoot can be found all over the place at night!\pPidgey, on the other hand, can only be found during the day."))
 	setspeaker(SP_NAME_TRACIE)
-	msgbox(format("Oh, that makes sense!\pIt's so neat that Pokémon of the same species can be different types!"))
+	msgbox(format("Oh, that makes sense!\pMy Buneary and I only train during the day!"))
 	closemessage
 	applymovement(OBJ_EVENT_ID_PLAYER, moves(face_up))
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(face_up))
@@ -175,42 +175,42 @@ script SouthCampus_ApproachBattle {
 
 script SouthCampus_MeowthBattle {
 	setspeaker(SP_NAME_YOUNGSTER)
-	msgbox(format("Meowth, use Scratch!"))
+	msgbox(format("Pidgey, use Tackle!"))
 	closemessage
-	playmoncry(SPECIES_MEOWTH, 0)
+	playmoncry(SPECIES_PIDGEY, 0)
 	waitmoncry
-	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH, moves(slide_right*2))
+	applymovement(LOCALID_SOUTH_CAMPUS_PIDGEY, moves(slide_right*2))
 	waitmovement(0)
-	playse(SE_M_SCRATCH)
+	playse(SE_M_COMET_PUNCH)
 	waitse
-	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH, moves(slide_left*2, face_right))
+	applymovement(LOCALID_SOUTH_CAMPUS_PIDGEY, moves(slide_left*2, face_right))
 	waitmovement(0)
 	setspeaker(SP_NAME_LASS)
-	msgbox(format("Meowth, use Pay Day!"))
+	msgbox(format("Hoothoot, use Peck!"))
 	closemessage
-	playmoncry(SPECIES_MEOWTH_ALOLA, 0)
+	playmoncry(SPECIES_HOOTHOOT, 0)
 	waitmoncry
-	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, moves(slide_left*2))
+	applymovement(LOCALID_SOUTH_CAMPUS_HOOTHOOT, moves(slide_left*2))
 	waitmovement(0)
-	playse(SE_M_PAY_DAY)
+	playse(SE_M_HORN_ATTACK)
 	waitse
-	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, moves(slide_right*2, face_left))
+	applymovement(LOCALID_SOUTH_CAMPUS_HOOTHOOT, moves(slide_right*2, face_left))
 	waitmovement(0)
 	delay(40)
-	playmoncry(SPECIES_MEOWTH, CRY_MODE_FAINT)
+	playmoncry(SPECIES_PIDGEY, CRY_MODE_FAINT)
 	waitmoncry
 	playse(SE_FAINT)
-	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH, moves(enter_pokeball))
+	applymovement(LOCALID_SOUTH_CAMPUS_PIDGEY, moves(enter_pokeball))
 	waitmovement(0)
-	hideobjectat(LOCALID_SOUTH_CAMPUS_MEOWTH, MAP_SOUTH_CAMPUS)
-	removeobject(LOCALID_SOUTH_CAMPUS_MEOWTH)
+	hideobjectat(LOCALID_SOUTH_CAMPUS_PIDGEY, MAP_SOUTH_CAMPUS)
+	removeobject(LOCALID_SOUTH_CAMPUS_PIDGEY)
 	delay(40)
 	fadedefaultbgm
-	applymovement(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, moves(enter_pokeball))
+	applymovement(LOCALID_SOUTH_CAMPUS_HOOTHOOT, moves(enter_pokeball))
 	waitmovement(0)
-	hideobjectat(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, MAP_SOUTH_CAMPUS)
-	removeobject(LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA)
-    setflag(FLAG_HIDE_MEOWTHS)
+	hideobjectat(LOCALID_SOUTH_CAMPUS_HOOTHOOT, MAP_SOUTH_CAMPUS)
+	removeobject(LOCALID_SOUTH_CAMPUS_HOOTHOOT)
+    setflag(FLAG_HIDE_BIRDS)
 	setspeaker(SP_NAME_YOUNGSTER)
 	msgbox(format("Aww, darn!\nOh well.\pCan't win them all.\nThanks for the battle!"))
 	setspeaker(SP_NAME_LASS)

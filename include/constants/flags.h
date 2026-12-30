@@ -55,7 +55,7 @@
 #define FLAG_TAKE_EEVEE                         0x21 // Flag for taking Eevee
 #define FLAG_DORM_TRASH                         0x22 // Flag for finding an Oran Berry in the trash
 #define FLAG_HIDE_TRACIEROTCART                 0x23 // Flag for hiding Tracie and Rotcart upon leaving your dorm
-#define FLAG_HIDE_MEOWTHS                       0x24 // Unused Flag
+#define FLAG_HIDE_BIRDS                       0x24 // Unused Flag
 #define FLAG_HIDE_SOUTH_CAMPUS_TRAINERS         0x25 // Unused Flag
 #define FLAG_SPAWN_INVISIBLE                    0x26 // Unused Flag
 #define FLAG_NORTH_CAMPUS_TRACIE_1              0x27 // Unused Flag

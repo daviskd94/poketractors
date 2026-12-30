@@ -161,7 +161,7 @@ SouthCampus_HearBattle::
 # 90 "data/maps/SouthCampus/scripts.pory"
 	msgbox SouthCampus_HearBattle_Text_0
 # 91 "data/maps/SouthCampus/scripts.pory"
-	playmoncry SPECIES_MEOWTH, 0
+	playmoncry SPECIES_PIDGEY, 0
 # 92 "data/maps/SouthCampus/scripts.pory"
 	waitmoncry
 # 93 "data/maps/SouthCampus/scripts.pory"
@@ -207,7 +207,7 @@ SouthCampus_HearBattle2::
 # 116 "data/maps/SouthCampus/scripts.pory"
 	msgbox SouthCampus_HearBattle_Text_0
 # 117 "data/maps/SouthCampus/scripts.pory"
-	playmoncry SPECIES_MEOWTH, 0
+	playmoncry SPECIES_PIDGEY, 0
 # 118 "data/maps/SouthCampus/scripts.pory"
 	waitmoncry
 # 119 "data/maps/SouthCampus/scripts.pory"
@@ -323,19 +323,19 @@ SouthCampus_MeowthBattle::
 # 179 "data/maps/SouthCampus/scripts.pory"
 	closemessage
 # 180 "data/maps/SouthCampus/scripts.pory"
-	playmoncry SPECIES_MEOWTH, 0
+	playmoncry SPECIES_PIDGEY, 0
 # 181 "data/maps/SouthCampus/scripts.pory"
 	waitmoncry
 # 182 "data/maps/SouthCampus/scripts.pory"
-	applymovement LOCALID_SOUTH_CAMPUS_MEOWTH, SouthCampus_MeowthBattle_Movement_0
+	applymovement LOCALID_SOUTH_CAMPUS_PIDGEY, SouthCampus_MeowthBattle_Movement_0
 # 183 "data/maps/SouthCampus/scripts.pory"
 	waitmovement 0
 # 184 "data/maps/SouthCampus/scripts.pory"
-	playse SE_M_SCRATCH
+	playse SE_M_COMET_PUNCH
 # 185 "data/maps/SouthCampus/scripts.pory"
 	waitse
 # 186 "data/maps/SouthCampus/scripts.pory"
-	applymovement LOCALID_SOUTH_CAMPUS_MEOWTH, SouthCampus_MeowthBattle_Movement_1
+	applymovement LOCALID_SOUTH_CAMPUS_PIDGEY, SouthCampus_MeowthBattle_Movement_1
 # 187 "data/maps/SouthCampus/scripts.pory"
 	waitmovement 0
 # 188 "data/maps/SouthCampus/scripts.pory"
@@ -345,51 +345,51 @@ SouthCampus_MeowthBattle::
 # 190 "data/maps/SouthCampus/scripts.pory"
 	closemessage
 # 191 "data/maps/SouthCampus/scripts.pory"
-	playmoncry SPECIES_MEOWTH_ALOLA, 0
+	playmoncry SPECIES_HOOTHOOT, 0
 # 192 "data/maps/SouthCampus/scripts.pory"
 	waitmoncry
 # 193 "data/maps/SouthCampus/scripts.pory"
-	applymovement LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, SouthCampus_MeowthBattle_Movement_2
+	applymovement LOCALID_SOUTH_CAMPUS_HOOTHOOT, SouthCampus_MeowthBattle_Movement_2
 # 194 "data/maps/SouthCampus/scripts.pory"
 	waitmovement 0
 # 195 "data/maps/SouthCampus/scripts.pory"
-	playse SE_M_PAY_DAY
+	playse SE_M_HORN_ATTACK
 # 196 "data/maps/SouthCampus/scripts.pory"
 	waitse
 # 197 "data/maps/SouthCampus/scripts.pory"
-	applymovement LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, SouthCampus_MeowthBattle_Movement_3
+	applymovement LOCALID_SOUTH_CAMPUS_HOOTHOOT, SouthCampus_MeowthBattle_Movement_3
 # 198 "data/maps/SouthCampus/scripts.pory"
 	waitmovement 0
 # 199 "data/maps/SouthCampus/scripts.pory"
 	delay 40
 # 200 "data/maps/SouthCampus/scripts.pory"
-	playmoncry SPECIES_MEOWTH, CRY_MODE_FAINT
+	playmoncry SPECIES_PIDGEY, CRY_MODE_FAINT
 # 201 "data/maps/SouthCampus/scripts.pory"
 	waitmoncry
 # 202 "data/maps/SouthCampus/scripts.pory"
 	playse SE_FAINT
 # 203 "data/maps/SouthCampus/scripts.pory"
-	applymovement LOCALID_SOUTH_CAMPUS_MEOWTH, SouthCampus_MeowthBattle_Movement_4
+	applymovement LOCALID_SOUTH_CAMPUS_PIDGEY, SouthCampus_MeowthBattle_Movement_4
 # 204 "data/maps/SouthCampus/scripts.pory"
 	waitmovement 0
 # 205 "data/maps/SouthCampus/scripts.pory"
-	hideobjectat LOCALID_SOUTH_CAMPUS_MEOWTH, MAP_SOUTH_CAMPUS
+	hideobjectat LOCALID_SOUTH_CAMPUS_PIDGEY, MAP_SOUTH_CAMPUS
 # 206 "data/maps/SouthCampus/scripts.pory"
-	removeobject LOCALID_SOUTH_CAMPUS_MEOWTH
+	removeobject LOCALID_SOUTH_CAMPUS_PIDGEY
 # 207 "data/maps/SouthCampus/scripts.pory"
 	delay 40
 # 208 "data/maps/SouthCampus/scripts.pory"
 	fadedefaultbgm
 # 209 "data/maps/SouthCampus/scripts.pory"
-	applymovement LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, SouthCampus_MeowthBattle_Movement_4
+	applymovement LOCALID_SOUTH_CAMPUS_HOOTHOOT, SouthCampus_MeowthBattle_Movement_4
 # 210 "data/maps/SouthCampus/scripts.pory"
 	waitmovement 0
 # 211 "data/maps/SouthCampus/scripts.pory"
-	hideobjectat LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA, MAP_SOUTH_CAMPUS
+	hideobjectat LOCALID_SOUTH_CAMPUS_HOOTHOOT, MAP_SOUTH_CAMPUS
 # 212 "data/maps/SouthCampus/scripts.pory"
-	removeobject LOCALID_SOUTH_CAMPUS_MEOWTH_ALOLA
+	removeobject LOCALID_SOUTH_CAMPUS_HOOTHOOT
 # 213 "data/maps/SouthCampus/scripts.pory"
-	setflag FLAG_HIDE_MEOWTHS
+	setflag FLAG_HIDE_BIRDS
 # 214 "data/maps/SouthCampus/scripts.pory"
 	setspeaker SP_NAME_YOUNGSTER
 # 215 "data/maps/SouthCampus/scripts.pory"
@@ -1719,7 +1719,7 @@ SouthCampus_TraciePostBattle_Movement_2:
 
 SouthCampus_HearBattle_Text_0:
 # 90 "data/maps/SouthCampus/scripts.pory"
-	.string "Go, Meowth!$"
+	.string "Go, Pidgey!$"
 
 SouthCampus_HearBattle_Text_1:
 # 107 "data/maps/SouthCampus/scripts.pory"
@@ -1735,44 +1735,41 @@ SouthCampus_ApproachBattle_Text_0:
 
 SouthCampus_ApproachBattle_Text_1:
 # 150 "data/maps/SouthCampus/scripts.pory"
-	.string "My Meowth is way stronger!\n"
+	.string "My Pidgey is way stronger!\n"
 	.string "He's going to win for sure!$"
 
 SouthCampus_ApproachBattle_Text_2:
 # 152 "data/maps/SouthCampus/scripts.pory"
 	.string "Don't get overconfident.\p"
-	.string "I'll bet you've never seen a\n"
-	.string "Meowth like mine before!$"
+	.string "You haven't seen what my\n"
+	.string "Hoothoot can do!$"
 
 SouthCampus_ApproachBattle_Text_3:
 # 157 "data/maps/SouthCampus/scripts.pory"
-	.string "I've never seen a Meowth like her's\n"
-	.string "before, either.\p"
-	.string "I wonder why it looks so different…$"
+	.string "A Hoothoot!\p"
+	.string "I've heard they are around, but\n"
+	.string "I haven't seen one before.$"
 
 SouthCampus_ApproachBattle_Text_4:
 # 164 "data/maps/SouthCampus/scripts.pory"
-	.string "Some Pokémon come in different\n"
-	.string "varieties depending on their habitat.\p"
-	.string "Her Meowth is a {COLOR RED}Dark-type {COLOR DARK_GRAY}and his is a\n"
-	.string "{COLOR RED}Normal-type.\p"
-	.string "{COLOR DARK_GRAY}Neither Meowth has a type advantage\n"
-	.string "against the other, so it's been a good\l"
-	.string "battle so far!$"
+	.string "Hoothoot can be found all over the\n"
+	.string "place at night!\p"
+	.string "Pidgey, on the other hand, can only be\n"
+	.string "found during the day.$"
 
 SouthCampus_ApproachBattle_Text_5:
 # 166 "data/maps/SouthCampus/scripts.pory"
 	.string "Oh, that makes sense!\p"
-	.string "It's so neat that Pokémon of the same\n"
-	.string "species can be different types!$"
+	.string "My Buneary and I only train during the\n"
+	.string "day!$"
 
 SouthCampus_MeowthBattle_Text_0:
 # 178 "data/maps/SouthCampus/scripts.pory"
-	.string "Meowth, use Scratch!$"
+	.string "Pidgey, use Tackle!$"
 
 SouthCampus_MeowthBattle_Text_1:
 # 189 "data/maps/SouthCampus/scripts.pory"
-	.string "Meowth, use Pay Day!$"
+	.string "Hoothoot, use Peck!$"
 
 SouthCampus_MeowthBattle_Text_2:
 # 215 "data/maps/SouthCampus/scripts.pory"

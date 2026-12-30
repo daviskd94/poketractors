@@ -84,7 +84,7 @@ void PrepareNamebox(u32 tileNum)
     }
 
     union TextColor savedTextColors = SaveTextColors();
-    AddTextPrinterParameterized3(sNameboxWindowId, fontId, strX, 5, colors, 0, strbuf);
+    AddTextPrinterParameterized3(sNameboxWindowId, fontId, strX, 5, colors, TEXT_SKIP_DRAW, strbuf);
     RestoreTextColors(savedTextColors);
     Free(strbuf);
 }

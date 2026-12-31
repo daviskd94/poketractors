@@ -1,0 +1,174 @@
+{
+  "id": "MAP_NORTH_CAMPUS_MAIN_HALL",
+  "name": "NorthCampus_MainHall",
+  "layout": "LAYOUT_NORTH_CAMPUS_MAIN_HALL",
+  "music": "MUS_OCEANIC_MUSEUM",
+  "region_map_section": "MAPSEC_NORTH_CAMPUS",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_NONE",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_RECEPTIONIST",
+      "graphics_id": "OBJ_EVENT_GFX_POKEFAN_F",
+      "x": 37,
+      "y": 25,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NorthCampus_MainHall_FrontDeskLady",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ROTCART",
+      "graphics_id": "OBJ_EVENT_GFX_ROTCART",
+      "x": 37,
+      "y": 27,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NULL",
+      "flag": "FLAG_HIDE_TRACIEROTCART"
+    },
+    {
+      "local_id": "LOCALID_TRACIE_MAINHALL",
+      "graphics_id": "OBJ_EVENT_GFX_TRACIE",
+      "x": 37,
+      "y": 35,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NULL",
+      "flag": "FLAG_NORTH_CAMPUS_TRACIE_1"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LADY",
+      "x": 65,
+      "y": 31,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NorthCampus_MainHall_NPC1",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LASS",
+      "x": 11,
+      "y": 28,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NorthCampus_MainHall_NPC2",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
+      "x": 29,
+      "y": 32,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NorthCampus_MainHall_NPC3",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ACE_TRAINER_M",
+      "x": 41,
+      "y": 10,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NorthCampus_MainHall_NPC4",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 37,
+      "y": 34,
+      "elevation": 0,
+      "dest_map": "MAP_NORTH_CAMPUS",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_NORTH_CAMPUS_MAIN_HALL_2F",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 43,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_NORTH_CAMPUS_LECTURE_HALL",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 31,
+      "y": 24,
+      "elevation": 0,
+      "dest_map": "MAP_NORTH_CAMPUS_LECTURE_HALL",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 52,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_NORTH_CAMPUS_CLASSROOM3",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 37,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_NORTH_CAMPUS_CLASSROOM2",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 22,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_NORTH_CAMPUS_CLASSROOM1",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 7,
+      "y": 34,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "DormReception_Trash"
+    }
+  ]
+}

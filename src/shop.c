@@ -969,6 +969,12 @@ static void BuyMenuDrawObjectEvents(void)
             gSprites[spriteId].subspriteTableNum = 4;
             gSprites[spriteId].subspriteMode = SUBSPRITES_ON;
         }
+        // Prevent following Pokemon from being obscured by shop background tiles.
+        if (gObjectEvents[sShopData->viewportObjects[i][OBJ_EVENT_ID]].localId == OBJ_EVENT_ID_FOLLOWER)
+        {
+            gSprites[spriteId].oam.priority = 2;
+            gSprites[spriteId].subspriteMode = SUBSPRITES_IGNORE_PRIORITY;
+        }
 
         StartSpriteAnim(&gSprites[spriteId], sShopData->viewportObjects[i][ANIM_NUM]);
     }

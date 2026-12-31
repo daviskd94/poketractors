@@ -1,0 +1,16 @@
+mapscripts NorthCampus_Classroom1_MapScripts {}
+
+script NorthCampus_Classroom1_NPC1 {
+    lock
+    faceplayer
+    msgbox(format("My goal is to collect every kind of Pokémon you can find around the school before I leave on my journey."))
+    closemessage
+    release
+    end
+}
+
+script NorthCampus_Classroom1_Chalkboard_IVs {
+    msgbox(format("Some leftover lecture notes on the chalkboard.\p“{COLOR GREEN}Individual Values{COLOR DARK_GRAY}, or {COLOR GREEN}IVs{COLOR DARK_GRAY}, are normally hidden stats that influence a Pokémon's growth.\pEach Pokémon has its own unique set of IVs that determine how strong it can become in each stat.\pThese values can be viewed in your Pokémon's {COLOR GREEN}Summary Screen{COLOR DARK_GRAY}.\pIn addition, IVs can be increased through a method known as {COLOR GREEN}Hyper Training{COLOR DARK_GRAY}.”"))
+    closemessage
+    end
+}

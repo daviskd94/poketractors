@@ -1,0 +1,139 @@
+mapscripts NorthCampus_MainHall_MapScripts {
+        MAP_SCRIPT_ON_FRAME_TABLE [
+            VAR_NORTH_CAMPUS_STATE, 1: NorthCampus_MainHall_Registration
+        ]
+        MAP_SCRIPT_ON_LOAD {
+            hideobjectat(3, MAP_NORTH_CAMPUS_MAIN_HALL) //hiding Tracie
+        }
+}
+
+script NorthCampus_MainHall_Registration {
+    lockall
+    addobject(2) //showing Rotcart
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up))
+    waitmovement(0)
+    addobject(3) //showing Tracie
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up))
+    applymovement(3, moves(walk_up*2, walk_right, walk_up))
+    waitmovement(0)
+    delay(20)
+    applymovement(3, moves(emote_exclamation_mark)) 
+    setspeaker(SP_NAME_TRACIE)
+    playse(SE_PIN)
+    waitse
+    delay(60)
+    msgbox(format("Oh! It's… Rotcart…"))
+    closemessage
+    special(SpawnCameraObject)
+    setobjectxyperm(LOCALID_CAMERA, 37, 32)
+    applymovement(LOCALID_CAMERA, moves(walk_up*5))
+    waitmovement(0)
+    delay(10)
+    setspeaker(SP_NAME_RECEPTIONIST)
+    msgbox(format("Alright, Rotcart.\nYou're all checked in for orientation!"))
+    closemessage
+    applymovement(2, moves(walk_right*6, walk_up*3)) // Rotcart leaving
+    setspeaker(SP_NAME_RECEPTIONIST)
+    message("We'll be starting in…\nRotcart?{PAUSE 50}")
+    waitmessage
+    applymovement(1, moves(face_right)) // Receptionist facing Rotcart
+    waitmovement(0)
+    delay(55)
+    hideobjectat(2, MAP_NORTH_CAMPUS_MAIN_HALL)
+    removeobject(2)
+    playse(SE_EXIT)
+    waitse
+    closemessage
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up*5))
+    applymovement(3, moves(walk_up*5)) // Tracie walking with player
+    waitmovement(0)
+    applymovement(1, moves(face_down)) // Receptionist facing towards player and Tracie
+    waitmovement(0)
+    setspeaker(SP_NAME_RECEPTIONIST)
+    msgbox(format("Hi, {PLAYER} and Tracie!\nHappy to see you both here.\pAre you both here for\norientation as well?"))
+    closemessage
+    setspeaker(SP_NAME_TRACIE)
+    msgbox(format("Yep! We're both super\nexcited to get started!\pIs there anything we need\nto do for check in?"))
+    closemessage
+    setspeaker(SP_NAME_RECEPTIONIST)
+    msgbox(format("Yes, there is!\pI'll need to see your student IDs."))
+    closemessage
+    msgbox(format("{PLAYER} and Tracie both hand over their student IDs."))
+    closemessage
+    playse(SE_PC_LOGIN)
+    waitse
+    setspeaker(SP_NAME_RECEPTIONIST)
+    msgbox(format("Name: {PLAYER}\nAge: 21\pProgram: Pokémon Trainer Studies\nYear: Senior\pName: Tracie\nAge: 21\pProgram: Pokémon Trainer Studies\nYear: Senior"))
+    closemessage
+    msgbox(format("{PLAYER} and Tracie both receive\ntheir student IDs back."))
+    closemessage
+    setspeaker(SP_NAME_RECEPTIONIST)
+    msgbox(format("Okay, thanks for waiting!\pYou're both all checked in.\pOrientation starts in the {COLOR GREEN}Lecture Hall{COLOR DARK_GRAY}.\pJust head through either of these doors. We're starting soon!"))
+    closemessage
+    setspeaker(SP_NAME_TRACIE)
+    msgbox(format("Thank you so much!"))
+    closemessage
+    applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
+    applymovement(3, moves(face_left))
+    waitmovement(0)
+    setspeaker(SP_NAME_TRACIE)
+    msgbox(format("C'mon, {PLAYER}.\nLet's get inside!\pWe don't want to keep Professor Maple waiting!"))
+    closemessage
+    applymovement(3, moves(walk_right*5, walk_up*3))
+    waitmovement(0)
+    removeobject(3)
+    playse(SE_EXIT)
+    waitse
+    special(RemoveCameraObject)
+	removeobject(LOCALID_CAMERA)
+    setvar(VAR_NORTH_CAMPUS_STATE, 2)
+    callnative(UpdateFollowingPokemon)
+    releaseall
+    end
+}
+
+script NorthCampus_MainHall_FrontDeskLady {
+    lock
+    faceplayer
+    //setspeaker(SP_NAME_RECEPTIONIST)
+    msgbox(format("Hi, {PLAYER}!\nGood luck with your studies!"))
+    closemessage
+    release
+    end
+}
+
+script NorthCampus_MainHall_NPC1 {
+    lock
+    faceplayer
+    msgbox(format("I can't wait to start my journey!\pTraveling around the region…\nSeeing the world…\pThat's the life!"))
+    closemessage
+    release
+    end
+}
+
+script NorthCampus_MainHall_NPC2 {
+    lock
+    faceplayer
+    msgbox(format("Not only is President Mario super nice, but he's a powerful trainer too.\pI guess you have to be to be a member of the {COLOR GREEN}Elite Four{COLOR DARK_GRAY}!"))
+    closemessage
+    release
+    end
+}
+
+script NorthCampus_MainHall_NPC3 {
+    lock
+    faceplayer
+    msgbox(format("There's rumors that a strange, bald guy is sneaking around campus.\pSomeone should probably notify the authorities…"))
+    closemessage
+    release
+    end
+}
+
+script NorthCampus_MainHall_NPC4 {
+    lock
+    faceplayer
+    msgbox(format("My classes are so tough this semester!\pI just hope I can graduate on time…"))
+    closemessage
+    release
+    end
+}

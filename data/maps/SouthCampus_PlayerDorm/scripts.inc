@@ -412,11 +412,10 @@ Player_Dorm_Enter_Tracie_Text_1:
 
 Player_Dorm_Enter_Tracie_Text_2:
 # 74 "data/maps/SouthCampus_PlayerDorm/scripts.pory"
-	.string "Remember when we were kids,\n"
-	.string "dreaming about becoming Pokémon\l"
-	.string "Trainers?\p"
-	.string "Just one more year, and we'll actually\n"
-	.string "be doing it!$"
+	.string "Remember when we were kids, dreaming\n"
+	.string "about becoming Pokémon Trainers?\p"
+	.string "Just one more year, and we'll\n"
+	.string "actually be doing it!$"
 
 Player_Dorm_Enter_Tracie_Text_3:
 # 79 "data/maps/SouthCampus_PlayerDorm/scripts.pory"

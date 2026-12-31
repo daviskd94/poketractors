@@ -75,7 +75,8 @@
     "gMapGroup_IndoorTwoIslandRoute_Frlg",
     "gMapGroup_IndoorSixIslandRoute_Frlg",
     "gMapGroup_IndoorSevenIslandRoute_Frlg",
-    "gMapGroup_IndoorSouthCampus"
+    "gMapGroup_IndoorSouthCampus",
+    "gMapGroup_IndoorNorthCampus"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1177,5 +1178,20 @@
     "SouthCampus_PokemonCenter_1F",
     "SouthCampus_PokemonMart",
     "SouthCampus_Cafeteria"
+  ],
+  "gMapGroup_IndoorNorthCampus": [
+    "NorthCampus_Classroom1",
+    "NorthCampus_PokemonCenter_1F",
+    "NorthCampus_PokemonMart",
+    "NorthCampus_MainHall",
+    "NorthCampus_LectureHall",
+    "NorthCampus_MainHall_2F",
+    "NorthCampus_Gymnasium",
+    "NorthCampus_Library",
+    "NorthCampus_ResearchLab",
+    "NorthCampus_Classroom2",
+    "NorthCampus_Classroom3",
+    "NorthCampus_PokeballResearchLab",
+    "NorthCampus_FossilResearch"
   ]
 }

@@ -1770,3 +1770,29 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/SouthCampus_PokemonCenter_1F/scripts.inc"
 
 	.include "data/maps/SouthCampus_Cafeteria/scripts.inc"
+
+	.include "data/maps/NorthCampus_Classroom1/scripts.inc"
+
+	.include "data/maps/NorthCampus_PokemonCenter_1F/scripts.inc"
+
+	.include "data/maps/NorthCampus_PokemonMart/scripts.inc"
+
+	.include "data/maps/NorthCampus_MainHall/scripts.inc"
+
+	.include "data/maps/NorthCampus_LectureHall/scripts.inc"
+
+	.include "data/maps/NorthCampus_MainHall_2F/scripts.inc"
+
+	.include "data/maps/NorthCampus_Gymnasium/scripts.inc"
+
+	.include "data/maps/NorthCampus_Library/scripts.inc"
+
+	.include "data/maps/NorthCampus_ResearchLab/scripts.inc"
+
+	.include "data/maps/NorthCampus_Classroom2/scripts.inc"
+
+	.include "data/maps/NorthCampus_Classroom3/scripts.inc"
+
+	.include "data/maps/NorthCampus_PokeballResearchLab/scripts.inc"
+
+	.include "data/maps/NorthCampus_FossilResearch/scripts.inc"

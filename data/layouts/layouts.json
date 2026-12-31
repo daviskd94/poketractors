@@ -664,8 +664,8 @@
     {
       "id": "LAYOUT_POKEMON_CENTER_1F",
       "name": "PokemonCenter_1F_Layout",
-      "width": 14,
-      "height": 9,
+      "width": 15,
+      "height": 13,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_PokemonCenter",
       "border_filepath": "data/layouts/PokemonCenter_1F/border.bin",
@@ -9463,6 +9463,136 @@
       "secondary_tileset": "gTileset_SouthCampusCafeteria",
       "border_filepath": "data/layouts/SouthCampus_Cafeteria/border.bin",
       "blockdata_filepath": "data/layouts/SouthCampus_Cafeteria/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_CLASSROOM1",
+      "name": "NorthCampus_Classroom1_Layout",
+      "width": 16,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Classroom",
+      "border_filepath": "data/layouts/NorthCampus_Classroom1/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_Classroom1/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_POKEMON_CENTER_1F",
+      "name": "NorthCampus_PokemonCenter_1F_Layout",
+      "width": 15,
+      "height": 13,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PokemonCenter",
+      "border_filepath": "data/layouts/NorthCampus_PokemonCenter_1F/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_PokemonCenter_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_POKEMON_MART",
+      "name": "NorthCampus_PokemonMart_Layout",
+      "width": 12,
+      "height": 12,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Shop",
+      "border_filepath": "data/layouts/NorthCampus_PokemonMart/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_PokemonMart/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_MAIN_HALL",
+      "name": "NorthCampus_MainHall_Layout",
+      "width": 82,
+      "height": 36,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_MainHall",
+      "border_filepath": "data/layouts/NorthCampus_MainHall/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_MainHall/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_LECTURE_HALL",
+      "name": "NorthCampus_LectureHall_Layout",
+      "width": 31,
+      "height": 24,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_LectureHall",
+      "border_filepath": "data/layouts/NorthCampus_LectureHall/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_LectureHall/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_MAIN_HALL_2F",
+      "name": "NorthCampus_MainHall_2F_Layout",
+      "width": 54,
+      "height": 24,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_MainHall",
+      "border_filepath": "data/layouts/NorthCampus_MainHall_2F/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_MainHall_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_GYMNASIUM",
+      "name": "NorthCampus_Gymnasium_Layout",
+      "width": 39,
+      "height": 22,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_NorthCampusGymnasium",
+      "border_filepath": "data/layouts/NorthCampus_Gymnasium/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_Gymnasium/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_LIBRARY",
+      "name": "NorthCampus_Library_Layout",
+      "width": 33,
+      "height": 26,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Library",
+      "border_filepath": "data/layouts/NorthCampus_Library/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_Library/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_RESEARCH_LAB",
+      "name": "NorthCampus_ResearchLab_Layout",
+      "width": 28,
+      "height": 23,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Laboratory",
+      "border_filepath": "data/layouts/NorthCampus_ResearchLab/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_ResearchLab/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_CLASSROOM2",
+      "name": "NorthCampus_Classroom2_Layout",
+      "width": 16,
+      "height": 18,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Classroom",
+      "border_filepath": "data/layouts/NorthCampus_Classroom2/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_Classroom2/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_CLASSROOM3",
+      "name": "NorthCampus_Classroom3_Layout",
+      "width": 16,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Classroom",
+      "border_filepath": "data/layouts/NorthCampus_Classroom3/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_Classroom3/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_POKEBALL_RESEARCH_LAB",
+      "name": "NorthCampus_PokeballResearchLab_Layout",
+      "width": 30,
+      "height": 30,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Laboratory",
+      "border_filepath": "data/layouts/NorthCampus_PokeballResearchLab/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_PokeballResearchLab/map.bin"
+    },
+    {
+      "id": "LAYOUT_NORTH_CAMPUS_FOSSIL_RESEARCH",
+      "name": "NorthCampus_FossilResearch_Layout",
+      "width": 49,
+      "height": 31,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_FossilLab",
+      "border_filepath": "data/layouts/NorthCampus_FossilResearch/border.bin",
+      "blockdata_filepath": "data/layouts/NorthCampus_FossilResearch/map.bin"
     }
   ]
 }

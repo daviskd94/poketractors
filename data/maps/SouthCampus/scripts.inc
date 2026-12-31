@@ -1795,9 +1795,9 @@ SouthCampus_MeowthBattle_Text_4:
 SouthCampus_MeowthBattle_Text_5:
 # 228 "data/maps/SouthCampus/scripts.pory"
 	.string "Hey!\n"
-	.string "LHow about you and me?\p"
-	.string "We might as well start our senior year\n"
-	.string "the same way we started freshman year!\p"
+	.string "How about you and me?\p"
+	.string "Let's start our senior year the same\n"
+	.string "way we started freshman year!\p"
 	.string "Unless you're scared of losing!$"
 
 SouthCampus_MeowthBattle_Text_6:
@@ -1828,8 +1828,8 @@ SouthCampus_TraciePostBattle_Text_1:
 
 SouthCampus_TraciePostBattle_Text_2:
 # 270 "data/maps/SouthCampus/scripts.pory"
-	.string "Oh, shoot! {COLOR GREEN}Orientation!{COLOR DARK_GRAY}We have to get\n"
-	.string "to {COLOR GREEN}North Campus{COLOR DARK_GRAY}\n"
+	.string "Oh, shoot! {COLOR GREEN}Orientation{COLOR DARK_GRAY}!\p"
+	.string "We have to get to {COLOR GREEN}North Campus{COLOR DARK_GRAY}\n"
 	.string "before it's too late!.\p"
 	.string "Don't spend all morning battling!\n"
 	.string "See you there!$"

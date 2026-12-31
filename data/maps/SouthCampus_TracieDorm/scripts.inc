@@ -157,8 +157,8 @@ TracieDorm_Enter_Text_4:
 	.string "to view your requests!\p"
 	.string "You can even press {R_BUTTON} to filter\n"
 	.string "them too.\p"
-	.string "Let's add orientation as our\n"
-	.string "first entry!$"
+	.string "Let's add the {COLOR GREEN}orientation{COLOR DARK_GRAY} as\n"
+	.string "our first entry!$"
 
 TracieDorm_Enter_Text_5:
 # 33 "data/maps/SouthCampus_TracieDorm/scripts.pory"
@@ -171,7 +171,7 @@ TracieDorm_Enter_Text_6:
 	.string "Anyway, knowing Rotcart, he's probably\n"
 	.string "halfway to {COLOR GREEN}North Campus{COLOR DARK_GRAY} by now.\p"
 	.string "We'd better get going before\n"
-	.string "{COLOR GREEN}Orientation{COLOR DARK_GRAY} starts!\p"
+	.string "{COLOR GREEN}orientation{COLOR DARK_GRAY} starts!\p"
 	.string "Lead the way!\n"
 	.string "I'm right behind you!$"
 

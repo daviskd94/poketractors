@@ -1796,3 +1796,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/NorthCampus_PokeballResearchLab/scripts.inc"
 
 	.include "data/maps/NorthCampus_FossilResearch/scripts.inc"
+
+	.include "data/maps/Fieldstone_Cavern/scripts.inc"

@@ -9593,6 +9593,16 @@
       "secondary_tileset": "gTileset_FossilLab",
       "border_filepath": "data/layouts/NorthCampus_FossilResearch/border.bin",
       "blockdata_filepath": "data/layouts/NorthCampus_FossilResearch/map.bin"
+    },
+    {
+      "id": "LAYOUT_FIELDSTONE_CAVERN",
+      "name": "Fieldstone_Cavern_Layout",
+      "width": 62,
+      "height": 57,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_New_Cave",
+      "border_filepath": "data/layouts/Fieldstone_Cavern/border.bin",
+      "blockdata_filepath": "data/layouts/Fieldstone_Cavern/map.bin"
     }
   ]
 }

@@ -20,7 +20,7 @@ script NorthCampus_PokemonCenter_Gentleman {
 script NorthCampus_PokemonCenter_Juggler {
     lock
     faceplayer
-    msgbox(format("I don't get it!\pHow come wild Pokémon keep busting my balls?\p…My Poké Balls, I mean."))
+    msgbox(format("I don't get it!\pHow come wild Pokémon keep busting\nmy balls?\p…My Poké Balls, I mean."))
     closemessage
     release
     end

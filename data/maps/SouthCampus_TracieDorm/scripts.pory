@@ -25,12 +25,12 @@ script TracieDorm_Enter {
     msgbox(format("{PLAYER} obtained a {COLOR BLUE}Quest Log{COLOR DARK_GRAY}\nfrom Tracie!"))
     waitfanfare
     setspeaker(SP_NAME_TRACIE)
-    msgbox(format("You know how I forget things\nall the time?\nThis helps me keep track of everything!\pJust press {START_BUTTON} and select {COLOR BLUE}Quest Log {COLOR DARK_GRAY}\nto view your requests!\pYou can even press {R_BUTTON} to filter\nthem too.\pLet's add the {COLOR GREEN}orientation{COLOR DARK_GRAY} as\nour first entry!"))
+    msgbox(format("You know how I forget things\nall the time?\pThis helps me keep track of everything!\pJust press {START_BUTTON} and select {COLOR BLUE}Quest Log {COLOR DARK_GRAY}\nto view your requests!\pPress {A_BUTTON} on a quest to view its objectives.\pYou can even press {R_BUTTON} to filter\nthem too.\pLet's add the {COLOR GREEN}orientation{COLOR DARK_GRAY} as\nour first entry!"))
     closemessage
     setflag (FLAG_SYS_QUEST_MENU_GET) 
     questmenu(QUEST_MENU_SET_ACTIVE, QUEST_ORIENTATION)
     playse(SE_DEX_SEARCH)
-    msgbox(format("{COLOR BLUE}Senior Year{COLOR DARK_GRAY} has been added to your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}."))
+    msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} has been added to your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}."))
     waitse
     openquestmenu_active
     setspeaker(SP_NAME_TRACIE)

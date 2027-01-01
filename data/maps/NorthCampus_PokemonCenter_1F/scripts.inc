@@ -67,6 +67,6 @@ NorthCampus_PokemonCenter_Gentleman_Text_0:
 NorthCampus_PokemonCenter_Juggler_Text_0:
 # 23 "data/maps/NorthCampus_PokemonCenter_1F/scripts.pory"
 	.string "I don't get it!\p"
-	.string "How come wild Pokémon keep busting my\n"
-	.string "balls?\p"
+	.string "How come wild Pokémon keep busting\n"
+	.string "my balls?\p"
 	.string "…My Poké Balls, I mean.$"

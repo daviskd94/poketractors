@@ -21,12 +21,14 @@
 
 // quest number defines
 #define QUEST_ORIENTATION               0
-#define QUEST_POKEMON_BATTLES_101       1
-#define QUEST_READY_SET_THROW           2
-#define QUEST_SUBTERRANEAN_HUNT         3
-#define QUEST_BACK_TO_LAB_AGAIN         4
-#define QUEST_PRESIDENT_TEST            5
-#define QUEST_NEXT_STOP_ADVENTURE       6
+// Former Orientation stages are now subquests. Keep the parent IDs reserved
+// so the remaining quest IDs and save data layout do not change.
+#define QUEST_2          1
+#define QUEST_3          2
+#define QUEST_4          3
+#define QUEST_5          4
+#define QUEST_6          5
+#define QUEST_7          6
 #define QUEST_8          7
 #define QUEST_9          8
 #define QUEST_10         9
@@ -83,9 +85,20 @@
 #define SUB_QUEST_29        28
 #define SUB_QUEST_30        29
 
-#define QUEST_1_SUB_COUNT 10
-#define QUEST_2_SUB_COUNT 20
-#define SUB_QUEST_COUNT (QUEST_1_SUB_COUNT + QUEST_2_SUB_COUNT)
+// Subquest indexes within QUEST_ORIENTATION, in story order.
+// Global subquest IDs SUB_QUEST_1 through SUB_QUEST_7 are reserved for these.
+#define ORIENTATION_SUB_SENIOR_YEAR       0
+#define ORIENTATION_SUB_BATTLING_101      1
+#define ORIENTATION_SUB_READY_SET_THROW   2
+#define ORIENTATION_SUB_LIBRARY           3
+#define ORIENTATION_SUB_SUBTERRANEAN_HUNT 4
+#define ORIENTATION_SUB_BACK_TO_LAB       5
+#define ORIENTATION_SUB_PRESIDENT_TEST    6
+#define ORIENTATION_SUB_NEXT_STOP         7
+#define ORIENTATION_SUB_COUNT             8
+
+// Keep the existing storage capacity. Each subquest uses one completion bit.
+#define SUB_QUEST_COUNT 30
 
 #define QUEST_ARRAY_COUNT (SUB_QUEST_COUNT > QUEST_COUNT ? SUB_QUEST_COUNT : QUEST_COUNT)
 #endif // GUARD_CONSTANTS_QUESTS_H

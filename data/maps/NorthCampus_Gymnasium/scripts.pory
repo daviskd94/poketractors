@@ -25,7 +25,6 @@ mapscripts NorthCampus_Gymnasium_MapScripts {
 }
 
 script NorthCampus_Gymnasium_Enter {
-    lockall
     keepobjectloaded(LOCALID_GYMNASIUM_COACH_CEDAR)
     keepobjectloaded(LOCALID_GYMNASIUM_TRACIE)
     keepobjectloaded(LOCALID_GYMNASIUM_ACE_TRAINER_F)
@@ -259,10 +258,9 @@ script NorthCampus_Gymnasium_Enter {
     special(RemoveCameraObject)
 
     setvar(VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_CATCHING_REVIEW)
-    questmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_POKEMON_BATTLES_101)
-    questmenu(QUEST_MENU_SET_ACTIVE, QUEST_READY_SET_THROW)
+    subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_BATTLING_101)
     playse(SE_DEX_SEARCH)
-    msgbox(format("{COLOR BLUE}Ready, Set, Throw!{COLOR DARK_GRAY} has been added to your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}."))
+    msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}Ready, Set, Throw!{COLOR DARK_GRAY} is now active."))
     waitse
     openquestmenu_active
     callnative(UpdateFollowingPokemon)

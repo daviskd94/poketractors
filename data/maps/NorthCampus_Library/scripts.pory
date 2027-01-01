@@ -167,10 +167,9 @@ script NorthCampus_Library_ProfessorHanzneestoz {
             msgbox(format("Now, off you go, Frau {PLAYER}!\pI vill see you around, ja?\nGood luck on your journey!"))
         }
         closemessage
-        questmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_SUBTERRANEAN_HUNT)
-        questmenu(QUEST_MENU_SET_ACTIVE, QUEST_BACK_TO_LAB_AGAIN)
+        subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_SUBTERRANEAN_HUNT)
         playse(SE_DEX_SEARCH)
-        msgbox(format("{COLOR BLUE}Back to the Lab, Again{COLOR DARK_GRAY} has been added to your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}."))
+        msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}Back to the Lab, Again{COLOR DARK_GRAY} is now active."))
         waitse
         openquestmenu_active
         setflag(FLAG_POST_PROFESSOR_HANZNEESTOZ)
@@ -198,10 +197,9 @@ script NorthCampus_Library_ProfessorHanzneestoz {
         msgbox(format("Ahh, guten tag, Frau {PLAYER}!\pYou are here for the review, ja?\pVunderbar!\pNow, as you know, I am Professor Hanzneestoz.\pI am specialist in subterranenan studies, expert in fossil research, and part-time enthusiast of yelling “AH-HAH!” vhen I make a discovery!\pZis ist completely normal scientific behavior, ja?\pNow, today's review ist simple.\pYou vill be exploring der little cave to the vest of Main Hall.\pInside, you vill retrieve a rope I have hidden!\pNow, be very, very careful, Frau {PLAYER}, as falling into holes ist NOT on ze syllabus!\pVe had an incident last year zat resulted in a student losing his eyebrows!\pYour mission ist to retrieve ze rope and show me here in ze Library!\pGot it?\nVunderbar!\pNow, off you go!"))
     }
     closemessage
-    questmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_READY_SET_THROW)
-    questmenu(QUEST_MENU_SET_ACTIVE, QUEST_SUBTERRANEAN_HUNT)
+    subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW)
     playse(SE_DEX_SEARCH)
-    msgbox(format("{COLOR BLUE}Subterranean Hunt{COLOR DARK_GRAY} has been added to your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}."))
+    msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}Subterranean Hunt{COLOR DARK_GRAY} is now active."))
     waitse
     openquestmenu_active
     setflag(FLAG_FIELDSTONE_CAVERN_ENTER)

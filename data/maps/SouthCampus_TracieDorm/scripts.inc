@@ -155,6 +155,8 @@ TracieDorm_Enter_Text_4:
 	.string "This helps me keep track of everything!\p"
 	.string "Just press {START_BUTTON} and select {COLOR BLUE}Quest Log {COLOR DARK_GRAY}\n"
 	.string "to view your requests!\p"
+	.string "Press {A_BUTTON} on a quest to view its\n"
+	.string "objectives.\p"
 	.string "You can even press {R_BUTTON} to filter\n"
 	.string "them too.\p"
 	.string "Let's add the {COLOR GREEN}orientation{COLOR DARK_GRAY} as\n"
@@ -162,7 +164,7 @@ TracieDorm_Enter_Text_4:
 
 TracieDorm_Enter_Text_5:
 # 33 "data/maps/SouthCampus_TracieDorm/scripts.pory"
-	.string "{COLOR BLUE}Senior Year{COLOR DARK_GRAY} has been added to your\n"
+	.string "{COLOR BLUE}Orientation{COLOR DARK_GRAY} has been added to your\n"
 	.string "{COLOR BLUE}Quest Log{COLOR DARK_GRAY}.$"
 
 TracieDorm_Enter_Text_6:

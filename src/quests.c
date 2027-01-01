@@ -151,6 +151,9 @@ static bool8 IsQuestInactiveState(s32 questId);
 static bool8 IsQuestRewardState(s32 questId);
 static bool8 IsQuestCompletedState(s32 questId);
 static bool8 IsSubquestCompletedState(s32 questId);
+static s32 GetActiveSequentialSubquest(u8 parentQuest);
+static bool8 IsSubquestActiveState(s32 questId);
+static bool8 IsSubquestVisible(s32 questId);
 
 static void DetermineSpriteType(s32 questId);
 static void QuestMenu_CreateSprite(u16 itemId, u8 idx, u8 spriteType);
@@ -210,15 +213,20 @@ static const u32 sQuestMenuTilemap[] =
 
 //Strings used for the Quest Menu
 static const u8 sText_Empty[] = _("");
-static const u8 sText_AllHeader[] = _("All Missions");
-static const u8 sText_InactiveHeader[] = _("Inactive Missions");
-static const u8 sText_ActiveHeader[] = _("Active Missions");
+static const u8 sText_AllHeader[] = _("All Quests");
+static const u8 sText_InactiveHeader[] = _("Inactive Quests");
+static const u8 sText_ActiveHeader[] = _("Active Quests");
 static const u8 sText_RewardHeader[] = _("Reward Available");
 static const u8 sText_CompletedHeader[] =
-      _("Completed Missions");
+      _("Completed Quests");
 static const u8 sText_QuestNumberDisplay[] =
       _("{STR_VAR_1}/{STR_VAR_2}");
 static const u8 sText_Unk[] = _("??????");
+static const u8 sText_UnknownLocation[] = _("???");
+static const u8 sText_OrientationName[] = _("Orientation");
+static const u8 sText_OrientationDesc[] = _("Complete your senior orientation.\nPress {A_BUTTON}to view your objectives.");
+static const u8 sText_OrientationDoneDesc[] = _("You've completed orientation!");
+static const u8 sText_OrientationLocation[] = _("Tractor University");
 static const u8 sText_Active[] = _("Active");
 static const u8 sText_Reward[] = _("Reward");
 static const u8 sText_Complete[] = _("Done");
@@ -230,9 +238,6 @@ static const u8 sText_ReturnRecieveReward[] =
       _("Return to {STR_VAR_2}\nto recieve your reward!");
 static const u8 sText_SubQuestButton[] = _(" {A_BUTTON}");
 static const u8 sText_Type[] = _("{R_BUTTON}Type");
-static const u8 sText_Caught[] = _("Caught");
-static const u8 sText_Found[] = _("Found");
-static const u8 sText_Read[] = _("Read");
 static const u8 sText_Back[] = _("Back");
 static const u8 sText_DotSpace[] = _(". ");
 static const u8 sText_Close[] = _("Close");
@@ -244,312 +249,16 @@ static const u8 sText_AZ[] = _(" A-Z");
 
 //Declaration of subquest structures. Edits to subquests are made here.
 #define sub_quest(i, n, d, m, s, st, t) {.id = i, .name = n, .desc = d, .map = m, .sprite = s, .spritetype = st, .type = t}
-static const struct SubQuest sSubQuests1[QUEST_1_SUB_COUNT] =
+static const struct SubQuest sOrientationSubquests[ORIENTATION_SUB_COUNT] =
 {
-	sub_quest(
-	      0,
-	      gText_SubQuest1_Name1,
-	      gText_SubQuest1_Desc1,
-	      gText_SideQuestMap1,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      1,
-	      gText_SubQuest1_Name2,
-	      gText_SubQuest1_Desc2,
-	      gText_SideQuestMap2,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      2,
-	      gText_SubQuest1_Name3,
-	      gText_SubQuest1_Desc3,
-	      gText_SideQuestMap3,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      3,
-	      gText_SubQuest1_Name4,
-	      gText_SubQuest1_Desc4,
-	      gText_SideQuestMap4,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      4,
-	      gText_SubQuest1_Name5,
-	      gText_SubQuest1_Desc5,
-	      gText_SideQuestMap5,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      5,
-	      gText_SubQuest1_Name6,
-	      gText_SubQuest1_Desc6,
-	      gText_SideQuestMap6,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      6,
-	      gText_SubQuest1_Name7,
-	      gText_SubQuest1_Desc7,
-	      gText_SideQuestMap7,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      7,
-	      gText_SubQuest1_Name8,
-	      gText_SubQuest1_Desc8,
-	      gText_SideQuestMap8,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      8,
-	      gText_SubQuest1_Name9,
-	      gText_SubQuest1_Desc9,
-	      gText_SideQuestMap9,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      9,
-	      gText_SubQuest1_Name10,
-	      gText_SubQuest1_Desc10,
-	      gText_SideQuestMap10,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-};
-
-static const struct SubQuest sSubQuests2[QUEST_2_SUB_COUNT] =
-{
-	sub_quest(
-	      10,
-	      gText_SubQuest2_Name1,
-	      gText_SubQuest2_Desc1,
-	      gText_SideQuestMap1,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      11,
-	      gText_SubQuest2_Name2,
-	      gText_SubQuest2_Desc2,
-	      gText_SideQuestMap2,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      12,
-	      gText_SubQuest2_Name3,
-	      gText_SubQuest2_Desc3,
-	      gText_SideQuestMap3,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      13,
-	      gText_SubQuest2_Name4,
-	      gText_SubQuest2_Desc4,
-	      gText_SideQuestMap4,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      14,
-	      gText_SubQuest2_Name5,
-	      gText_SubQuest2_Desc5,
-	      gText_SideQuestMap5,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      15,
-	      gText_SubQuest2_Name6,
-	      gText_SubQuest2_Desc6,
-	      gText_SideQuestMap6,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      16,
-	      gText_SubQuest2_Name7,
-	      gText_SubQuest2_Desc7,
-	      gText_SideQuestMap7,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      17,
-	      gText_SubQuest2_Name8,
-	      gText_SubQuest2_Desc8,
-	      gText_SideQuestMap8,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      18,
-	      gText_SubQuest2_Name9,
-	      gText_SubQuest2_Desc9,
-	      gText_SideQuestMap9,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      19,
-	      gText_SubQuest2_Name10,
-	      gText_SubQuest2_Desc10,
-	      gText_SideQuestMap10,
-	      SPECIES_HO_OH,
-	      PKMN,
-	      sText_Caught
-
-	),
-
-	sub_quest(
-	      20,
-	      gText_SubQuest2_Name11,
-	      gText_SubQuest2_Desc11,
-	      gText_SideQuestMap11,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      21,
-	      gText_SubQuest2_Name12,
-	      gText_SubQuest2_Desc12,
-	      gText_SideQuestMap12,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      22,
-	      gText_SubQuest2_Name13,
-	      gText_SubQuest2_Desc13,
-	      gText_SideQuestMap13,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      23,
-	      gText_SubQuest2_Name14,
-	      gText_SubQuest2_Desc14,
-	      gText_SideQuestMap14,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      24,
-	      gText_SubQuest2_Name15,
-	      gText_SubQuest2_Desc15,
-	      gText_SideQuestMap15,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      25,
-	      gText_SubQuest2_Name16,
-	      gText_SubQuest2_Desc16,
-	      gText_SideQuestMap16,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      26,
-	      gText_SubQuest2_Name17,
-	      gText_SubQuest2_Desc17,
-	      gText_SideQuestMap17,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      27,
-	      gText_SubQuest2_Name18,
-	      gText_SubQuest2_Desc18,
-	      gText_SideQuestMap18,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      28,
-	      gText_SubQuest2_Name19,
-	      gText_SubQuest2_Desc19,
-	      gText_SideQuestMap19,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
-	sub_quest(
-	      29,
-	      gText_SubQuest2_Name20,
-	      gText_SubQuest2_Desc20,
-	      gText_SideQuestMap20,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sText_Found
-	),
-
+	[ORIENTATION_SUB_SENIOR_YEAR] = sub_quest(SUB_QUEST_1, gText_SideQuestName_1, gText_SideQuestDesc_1, gText_SideQuestMap1, OBJ_EVENT_GFX_TRACIE, OBJECT, sText_Complete),
+	[ORIENTATION_SUB_BATTLING_101] = sub_quest(SUB_QUEST_2, gText_SideQuestName_2, gText_SideQuestDesc_2, gText_SideQuestMap2, OBJ_EVENT_GFX_COACH, OBJECT, sText_Complete),
+	[ORIENTATION_SUB_READY_SET_THROW] = sub_quest(SUB_QUEST_3, gText_SideQuestName_3, gText_SideQuestDesc_3, gText_SideQuestMap3, OBJ_EVENT_GFX_SCIENTIST_1, OBJECT, sText_Complete),
+	[ORIENTATION_SUB_LIBRARY] = sub_quest(SUB_QUEST_4, gText_SideQuestName_4, gText_SideQuestDesc_4, gText_SideQuestMap4, OBJ_EVENT_GFX_SCIENTIST_1, OBJECT, sText_Complete),
+	[ORIENTATION_SUB_SUBTERRANEAN_HUNT] = sub_quest(SUB_QUEST_5, gText_SideQuestName_5, gText_SideQuestDesc_5, gText_SideQuestMap5, OBJ_EVENT_GFX_SCIENTIST_1, OBJECT, sText_Complete),
+	[ORIENTATION_SUB_BACK_TO_LAB] = sub_quest(SUB_QUEST_6, gText_SideQuestName_6, gText_SideQuestDesc_6, gText_SideQuestMap6, OBJ_EVENT_GFX_MAPLE, OBJECT, sText_Complete),
+	[ORIENTATION_SUB_PRESIDENT_TEST] = sub_quest(SUB_QUEST_7, gText_SideQuestName_7, gText_SideQuestDesc_7, gText_SideQuestMap7, OBJ_EVENT_GFX_MARIO, OBJECT, sText_Complete),
+	[ORIENTATION_SUB_NEXT_STOP] = sub_quest(SUB_QUEST_8, gText_SideQuestName_8, gText_SideQuestDesc_8, gText_SideQuestMap8, OBJ_EVENT_GFX_CAPTAIN, OBJECT, sText_Complete),
 };
 
 ////////////////////////END SUBQUEST CUSTOMIZATION/////////////////////////////
@@ -562,82 +271,26 @@ static const struct SubQuest sSubQuests2[QUEST_2_SUB_COUNT] =
 #define side_quest(n, d, dd, m, s, st, sq, ns) {.name = n, .desc = d, .donedesc = dd, .map = m, .sprite = s, .spritetype = st, .subquests = sq, .numSubquests = ns}
 static const struct SideQuest sSideQuests[QUEST_COUNT] =
 {
-	side_quest(
-	      gText_SideQuestName_1,
-	      gText_SideQuestDesc_1,
-	      gText_SideQuestDoneDesc_1,
-	      gText_SideQuestMap1,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_2,
-	      gText_SideQuestDesc_2,
-	      gText_SideQuestDoneDesc_2,
-	      gText_SideQuestMap2,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sSubQuests1,
-	      QUEST_1_SUB_COUNT
-	),
-	side_quest(
-	      gText_SideQuestName_3,
-	      gText_SideQuestDesc_3,
-	      gText_SideQuestDoneDesc_3,
-	      gText_SideQuestMap3,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      sSubQuests2,
-	      QUEST_2_SUB_COUNT
-	),
-	side_quest(
-	      gText_SideQuestName_4,
-	      gText_SideQuestDesc_4,
-	      gText_SideQuestDoneDesc_4,
-	      gText_SideQuestMap4,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_5,
-	      gText_SideQuestDesc_5,
-	      gText_SideQuestDoneDesc_5,
-	      gText_SideQuestMap5,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_6,
-	      gText_SideQuestDesc_6,
-	      gText_SideQuestDoneDesc_6,
-	      gText_SideQuestMap6,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
-	side_quest(
-	      gText_SideQuestName_7,
-	      gText_SideQuestDesc_7,
-	      gText_SideQuestDoneDesc_7,
-	      gText_SideQuestMap7,
-	      OBJ_EVENT_GFX_WALLY,
-	      OBJECT,
-	      NULL,
-	      0
-	),
+	[QUEST_ORIENTATION] =
+	{
+		.name = sText_OrientationName,
+		.desc = sText_OrientationDesc,
+		.donedesc = sText_OrientationDoneDesc,
+		.map = sText_OrientationLocation,
+		.sprite = OBJ_EVENT_GFX_TRACIE,
+		.spritetype = OBJECT,
+		.subquests = sOrientationSubquests,
+		.numSubquests = ORIENTATION_SUB_COUNT,
+		.sequentialSubquests = TRUE,
+	},
+	// Unused parent slots are available for future quests.
+	[QUEST_2 ... QUEST_7] = side_quest(sText_Unk, sText_Empty, sText_Empty, sText_UnknownLocation, OBJ_EVENT_GFX_QUESTION_MARK, OBJECT, NULL, 0),
 	side_quest(
 	      gText_SideQuestName_8,
 	      gText_SideQuestDesc_8,
 	      gText_SideQuestDoneDesc_8,
 	      gText_SideQuestMap8,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -647,7 +300,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_9,
 	      gText_SideQuestDoneDesc_9,
 	      gText_SideQuestMap9,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -657,7 +310,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_10,
 	      gText_SideQuestDoneDesc_10,
 	      gText_SideQuestMap10,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -667,7 +320,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_11,
 	      gText_SideQuestDoneDesc_11,
 	      gText_SideQuestMap11,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -677,7 +330,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_12,
 	      gText_SideQuestDoneDesc_12,
 	      gText_SideQuestMap12,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -687,7 +340,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_13,
 	      gText_SideQuestDoneDesc_13,
 	      gText_SideQuestMap13,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -697,7 +350,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_14,
 	      gText_SideQuestDoneDesc_14,
 	      gText_SideQuestMap14,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -707,7 +360,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_15,
 	      gText_SideQuestDoneDesc_15,
 	      gText_SideQuestMap15,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -717,7 +370,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_16,
 	      gText_SideQuestDoneDesc_16,
 	      gText_SideQuestMap16,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -727,7 +380,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_17,
 	      gText_SideQuestDoneDesc_17,
 	      gText_SideQuestMap17,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -737,7 +390,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_18,
 	      gText_SideQuestDoneDesc_18,
 	      gText_SideQuestMap18,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -747,7 +400,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_19,
 	      gText_SideQuestDoneDesc_19,
 	      gText_SideQuestMap19,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -757,7 +410,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_20,
 	      gText_SideQuestDoneDesc_20,
 	      gText_SideQuestMap20,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -767,7 +420,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_21,
 	      gText_SideQuestDoneDesc_21,
 	      gText_SideQuestMap21,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -777,7 +430,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_22,
 	      gText_SideQuestDoneDesc_22,
 	      gText_SideQuestMap22,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -787,7 +440,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_23,
 	      gText_SideQuestDoneDesc_23,
 	      gText_SideQuestMap23,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -797,7 +450,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_24,
 	      gText_SideQuestDoneDesc_24,
 	      gText_SideQuestMap24,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -807,7 +460,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_25,
 	      gText_SideQuestDoneDesc_25,
 	      gText_SideQuestMap25,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -817,7 +470,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_26,
 	      gText_SideQuestDoneDesc_26,
 	      gText_SideQuestMap26,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -827,7 +480,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_27,
 	      gText_SideQuestDoneDesc_27,
 	      gText_SideQuestMap27,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -837,7 +490,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_28,
 	      gText_SideQuestDoneDesc_28,
 	      gText_SideQuestMap28,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -847,7 +500,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_29,
 	      gText_SideQuestDoneDesc_29,
 	      gText_SideQuestMap29,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -857,7 +510,7 @@ static const struct SideQuest sSideQuests[QUEST_COUNT] =
 	      gText_SideQuestDesc_30,
 	      gText_SideQuestDoneDesc_30,
 	      gText_SideQuestMap30,
-	      OBJ_EVENT_GFX_WALLY,
+	      OBJ_EVENT_GFX_QUESTION_MARK,
 	      OBJECT,
 	      NULL,
 	      0
@@ -1636,8 +1289,12 @@ static void AssignCancelNameAndId(u8 numRow)
 
 u8 QuestMenu_GetSetSubquestState(u8 quest, u8 caseId, u8 childQuest)
 {
+	if (quest >= QUEST_COUNT || childQuest >= sSideQuests[quest].numSubquests)
+		return 0;
 
 	u8 uniqueId = sSideQuests[quest].subquests[childQuest].id;
+	if (uniqueId >= SUB_QUEST_COUNT)
+		return 0;
 	u8  index = uniqueId / 8; //8 bits per byte
 	u8	bit = uniqueId % 8;
 	u8	mask = 1 << bit;
@@ -1910,7 +1567,7 @@ void PopulateQuestName(u8 countQuest)
 
 void PopulateSubquestName(u8 parentQuest, u8 countQuest)
 {
-	if (IsSubquestCompletedState(countQuest))
+	if (IsSubquestVisible(countQuest))
 	{
 		questNamePointer = StringAppend(questNamePointer,
 		                                sSideQuests[parentQuest].subquests[countQuest].name);
@@ -2010,16 +1667,26 @@ void GenerateAndPrintQuestDetails(s32 questId)
 }
 void GenerateQuestLocation(s32 questId)
 {
+	const u8 *location = sText_UnknownLocation;
+
 	if (!IsSubquestMode())
 	{
-		StringCopy(gStringVar2, sSideQuests[questId].map);
+		if (IsQuestUnlocked(questId))
+		{
+			s32 activeSubquest = GetActiveSequentialSubquest(questId);
+
+			if (activeSubquest >= 0)
+				location = sSideQuests[questId].subquests[activeSubquest].map;
+			else
+				location = sSideQuests[questId].map;
+		}
 	}
-	else
+	else if (IsSubquestVisible(questId))
 	{
-		StringCopy(gStringVar2,
-		           sSideQuests[sStateDataPtr->parentQuest].subquests[questId].map);
+		location = sSideQuests[sStateDataPtr->parentQuest].subquests[questId].map;
 	}
 
+	StringCopy(gStringVar2, location);
 	StringExpandPlaceholders(gStringVar4, sText_ShowLocation);
 }
 void PrintQuestLocation(s32 questId)
@@ -2032,6 +1699,11 @@ void GenerateQuestFlavorText(s32 questId)
 {
 	if (IsSubquestMode() == FALSE)
 	{
+		if (!IsQuestUnlocked(questId))
+		{
+			StringCopy(gStringVar3, sText_Empty);
+			return;
+		}
 		if (IsQuestInactiveState(questId) == TRUE)
 		{
 			StringCopy(gStringVar1, sText_StartForMore);
@@ -2051,7 +1723,7 @@ void GenerateQuestFlavorText(s32 questId)
 	}
 	else
 	{
-		if (IsSubquestCompletedState(questId) == TRUE)
+		if (IsSubquestVisible(questId))
 		{
 			StringCopy(gStringVar1,
 			           sSideQuests[sStateDataPtr->parentQuest].subquests[questId].desc);
@@ -2087,6 +1759,37 @@ bool8 IsSubquestCompletedState(s32 questId)
 		return FALSE;
 	}
 }
+// Sequential quest progress is derived from existing saved completion bits.
+static s32 GetActiveSequentialSubquest(u8 parentQuest)
+{
+	u32 i;
+
+	if (!sSideQuests[parentQuest].sequentialSubquests
+	    || !IsQuestUnlocked(parentQuest)
+	    || !IsQuestActiveState(parentQuest)
+	    || IsQuestCompletedState(parentQuest))
+		return -1;
+
+	for (i = 0; i < sSideQuests[parentQuest].numSubquests; i++)
+	{
+		if (!QuestMenu_GetSetSubquestState(parentQuest, FLAG_GET_COMPLETED, i))
+			return i;
+	}
+
+	return -1;
+}
+
+static bool8 IsSubquestActiveState(s32 questId)
+{
+	return questId >= 0 && GetActiveSequentialSubquest(sStateDataPtr->parentQuest) == questId;
+}
+
+static bool8 IsSubquestVisible(s32 questId)
+{
+	return IsQuestUnlocked(sStateDataPtr->parentQuest)
+	    && (IsSubquestCompletedState(questId) || IsSubquestActiveState(questId));
+}
+
 bool8 IsQuestRewardState(s32 questId)
 {
 	if (QuestMenu_GetSetQuestState(questId, FLAG_GET_REWARD))
@@ -2135,7 +1838,7 @@ bool8 IsQuestCompletedState(s32 questId)
 	}
 }
 
-bool8 UNUSED IsQuestUnlocked(s32 questId)
+bool8 IsQuestUnlocked(s32 questId)
 {
 	if (QuestMenu_GetSetQuestState(questId, FLAG_GET_UNLOCKED))
 	{
@@ -2149,30 +1852,24 @@ bool8 UNUSED IsQuestUnlocked(s32 questId)
 
 void DetermineSpriteType(s32 questId)
 {
-	u16 spriteId;
-	u8 spriteType;
+	u16 spriteId = OBJ_EVENT_GFX_QUESTION_MARK;
+	u8 spriteType = OBJECT;
 
-	if (IsSubquestMode() == FALSE)
+	if (!IsSubquestMode())
 	{
-		spriteId = sSideQuests[questId].sprite;
-		spriteType = sSideQuests[questId].spritetype;
+		if (IsQuestUnlocked(questId))
+		{
+			spriteId = sSideQuests[questId].sprite;
+			spriteType = sSideQuests[questId].spritetype;
+		}
+	}
+	else if (IsSubquestVisible(questId))
+	{
+		spriteId = sSideQuests[sStateDataPtr->parentQuest].subquests[questId].sprite;
+		spriteType = sSideQuests[sStateDataPtr->parentQuest].subquests[questId].spritetype;
+	}
 
-		QuestMenu_CreateSprite(spriteId, sStateDataPtr->spriteIconSlot,
-		                       spriteType);
-	}
-	else if (IsSubquestCompletedState(questId) == TRUE)
-	{
-		spriteId =
-		      sSideQuests[sStateDataPtr->parentQuest].subquests[questId].sprite;
-		spriteType =
-		      sSideQuests[sStateDataPtr->parentQuest].subquests[questId].spritetype;
-		QuestMenu_CreateSprite(spriteId, sStateDataPtr->spriteIconSlot,
-		                       spriteType);
-	}
-	else
-	{
-		QuestMenu_CreateSprite(ITEM_NONE, sStateDataPtr->spriteIconSlot, ITEM);
-	}
+	QuestMenu_CreateSprite(spriteId, sStateDataPtr->spriteIconSlot, spriteType);
 	QuestMenu_DestroySprite(sStateDataPtr->spriteIconSlot ^ 1);
 	sStateDataPtr->spriteIconSlot ^= 1;
 }
@@ -2291,17 +1988,19 @@ u8 GenerateSubquestState(u8 questId)
 {
 	u8 parentQuest = sStateDataPtr->parentQuest;
 
-	if (QuestMenu_GetSetSubquestState(parentQuest, FLAG_GET_COMPLETED,
-	                                  questId))
+	if (IsSubquestCompletedState(questId))
 	{
 		StringCopy(gStringVar4, sSideQuests[parentQuest].subquests[questId].type);
+		return 2;
 	}
-	else
+	else if (IsSubquestActiveState(questId))
 	{
-		StringCopy(gStringVar4, sText_Empty);
+		StringCopy(gStringVar4, sText_Active);
+		return 3;
 	}
 
-	return 2;
+	StringCopy(gStringVar4, sText_Empty);
+	return 0;
 }
 
 u8 GenerateQuestState(u8 questId)
@@ -2838,7 +2537,10 @@ void QuestMenu_CopyQuestName(u8 *dst, u8 questId)
 
 void QuestMenu_CopySubquestName(u8 *dst, u8 parentId, u8 childId)
 {
-	StringCopy(dst, sSideQuests[parentId].subquests[childId].name);
+	if (parentId >= QUEST_COUNT || childId >= sSideQuests[parentId].numSubquests)
+		StringCopy(dst, sText_Unk);
+	else
+		StringCopy(dst, sSideQuests[parentId].subquests[childId].name);
 }
 
 void QuestMenu_ResetMenuSaveData(void)

@@ -122,68 +122,72 @@ NorthCampus_MainHall_Registration_1:
 # 64 "data/maps/NorthCampus_MainHall/scripts.pory"
 	msgbox NorthCampus_MainHall_Registration_Text_5
 # 65 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_Registration_Text_6
+	closemessage
 # 66 "data/maps/NorthCampus_MainHall/scripts.pory"
-	closemessage
+	msgbox NorthCampus_MainHall_Registration_Text_6
 # 67 "data/maps/NorthCampus_MainHall/scripts.pory"
-	playse SE_PC_LOGIN
-# 68 "data/maps/NorthCampus_MainHall/scripts.pory"
-	waitse
-# 69 "data/maps/NorthCampus_MainHall/scripts.pory"
-	setspeaker SP_NAME_RECEPTIONIST
-# 70 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_Registration_Text_7
-# 71 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_Registration_Text_8
-# 72 "data/maps/NorthCampus_MainHall/scripts.pory"
-	setspeaker SP_NAME_RECEPTIONIST
-# 73 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_Registration_Text_9
-# 74 "data/maps/NorthCampus_MainHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 75 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_Registration_Text_10
-# 76 "data/maps/NorthCampus_MainHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_MainHall_Registration_Movement_5
-# 77 "data/maps/NorthCampus_MainHall/scripts.pory"
-	applymovement LOCALID_TRACIE_MAINHALL, NorthCampus_MainHall_Registration_Movement_7
-# 78 "data/maps/NorthCampus_MainHall/scripts.pory"
-	waitmovementall
-# 79 "data/maps/NorthCampus_MainHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 80 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_Registration_Text_11
-# 81 "data/maps/NorthCampus_MainHall/scripts.pory"
 	closemessage
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
-	applymovement LOCALID_TRACIE_MAINHALL, NorthCampus_MainHall_Registration_Movement_8
-# 83 "data/maps/NorthCampus_MainHall/scripts.pory"
-	waitmovementall
-# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
-	setflag FLAG_HIDE_NORTH_CAMPUS_MAIN_HALL_TRACIE
-# 85 "data/maps/NorthCampus_MainHall/scripts.pory"
-	removeobject LOCALID_TRACIE_MAINHALL
-# 86 "data/maps/NorthCampus_MainHall/scripts.pory"
-	playse SE_EXIT
-# 87 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 68 "data/maps/NorthCampus_MainHall/scripts.pory"
+	playse SE_PC_LOGIN
+# 69 "data/maps/NorthCampus_MainHall/scripts.pory"
 	waitse
+# 70 "data/maps/NorthCampus_MainHall/scripts.pory"
+	setspeaker SP_NAME_RECEPTIONIST
+# 71 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_Registration_Text_7
+# 72 "data/maps/NorthCampus_MainHall/scripts.pory"
+	closemessage
+# 73 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_Registration_Text_8
+# 74 "data/maps/NorthCampus_MainHall/scripts.pory"
+	setspeaker SP_NAME_RECEPTIONIST
+# 75 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_Registration_Text_9
+# 76 "data/maps/NorthCampus_MainHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 77 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_Registration_Text_10
+# 78 "data/maps/NorthCampus_MainHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_MainHall_Registration_Movement_5
+# 79 "data/maps/NorthCampus_MainHall/scripts.pory"
+	applymovement LOCALID_TRACIE_MAINHALL, NorthCampus_MainHall_Registration_Movement_7
+# 80 "data/maps/NorthCampus_MainHall/scripts.pory"
+	waitmovementall
+# 81 "data/maps/NorthCampus_MainHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_Registration_Text_11
+# 83 "data/maps/NorthCampus_MainHall/scripts.pory"
+	closemessage
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
+	applymovement LOCALID_TRACIE_MAINHALL, NorthCampus_MainHall_Registration_Movement_8
+# 85 "data/maps/NorthCampus_MainHall/scripts.pory"
+	waitmovementall
+# 86 "data/maps/NorthCampus_MainHall/scripts.pory"
+	setflag FLAG_HIDE_NORTH_CAMPUS_MAIN_HALL_TRACIE
+# 87 "data/maps/NorthCampus_MainHall/scripts.pory"
+	removeobject LOCALID_TRACIE_MAINHALL
 # 88 "data/maps/NorthCampus_MainHall/scripts.pory"
-	getobjectxy OBJ_EVENT_ID_PLAYER, CURRENT_POSITION, VAR_0x8004, VAR_0x8005
+	playse SE_EXIT
 # 89 "data/maps/NorthCampus_MainHall/scripts.pory"
-	setobjectxy LOCALID_CAMERA, VAR_0x8004, VAR_0x8005
+	waitse
 # 90 "data/maps/NorthCampus_MainHall/scripts.pory"
-	special RemoveCameraObject
+	getobjectxy OBJ_EVENT_ID_PLAYER, CURRENT_POSITION, VAR_0x8004, VAR_0x8005
+# 91 "data/maps/NorthCampus_MainHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, VAR_0x8004, VAR_0x8005
 # 92 "data/maps/NorthCampus_MainHall/scripts.pory"
-	setvar VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_ORIENTATION
-# 93 "data/maps/NorthCampus_MainHall/scripts.pory"
-	releaseobject LOCALID_RECEPTIONIST
+	special RemoveCameraObject
 # 94 "data/maps/NorthCampus_MainHall/scripts.pory"
-	releaseobject LOCALID_ROTCART
+	setvar VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_ORIENTATION
 # 95 "data/maps/NorthCampus_MainHall/scripts.pory"
-	releaseobject LOCALID_TRACIE_MAINHALL
+	releaseobject LOCALID_RECEPTIONIST
 # 96 "data/maps/NorthCampus_MainHall/scripts.pory"
-	callnative UpdateFollowingPokemon
+	releaseobject LOCALID_ROTCART
 # 97 "data/maps/NorthCampus_MainHall/scripts.pory"
+	releaseobject LOCALID_TRACIE_MAINHALL
+# 98 "data/maps/NorthCampus_MainHall/scripts.pory"
+	callnative UpdateFollowingPokemon
+# 99 "data/maps/NorthCampus_MainHall/scripts.pory"
 	releaseall
 	end
 
@@ -194,71 +198,71 @@ NorthCampus_MainHall_Registration_2:
 
 
 NorthCampus_MainHall_FrontDeskLady::
-# 102 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 104 "data/maps/NorthCampus_MainHall/scripts.pory"
 	lock
-# 103 "data/maps/NorthCampus_MainHall/scripts.pory"
-	faceplayer
 # 105 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_FrontDeskLady_Text_0
-# 106 "data/maps/NorthCampus_MainHall/scripts.pory"
-	closemessage
+	faceplayer
 # 107 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_FrontDeskLady_Text_0
+# 108 "data/maps/NorthCampus_MainHall/scripts.pory"
+	closemessage
+# 109 "data/maps/NorthCampus_MainHall/scripts.pory"
 	release
 	end
 
 
 NorthCampus_MainHall_NPC1::
-# 112 "data/maps/NorthCampus_MainHall/scripts.pory"
-	lock
-# 113 "data/maps/NorthCampus_MainHall/scripts.pory"
-	faceplayer
 # 114 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_NPC1_Text_0
+	lock
 # 115 "data/maps/NorthCampus_MainHall/scripts.pory"
-	closemessage
+	faceplayer
 # 116 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_NPC1_Text_0
+# 117 "data/maps/NorthCampus_MainHall/scripts.pory"
+	closemessage
+# 118 "data/maps/NorthCampus_MainHall/scripts.pory"
 	release
 	end
 
 
 NorthCampus_MainHall_NPC2::
-# 121 "data/maps/NorthCampus_MainHall/scripts.pory"
-	lock
-# 122 "data/maps/NorthCampus_MainHall/scripts.pory"
-	faceplayer
 # 123 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_NPC2_Text_0
+	lock
 # 124 "data/maps/NorthCampus_MainHall/scripts.pory"
-	closemessage
+	faceplayer
 # 125 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_NPC2_Text_0
+# 126 "data/maps/NorthCampus_MainHall/scripts.pory"
+	closemessage
+# 127 "data/maps/NorthCampus_MainHall/scripts.pory"
 	release
 	end
 
 
 NorthCampus_MainHall_NPC3::
-# 130 "data/maps/NorthCampus_MainHall/scripts.pory"
-	lock
-# 131 "data/maps/NorthCampus_MainHall/scripts.pory"
-	faceplayer
 # 132 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_NPC3_Text_0
+	lock
 # 133 "data/maps/NorthCampus_MainHall/scripts.pory"
-	closemessage
+	faceplayer
 # 134 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_NPC3_Text_0
+# 135 "data/maps/NorthCampus_MainHall/scripts.pory"
+	closemessage
+# 136 "data/maps/NorthCampus_MainHall/scripts.pory"
 	release
 	end
 
 
 NorthCampus_MainHall_NPC4::
-# 139 "data/maps/NorthCampus_MainHall/scripts.pory"
-	lock
-# 140 "data/maps/NorthCampus_MainHall/scripts.pory"
-	faceplayer
 # 141 "data/maps/NorthCampus_MainHall/scripts.pory"
-	msgbox NorthCampus_MainHall_NPC4_Text_0
+	lock
 # 142 "data/maps/NorthCampus_MainHall/scripts.pory"
-	closemessage
+	faceplayer
 # 143 "data/maps/NorthCampus_MainHall/scripts.pory"
+	msgbox NorthCampus_MainHall_NPC4_Text_0
+# 144 "data/maps/NorthCampus_MainHall/scripts.pory"
+	closemessage
+# 145 "data/maps/NorthCampus_MainHall/scripts.pory"
 	release
 	end
 
@@ -335,29 +339,29 @@ NorthCampus_MainHall_Registration_Movement_6:
 	face_down
 	step_end
 
-# 77 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 79 "data/maps/NorthCampus_MainHall/scripts.pory"
 NorthCampus_MainHall_Registration_Movement_7:
-# 77 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 79 "data/maps/NorthCampus_MainHall/scripts.pory"
 	face_left
 	step_end
 
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
 NorthCampus_MainHall_Registration_Movement_8:
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
 	walk_right
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
 	walk_right
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
 	walk_right
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
 	walk_right
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
 	walk_right
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
 	walk_up
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
 	walk_up
-# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 84 "data/maps/NorthCampus_MainHall/scripts.pory"
 	walk_up
 	step_end
 
@@ -394,12 +398,12 @@ NorthCampus_MainHall_Registration_Text_5:
 	.string "I'll need to see your student IDs.$"
 
 NorthCampus_MainHall_Registration_Text_6:
-# 65 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 66 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "{PLAYER} and Tracie both hand over\n"
 	.string "their student IDs.$"
 
 NorthCampus_MainHall_Registration_Text_7:
-# 70 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 71 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "Name: {PLAYER}\n"
 	.string "Age: 21\p"
 	.string "Program: Pokémon Trainer Studies\n"
@@ -410,56 +414,57 @@ NorthCampus_MainHall_Registration_Text_7:
 	.string "Year: Senior$"
 
 NorthCampus_MainHall_Registration_Text_8:
-# 71 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 73 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "{PLAYER} and Tracie both receive\n"
 	.string "their student IDs back.$"
 
 NorthCampus_MainHall_Registration_Text_9:
-# 73 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 75 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "Okay, thanks for waiting!\p"
 	.string "You're both all checked in.\p"
-	.string "Orientation starts in the {COLOR GREEN}Lecture Hall{COLOR DARK_GRAY}.\p"
+	.string "Orientation starts in the\n"
+	.string "{COLOR GREEN}Lecture Hall{COLOR DARK_GRAY}.\p"
 	.string "Just head through either of these\n"
 	.string "doors. We're starting soon!$"
 
 NorthCampus_MainHall_Registration_Text_10:
-# 75 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 77 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "Thank you so much!$"
 
 NorthCampus_MainHall_Registration_Text_11:
-# 80 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 82 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "C'mon, {PLAYER}.\n"
 	.string "Let's get inside!\p"
 	.string "We don't want to keep Professor Maple\n"
 	.string "waiting!$"
 
 NorthCampus_MainHall_FrontDeskLady_Text_0:
-# 105 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 107 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "Hi, {PLAYER}!\n"
 	.string "Good luck with your studies!$"
 
 NorthCampus_MainHall_NPC1_Text_0:
-# 114 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 116 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "I can't wait to start my journey!\p"
 	.string "Traveling around the region…\n"
 	.string "Seeing the world…\p"
 	.string "That's the life!$"
 
 NorthCampus_MainHall_NPC2_Text_0:
-# 123 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 125 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "Not only is President Mario super nice,\n"
 	.string "but he's a powerful trainer too.\p"
 	.string "I guess you have to be to be a member\n"
 	.string "of the {COLOR GREEN}Elite Four{COLOR DARK_GRAY}!$"
 
 NorthCampus_MainHall_NPC3_Text_0:
-# 132 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 134 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "There's rumors that a strange, bald guy\n"
 	.string "is sneaking around campus.\p"
 	.string "Someone should probably notify the\n"
 	.string "authorities…$"
 
 NorthCampus_MainHall_NPC4_Text_0:
-# 141 "data/maps/NorthCampus_MainHall/scripts.pory"
+# 143 "data/maps/NorthCampus_MainHall/scripts.pory"
 	.string "My classes are so tough this semester!\p"
 	.string "I just hope I can graduate on time…$"

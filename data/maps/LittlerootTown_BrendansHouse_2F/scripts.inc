@@ -591,7 +591,7 @@ Common_Text_LookCloserAtMap:
 # 296 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "{PLAYER} took a closer look at the\n"
 # 297 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	.string "{REGION} region map.$"
+	.string "Tractoria region map.$"
 # 298 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 
 # 299 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"

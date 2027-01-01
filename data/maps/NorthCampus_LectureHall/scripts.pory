@@ -217,10 +217,9 @@ script NorthCampus_LectureHall_Mario {
             removeobject(LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2)
             setvar(VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_PRESIDENT_TEST)
             setvar(VAR_ROUTE1_STATE, 1)
-            questmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_PRESIDENT_TEST)
-            questmenu(QUEST_MENU_SET_ACTIVE, QUEST_NEXT_STOP_ADVENTURE)
+            subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_PRESIDENT_TEST)
              playse(SE_DEX_SEARCH)
-            msgbox(format("{COLOR BLUE}Next Stop: Adventure!{COLOR DARK_GRAY} has been added to your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}."))
+            msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}Next Stop: Adventure!{COLOR DARK_GRAY} is now active."))
             waitse
             openquestmenu_active
             callnative(UpdateFollowingPokemon)
@@ -505,10 +504,9 @@ script NorthCampus_LectureHall_MarioVSRotcart {
     releaseobject(LOCALID_MARIO_LECTURE_HALL)
     releaseobject(LOCALID_ROTCART_LECTURE_HALL_2)
     releaseobject(LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2)
-    questmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_BACK_TO_LAB_AGAIN)
-    questmenu(QUEST_MENU_SET_ACTIVE, QUEST_PRESIDENT_TEST)
+    subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_BACK_TO_LAB)
     playse(SE_DEX_SEARCH)
-    msgbox(format("{COLOR BLUE}The President's Test{COLOR DARK_GRAY} has been added to your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}."))
+    msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}The President's Test{COLOR DARK_GRAY} is now active."))
     waitse
     openquestmenu_active
     releaseall
@@ -581,7 +579,7 @@ script NorthCampus_LectureHall_TalkToTracie {
     msgbox(format("The {COLOR GREEN}Tractoria League{COLOR DARK_GRAY}!\pYou will travel the region, challenging the eight {COLOR GREEN}Gym Leaders{COLOR DARK_GRAY}, {COLOR GREEN}Elite Four{COLOR DARK_GRAY}, and {COLOR GREEN}Champion{COLOR DARK_GRAY} to show us just how much you've learned."))
     closemessage
     special(SpawnCameraObject)
-    setobjectxy(LOCALID_CAMERA, 15, 5)
+    setobjectxy(LOCALID_CAMERA, 15, 6)
     delay(10)
     applymovement(LOCALID_CAMERA, moves(walk_fast_down*7))
 
@@ -759,10 +757,9 @@ script NorthCampus_LectureHall_TalkToTracie {
     releaseobject(7)
     releaseobject(LOCALID_MARIO_LECTURE_HALL)
     releaseobject(LOCALID_ROTCART_LECTURE_HALL_2)
-    questmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION)
-    questmenu(QUEST_MENU_SET_ACTIVE, QUEST_POKEMON_BATTLES_101)
+    subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_SENIOR_YEAR)
     playse(SE_DEX_SEARCH)
-    msgbox(format("{COLOR BLUE}Battling 101{COLOR DARK_GRAY} has been added to your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}."))
+    msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}Battling 101{COLOR DARK_GRAY} is now active."))
     waitse
     openquestmenu_active
     releaseall

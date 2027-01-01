@@ -32,6 +32,8 @@
 #include "mirage_tower.h"
 #include "palette.h"
 #include "party_menu.h"
+#include "pokemon.h"
+#include "constants/moves.h"
 #include "random.h"
 #include "safari_zone.h"
 #include "script.h"
@@ -537,6 +539,51 @@ void StartWallyTutorialBattle(void)
     CreateMaleMon(&gParties[B_TRAINER_OPPONENT_A][0], SPECIES_RALTS, 5);
     LockPlayerFieldControls();
     gMain.savedCallback = CB2_ReturnToFieldContinueScriptPlayMapMusic;
+    gBattleTypeFlags = BATTLE_TYPE_CATCH_TUTORIAL;
+    CreateBattleStartTask(B_TRANSITION_SLICE, 0);
+}
+
+bool32 IsCyrusCatchingTutorial(void)
+{
+    return HasAnyBattleFlags(BATTLE_TYPE_CATCH_TUTORIAL)
+        && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_NORTH_CAMPUS)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_NORTH_CAMPUS);
+}
+
+static void LoadCyrusShuppet(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    u16 ability = TRUE;
+
+    ZeroPlayerPartyMons();
+    CreateRandomMon(mon, SPECIES_SHUPPET, 10);
+    SetMonData(mon, MON_DATA_ABILITY_NUM, &ability);
+    SetMonMoveSlot(mon, MOVE_NIGHT_SHADE, 0);
+    SetMonMoveSlot(mon, MOVE_SCREECH, 1);
+    SetMonMoveSlot(mon, MOVE_SPITE, 2);
+    SetMonMoveSlot(mon, MOVE_KNOCK_OFF, 3);
+    gPartiesCount[B_TRAINER_PLAYER] = 1;
+}
+
+// Restore the real party before the overworld script or follower is resumed.
+static void CB2_EndCyrusTutorialBattle(void)
+{
+    LoadPlayerParty();
+    CB2_ReturnToFieldContinueScriptPlayMapMusic();
+}
+
+void StartCyrusTutorialBattle(void)
+{
+    u8 isShiny = TRUE;
+
+    SavePlayerParty();
+    LoadCyrusShuppet();
+    ZeroEnemyPartyMons();
+    CreateMaleMon(&gParties[B_TRAINER_OPPONENT_A][0], SPECIES_BELLSPROUT, 7);
+    SetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_IS_SHINY, &isShiny);
+    gPartiesCount[B_TRAINER_OPPONENT_A] = 1;
+    LockPlayerFieldControls();
+    gMain.savedCallback = CB2_EndCyrusTutorialBattle;
     gBattleTypeFlags = BATTLE_TYPE_CATCH_TUTORIAL;
     CreateBattleStartTask(B_TRANSITION_SLICE, 0);
 }

@@ -475,6 +475,18 @@ void CameraUpdate(void)
     gTotalCameraPixelOffsetY -= movementSpeedY;
 }
 
+// Immediate cutscene camera jump within the current map.
+void MoveCameraAndRedrawMap(int deltaX, int deltaY)
+{
+    CameraMove(deltaX, deltaY);
+    // A whole-tile jump has already changed the camera focus. Update the
+    // sprite origin before spawning new objects and use no extra tile offset.
+    gTotalCameraPixelOffsetX -= deltaX * 16;
+    gTotalCameraPixelOffsetY -= deltaY * 16;
+    UpdateObjectEventsForCameraUpdate(0, 0);
+    DrawWholeMapView();
+}
+
 void SetCameraPanningCallback(void (*callback)(void))
 {
     sFieldCameraPanningCallback = callback;

@@ -284,14 +284,14 @@ void WallyBufferExecCompleted(enum BattlerId battler)
 
 static void WallyHandleDrawTrainerPic(enum BattlerId battler)
 {
-    BtlController_HandleDrawTrainerPic(battler, TRAINER_PIC_WALLY, FALSE,
-                                       80, 80 + 4 * (8 - GetTrainerBackPicCoords(TRAINER_PIC_WALLY)->size),
+    BtlController_HandleDrawTrainerPic(battler, (IsCyrusCatchingTutorial() ? TRAINER_PIC_CYRUS_TUTORIAL : TRAINER_PIC_WALLY), FALSE,
+                                       80, 80 + 4 * (8 - GetTrainerBackPicCoords((IsCyrusCatchingTutorial() ? TRAINER_PIC_CYRUS_TUTORIAL : TRAINER_PIC_WALLY))->size),
                                        30);
 }
 
 static void WallyHandleTrainerSlide(enum BattlerId battler)
 {
-    BtlController_HandleTrainerSlide(battler, TRAINER_PIC_WALLY);
+    BtlController_HandleTrainerSlide(battler, (IsCyrusCatchingTutorial() ? TRAINER_PIC_CYRUS_TUTORIAL : TRAINER_PIC_WALLY));
 }
 
 #undef sSpeedX
@@ -317,7 +317,7 @@ static void WallyHandleChooseAction(enum BattlerId battler)
         ActionSelectionDestroyCursorAt(i);
 
     ActionSelectionCreateCursorAt(gActionSelectionCursor[battler], 0);
-    BattleStringExpandPlaceholdersToDisplayedString(gText_WhatWillWallyDo);
+    BattleStringExpandPlaceholdersToDisplayedString(IsCyrusCatchingTutorial() ? COMPOUND_STRING("What will Mr. Dr.\nProf. Cyrus do?") : gText_WhatWillWallyDo);
     BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_ACTION_PROMPT);
 }
 
@@ -368,7 +368,7 @@ static void WallyHandleFaintingCry(enum BattlerId battler)
 
 static void WallyHandleIntroTrainerBallThrow(enum BattlerId battler)
 {
-    const u16 *trainerPal = GetTrainerBackPicPalette(TRAINER_PIC_WALLY);
+    const u16 *trainerPal = GetTrainerBackPicPalette((IsCyrusCatchingTutorial() ? TRAINER_PIC_CYRUS_TUTORIAL : TRAINER_PIC_WALLY));
     BtlController_HandleIntroTrainerBallThrow(battler, 0xD6F8, trainerPal, 31, Intro_TryShinyAnimShowHealthbox);
 }
 

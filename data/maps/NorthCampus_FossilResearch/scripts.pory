@@ -1,4 +1,4 @@
-mapscripts NorthCampus_FossilResearchLab_MapScripts {}
+mapscripts NorthCampus_FossilResearch_MapScripts {}
 
 script NorthCampus_FossilResearchLab_AurorusFossil {
     msgbox(format("Aurorus, the Tundra Pokémon.\pIt's said to create freezing air by spraying particles from the crystals on its body."))

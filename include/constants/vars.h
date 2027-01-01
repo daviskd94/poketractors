@@ -162,13 +162,13 @@
 #define VAR_CONTEST_TYPE                                 0x4088
 #define VAR_SECRET_BASE_INITIALIZED                      0x4089
 #define VAR_CONTEST_PRIZE_PICKUP                         0x408A
-#define VAR_UNUSED_0x408B                                0x408B // Unused Var
+#define VAR_NORTH_CAMPUS_STATE                           0x408B // North Campus orientation progression
 #define VAR_LITTLEROOT_HOUSES_STATE_BRENDAN              0x408C
 #define VAR_LITTLEROOT_RIVAL_STATE                       0x408D
 #define VAR_BOARD_BRINEY_BOAT_STATE                      0x408E
 #define VAR_DEVON_CORP_3F_STATE                          0x408F
 #define VAR_BRINEY_HOUSE_STATE                           0x4090
-#define VAR_UNUSED_0x4091                                0x4091 // Unused Var
+#define VAR_ROUTE1_STATE                                 0x4091 // Route 1 story progression
 #define VAR_LITTLEROOT_INTRO_STATE                       0x4092
 #define VAR_MAUVILLE_GYM_STATE                           0x4093
 #define VAR_LILYCOVE_MUSEUM_2F_STATE                     0x4094
@@ -387,5 +387,15 @@
 #define TESTING_VAR_UNUSED_6                (TESTING_VARS_START + 0x6)
 #define TESTING_VAR_UNUSED_7                (TESTING_VARS_START + 0x7)
 #endif // TESTING
+
+// Values stored in VAR_NORTH_CAMPUS_STATE (not variable IDs).
+#define NORTH_CAMPUS_STATE_MEET_TRACIE                  0
+#define NORTH_CAMPUS_STATE_REGISTRATION                 1
+#define NORTH_CAMPUS_STATE_ORIENTATION                  2
+#define NORTH_CAMPUS_STATE_BATTLE_REVIEW                3
+#define NORTH_CAMPUS_STATE_CATCHING_REVIEW              4
+#define NORTH_CAMPUS_STATE_CAVERN_REVIEW                5
+#define NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL       6
+#define NORTH_CAMPUS_STATE_PRESIDENT_TEST               7
 
 #endif // GUARD_CONSTANTS_VARS_H

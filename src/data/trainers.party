@@ -16893,3 +16893,74 @@ Mugshot: Yellow
 Buneary
 Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_ROTCART_1 ===
+Name: Rotcart
+Class: Rotcart
+Pic: Rotcart
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+Mugshot: Green
+
+Gible
+Level: 12
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_MARIO_1 ===
+Name: Mario
+Class: President
+Pic: Mario
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Mario
+
+Zubat
+Level: 12
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Gastly
+Level: 14
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_MAIN_HALL_ORTHOC ===
+Name: Orthoc
+Class: Jogger
+Pic: Jogger
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+Charcadet
+Level: 12
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_MAIN_HALL_MARCIE ===
+Name: Marcie
+Class: Aroma Lady
+Pic: Aroma Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move
+
+Cherubi
+Level: 10
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_MAIN_HALL_LYSSA ===
+Name: Lyssa
+Class: Battle Girl
+Pic: Battle Girl
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move
+
+Tinkatink
+Level: 10
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe

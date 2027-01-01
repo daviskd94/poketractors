@@ -27,7 +27,10 @@ script NorthCampus_MainHall_2F_Marcie {
             setspeaker(SP_NAME_MARCIE)
             msgbox(format("Great! Let's go!"))
             trainerbattle_no_intro(TRAINER_MAIN_HALL_MARCIE, format("Oh wow.\nYou're good!"))
-            setflag(FLAG_DEFEATED_MARCIE_MAIN_HALL)
+            specialvar(VAR_RESULT, GetBattleOutcome)
+            if (var(VAR_RESULT) == B_OUTCOME_WON) {
+                setflag(FLAG_DEFEATED_MARCIE_MAIN_HALL)
+            }
             release
             end
         }   
@@ -59,7 +62,10 @@ script NorthCampus_MainHall_2F_Lyssa {
             setspeaker(SP_NAME_LYSSA)
             msgbox(format("Wonderful!\nGood luck!"))
             trainerbattle_no_intro(TRAINER_MAIN_HALL_LYSSA, format("Darn!\nI thought I had that!"))
-            setflag(FLAG_DEFEATED_LYSSA_MAIN_HALL)
+            specialvar(VAR_RESULT, GetBattleOutcome)
+            if (var(VAR_RESULT) == B_OUTCOME_WON) {
+                setflag(FLAG_DEFEATED_LYSSA_MAIN_HALL)
+            }
             release
             end
         }   

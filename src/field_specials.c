@@ -1353,23 +1353,35 @@ void IsGrassTypeInParty(void)
     gSpecialVar_Result = FALSE;
 }
 
-void SpawnCameraObject(void)
+// Returns whether the runtime camera object is available for movement.
+u16 SpawnCameraObject(void)
 {
-    u8 obj = SpawnSpecialObjectEventParameterized(OBJ_EVENT_GFX_BOY_1,
-                                                  MOVEMENT_TYPE_FACE_DOWN,
-                                                  LOCALID_CAMERA,
-                                                  gSaveBlock1Ptr->pos.x + MAP_OFFSET,
-                                                  gSaveBlock1Ptr->pos.y + MAP_OFFSET,
-                                                  ELEVATION_DEFAULT);
+    u8 obj;
+
+    if (TryGetObjectEventIdByLocalIdAndMap(LOCALID_CAMERA, gSaveBlock1Ptr->location.mapNum,
+                                         gSaveBlock1Ptr->location.mapGroup, &obj))
+        obj = SpawnSpecialObjectEventParameterized(OBJ_EVENT_GFX_BOY_1,
+                                                   MOVEMENT_TYPE_FACE_DOWN,
+                                                   LOCALID_CAMERA,
+                                                   gSaveBlock1Ptr->pos.x + MAP_OFFSET,
+                                                   gSaveBlock1Ptr->pos.y + MAP_OFFSET,
+                                                   ELEVATION_DEFAULT);
+    if (obj >= OBJECT_EVENTS_COUNT)
+        return FALSE;
     gObjectEvents[obj].invisible = TRUE;
-	gObjectEvents[obj].disableFloorGroundEffects = TRUE;
+    gObjectEvents[obj].disableFloorGroundEffects = TRUE;
     CameraObjectSetFollowedSpriteId(gObjectEvents[obj].spriteId);
+    return TRUE;
 }
 
 void RemoveCameraObject(void)
 {
+    u8 objectEventId;
     CameraObjectSetFollowedSpriteId(GetPlayerAvatarSpriteId());
-    RemoveObjectEventByLocalIdAndMap(LOCALID_CAMERA, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+    // The camera is spawned at runtime and has no persistent map template or flag.
+    if (!TryGetObjectEventIdByLocalIdAndMap(LOCALID_CAMERA, gSaveBlock1Ptr->location.mapNum,
+                                           gSaveBlock1Ptr->location.mapGroup, &objectEventId))
+        RemoveObjectEvent(&gObjectEvents[objectEventId]);
 }
 
 u8 GetPokeblockNameByMonNature(void)

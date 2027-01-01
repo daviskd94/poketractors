@@ -78,6 +78,7 @@
 #define FLAG_HIDE_ROUTE_1_ROTCART               0x38 // Unused Flag
 #define FLAG_DEFEATED_ORTHOC_MAIN_HALL          0x39 // Unused Flag
 #define FLAG_SHOW_GYM_NPCS                      0x3A // Unused Flag
+#define FLAG_HIDE_NORTH_CAMPUS_GYM_OPTIONAL_NPCS FLAG_SHOW_GYM_NPCS
 #define FLAG_DEFEATED_MARCIE_MAIN_HALL          0x3B // Unused Flag
 #define FLAG_DEFEATED_LYSSA_MAIN_HALL           0x3C // Unused Flag
 #define FLAG_UNUSED_0x03D    0x3D // Unused Flag
@@ -1178,7 +1179,7 @@
 #define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B1F_MASTER_BALL                 0x465 // Unused Flag, leftover from the Ruby Magma hideout
 #define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B1F_MAX_ELIXIR                  0x466 // Unused Flag, leftover from the Ruby Magma hideout
 #define FLAG_ITEM_OLD_MAGMA_HIDEOUT_B2F_NEST_BALL                   0x467 // Unused Flag, leftover from the Ruby Magma hideout
-#define FLAG_UNUSED_0x468                                           0x468 // Unused Flag
+#define FLAG_ITEM_NORTH_CAMPUS_RESEARCH_LAB_REPEL                    0x468
 #define FLAG_ITEM_MT_PYRE_2F_ULTRA_BALL                             0x469
 #define FLAG_ITEM_MT_PYRE_4F_SEA_INCENSE                            0x46A
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_WEST_MAX_REVIVE                 0x46B
@@ -1222,11 +1223,11 @@
 #define FLAG_ITEM_SAFARI_ZONE_NORTH_EAST_NUGGET                     0x491
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_EAST_BIG_PEARL                  0x492
 
-#define FLAG_UNUSED_0x493                                           0x493 // Unused Flag
-#define FLAG_UNUSED_0x494                                           0x494 // Unused Flag
-#define FLAG_UNUSED_0x495                                           0x495 // Unused Flag
-#define FLAG_UNUSED_0x496                                           0x496 // Unused Flag
-#define FLAG_UNUSED_0x497                                           0x497 // Unused Flag
+#define FLAG_HIDE_NORTH_CAMPUS_MAIN_HALL_ROTCART                       0x493
+#define FLAG_HIDE_NORTH_CAMPUS_MAIN_HALL_TRACIE                        0x494
+#define FLAG_HIDE_NORTH_CAMPUS_GYM_TRACIE                              0x495
+#define FLAG_HIDE_NORTH_CAMPUS_GYM_ROTCART                             0x496
+#define FLAG_HIDE_NORTH_CAMPUS_LECTURE_ROTCART                         0x497
 #define FLAG_UNUSED_0x498                                           0x498 // Unused Flag
 #define FLAG_UNUSED_0x499                                           0x499 // Unused Flag
 #define FLAG_UNUSED_0x49A                                           0x49A // Unused Flag

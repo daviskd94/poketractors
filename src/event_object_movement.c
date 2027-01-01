@@ -123,6 +123,13 @@ static u8 setup##_callback(struct ObjectEvent *objectEvent, struct Sprite *sprit
     return 0;\
 }
 
+// Temporary, map-scoped cutscene actors. Local IDs 1 through 32 are represented
+// by bits 0 through 31; this does not change the saveblock or normal NPC loading.
+// Pins are scoped to the current map and cover ordinary local IDs 1-126.
+static EWRAM_DATA u32 sScriptPinnedObjectIds[(LOCALID_CAMERA + 31) / 32] = {0};
+static EWRAM_DATA u8 sScriptPinnedMapNum = 0;
+static EWRAM_DATA u8 sScriptPinnedMapGroup = 0;
+
 static EWRAM_DATA u8 sCurrentReflectionType = 0;
 static EWRAM_DATA u16 sCurrentSpecialObjectPaletteTag = 0;
 static EWRAM_DATA struct LockedAnimObjectEvents *sLockedAnimObjectEvents = {0};
@@ -1480,6 +1487,7 @@ static void ClearAllObjectEvents(void)
 
 void ResetObjectEvents(void)
 {
+    memset(sScriptPinnedObjectIds, 0, sizeof(sScriptPinnedObjectIds));
     ClearLinkPlayerObjectEvents();
     ClearAllObjectEvents();
     ClearPlayerAvatarInfo();
@@ -3012,10 +3020,68 @@ void TrySpawnObjectEvents(s16 cameraX, s16 cameraY)
     }
 }
 
+static void UpdateScriptPinnedMap(void)
+{
+    if (sScriptPinnedMapNum != gSaveBlock1Ptr->location.mapNum
+     || sScriptPinnedMapGroup != gSaveBlock1Ptr->location.mapGroup)
+    {
+        memset(sScriptPinnedObjectIds, 0, sizeof(sScriptPinnedObjectIds));
+        sScriptPinnedMapNum = gSaveBlock1Ptr->location.mapNum;
+        sScriptPinnedMapGroup = gSaveBlock1Ptr->location.mapGroup;
+    }
+}
+
+static bool32 IsScriptObjectPinned(u8 localId)
+{
+    return localId > LOCALID_NONE && localId < LOCALID_CAMERA
+        && (sScriptPinnedObjectIds[localId / 32] & (1u << (localId % 32))) != 0;
+}
+
+void KeepObjectEventLoaded(u16 localId)
+{
+    u8 objectEventId;
+    s16 cameraX, cameraY;
+
+    UpdateScriptPinnedMap();
+    if (localId == LOCALID_NONE || localId >= LOCALID_CAMERA || gMapHeader.events == NULL)
+        return;
+
+    // Hidden actors are marked but not spawned; scripts control their flags.
+    for (u32 i = 0; i < gMapHeader.events->objectEventCount; i++)
+    {
+        const struct ObjectEventTemplate *template = &gSaveBlock1Ptr->objectEventTemplates[i];
+
+        if (template->localId != localId || template->graphicsId == OBJ_EVENT_GFX_LIGHT_SPRITE)
+            continue;
+
+        sScriptPinnedObjectIds[localId / 32] |= 1u << (localId % 32);
+        if (FlagGet(template->flagId))
+            return;
+
+        if (TryGetObjectEventIdByLocalIdAndMap(localId, sScriptPinnedMapNum, sScriptPinnedMapGroup, &objectEventId))
+        {
+            GetObjectEventMovingCameraOffset(&cameraX, &cameraY);
+            objectEventId = TrySpawnObjectEventTemplate(template, sScriptPinnedMapNum, sScriptPinnedMapGroup, cameraX, cameraY);
+        }
+        if (objectEventId < OBJECT_EVENTS_COUNT)
+            FreezeObjectEvent(&gObjectEvents[objectEventId]);
+        return;
+    }
+}
+
+void ReleaseObjectEventLoading(u16 localId)
+{
+    UpdateScriptPinnedMap();
+    if (localId > LOCALID_NONE && localId < LOCALID_CAMERA)
+        sScriptPinnedObjectIds[localId / 32] &= ~(1u << (localId % 32));
+}
+
 void RemoveObjectEventsOutsideView(void)
 {
     u8 i, j;
     bool8 isActiveLinkPlayer;
+
+    UpdateScriptPinnedMap();
 
     for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
     {
@@ -3037,6 +3103,11 @@ void RemoveObjectEventsOutsideView(void)
             if (objectEvent->localId == OBJ_EVENT_ID_NPC_FOLLOWER || objectEvent->localId == OBJ_EVENT_ID_FOLLOWER)
                 continue;
             if (IsOWEDespawnExempt(objectEvent))
+                continue;
+            // A runtime camera is explicitly removed by its owning script.
+            if (objectEvent->mapNum == sScriptPinnedMapNum
+             && objectEvent->mapGroup == sScriptPinnedMapGroup
+             && (objectEvent->localId == LOCALID_CAMERA || IsScriptObjectPinned(objectEvent->localId)))
                 continue;
 
             RemoveObjectEventIfOutsideView(objectEvent);

@@ -267,7 +267,7 @@ script SouthCampus_TraciePostBattle {
 		call(SouthCampus_HealParty)
 	}
 	setspeaker(SP_NAME_TRACIE)
-	msgbox(format("Oh, shoot! {COLOR GREEN}Orientation{COLOR DARK_GRAY}!\pWe have to get to {COLOR GREEN}North Campus{COLOR DARK_GRAY}\nbefore it's too late!.\pDon't spend all morning battling!\nSee you there!"))
+	msgbox(format("Oh, shoot! {COLOR GREEN}Orientation{COLOR DARK_GRAY}!\pWe have to get to {COLOR GREEN}North Campus{COLOR DARK_GRAY}\nbefore it's too late!\pDon't spend all morning battling!\nSee you there!"))
 	closemessage
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_right*8))
 	waitmovement(0)

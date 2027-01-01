@@ -2390,18 +2390,40 @@ static bool32 LoadMapInStepsLocal(u8 *state, bool32 a2)
 
 static bool32 ReturnToFieldLocal(u8 *state)
 {
+    u8 cameraObjectId;
+
     switch (*state)
     {
     case 0:
         ResetMirageTowerAndSaveBlockPtrs();
         ResetScreenForMapLoad();
         ResumeMap(FALSE);
+        // When a battle returns to an active cutscene, restore the map focus
+        // from the runtime camera before rebuilding sprites. The player's
+        // object has its own coordinates and stays where the script left it.
+        cameraObjectId = OBJECT_EVENTS_COUNT;
+        if ((gFieldCallback == FieldCB_ContinueScriptHandleMusic || gFieldCallback == FieldCB_ContinueScript)
+         && !TryGetObjectEventIdByLocalIdAndMap(LOCALID_CAMERA, gSaveBlock1Ptr->location.mapNum,
+                                               gSaveBlock1Ptr->location.mapGroup, &cameraObjectId))
+        {
+            gSaveBlock1Ptr->pos.x = gObjectEvents[cameraObjectId].currentCoords.x - MAP_OFFSET;
+            gSaveBlock1Ptr->pos.y = gObjectEvents[cameraObjectId].currentCoords.y - MAP_OFFSET;
+        }
         InitObjectEventsReturnToField();
         if (gFieldCallback == FieldCallback_UseFly)
             RemoveFollowingPokemon();
         else
             UpdateFollowingPokemon();
         SetCameraToTrackPlayer();
+        // Reattach the existing camera object using its reconstructed sprite.
+        if (cameraObjectId < OBJECT_EVENTS_COUNT
+         && gObjectEvents[cameraObjectId].active
+         && gObjectEvents[cameraObjectId].spriteId < MAX_SPRITES
+         && gSprites[gObjectEvents[cameraObjectId].spriteId].inUse)
+        {
+            gSprites[gObjectEvents[cameraObjectId].spriteId].invisible = TRUE;
+            CameraObjectSetFollowedSpriteId(gObjectEvents[cameraObjectId].spriteId);
+        }
         (*state)++;
         break;
     case 1:

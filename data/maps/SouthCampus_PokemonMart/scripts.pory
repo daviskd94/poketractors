@@ -4,6 +4,10 @@ mapscripts SouthCampus_PokemonMart_MapScripts
 }
 
 script SouthCampus_PokemonMart_Clerk {
+    goto(University_PokemonMart_Clerk)
+}
+
+script University_PokemonMart_Clerk {
     lock
     faceplayer
     //setspeaker(SP_NAME_MART_VENDOR)

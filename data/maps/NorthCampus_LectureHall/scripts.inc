@@ -5,2681 +5,2871 @@ NorthCampus_LectureHall_MapScripts::
 
 NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION:
 # 3 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	compare VAR_NORTH_CAMPUS_STATE, 7
+	setflag FLAG_HIDE_NORTH_CAMPUS_LECTURE_ROTCART
+# 4 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_ORIENTATION
 	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_2
+# 8 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setflag FLAG_HIDE_LECTURE_HALL_STUDENTS
 NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_1:
-# 11 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	compare VAR_NORTH_CAMPUS_STATE, 6
-	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_4
-# 21 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	compare VAR_NORTH_CAMPUS_STATE, 3
-	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_5
-# 21 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	compare VAR_NORTH_CAMPUS_STATE, 4
-	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_5
-# 21 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	compare VAR_NORTH_CAMPUS_STATE, 5
-	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_5
+# 10 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL
+	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_6
+# 10 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_PRESIDENT_TEST
+	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_10
+NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_7:
+# 13 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setflag FLAG_HIDE_TRACIE_LECTURE_HALL
+NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_5:
+# 15 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_PRESIDENT_TEST
+	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_14
+NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_13:
+# 23 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL
+	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_16
+# 32 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_BATTLE_REVIEW
+	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_17
+# 32 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_CATCHING_REVIEW
+	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_17
+# 32 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_CAVERN_REVIEW
+	goto_if_eq NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_17
 	return
 
 NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_2:
-# 4 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_MAPLE_LECTURE_HALL, 11, 6
 # 5 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_MARIO_LECTURE_HALL, 12, 5
+	clearflag FLAG_HIDE_LECTURE_HALL_STUDENTS
 # 6 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, 15, 6
-# 7 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype LOCALID_MAPLE_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
-# 8 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype LOCALID_MARIO_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
-# 9 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, MOVEMENT_TYPE_FACE_LEFT
+	clearflag FLAG_HIDE_MARIO_MAPLE_LECTURE_HALL
 	goto NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_1
 
-NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_4:
-# 12 "data/maps/NorthCampus_LectureHall/scripts.pory"
+NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_6:
+# 11 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	clearflag FLAG_HIDE_TRACIE_LECTURE_HALL
-# 13 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	addobject LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
-# 14 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype LOCALID_MAPLE_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
-# 15 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype LOCALID_MARIO_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
+	goto NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_5
+
+NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_10:
+# 10 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	goto_if_unset FLAG_HIDE_MARIO_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_6
+	goto NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_7
+
+NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_14:
 # 16 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype LOCALID_ROTCART_LECTURE_HALL_2, MOVEMENT_TYPE_FACE_LEFT
+	setobjectxyperm LOCALID_MAPLE_LECTURE_HALL, 11, 6
 # 17 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_MAPLE_LECTURE_HALL, 10, 5
-# 18 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setobjectxyperm LOCALID_MARIO_LECTURE_HALL, 12, 5
+# 18 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxyperm LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, 15, 6
 # 19 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectmovementtype LOCALID_MAPLE_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
+# 20 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectmovementtype LOCALID_MARIO_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
+# 21 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectmovementtype LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, MOVEMENT_TYPE_FACE_LEFT
+	goto NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_13
+
+NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_16:
+# 24 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	clearflag FLAG_HIDE_TRACIE_LECTURE_HALL
+# 25 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectmovementtype LOCALID_MAPLE_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
+# 26 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectmovementtype LOCALID_MARIO_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
+# 27 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectmovementtype LOCALID_ROTCART_LECTURE_HALL_2, MOVEMENT_TYPE_FACE_LEFT
+# 28 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxyperm LOCALID_MAPLE_LECTURE_HALL, 10, 5
+# 29 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxyperm LOCALID_MARIO_LECTURE_HALL, 12, 5
+# 30 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setobjectxyperm LOCALID_ROTCART_LECTURE_HALL_2, 18, 5
 	return
 
-NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_5:
-# 22 "data/maps/NorthCampus_LectureHall/scripts.pory"
+NorthCampus_LectureHall_MapScripts_MAP_SCRIPT_ON_TRANSITION_17:
+# 33 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setobjectxyperm LOCALID_MAPLE_LECTURE_HALL, 16, 5
-# 23 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 34 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setobjectxyperm LOCALID_MARIO_LECTURE_HALL, 15, 5
 	return
 
 
 NorthCampus_LectureHall_Maple::
-# 28 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	goto_if_set FLAG_POST_PROFESSOR_HANZNEESTOZ, NorthCampus_LectureHall_Maple_1
-# 38 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	lock
 # 39 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	goto_if_set FLAG_POST_PROFESSOR_HANZNEESTOZ, NorthCampus_LectureHall_Maple_1
+# 49 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lock
+# 50 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	faceplayer
-# 40 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 51 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MAPLE
-# 41 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 52 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	msgbox NorthCampus_LectureHall_Maple_Text_1
-# 42 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 53 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 43 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 54 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	release
 	end
 
 NorthCampus_LectureHall_Maple_1:
-# 29 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 40 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	lock
-# 30 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 41 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	faceplayer
-# 31 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 42 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MAPLE
-# 32 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 43 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	msgbox NorthCampus_LectureHall_Maple_Text_0
-# 33 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 44 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 34 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 45 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	release
 	end
 
 
 NorthCampus_LectureHall_Mario::
-# 49 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	goto_if_set FLAG_POST_PROFESSOR_HANZNEESTOZ, NorthCampus_LectureHall_Mario_1
-# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 60 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_PRESIDENT_TEST
+	goto_if_eq NorthCampus_LectureHall_Mario_4
+NorthCampus_LectureHall_Mario_2:
+# 243 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	lock
-# 206 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 244 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	faceplayer
-# 207 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 245 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MARIO
-# 208 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 246 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	msgbox NorthCampus_LectureHall_Mario_Text_21
-# 209 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 247 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 210 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 248 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	release
 	end
 
 NorthCampus_LectureHall_Mario_1:
-# 50 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 61 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	lock
-# 51 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 62 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	faceplayer
-# 52 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 63 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MARIO
-# 53 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 64 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	msgbox NorthCampus_LectureHall_Mario_Text_0, MSGBOX_YESNO
-# 54 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 65 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	compare VAR_RESULT, YES
-	goto_if_eq NorthCampus_LectureHall_Mario_4
-# 196 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	goto_if_eq NorthCampus_LectureHall_Mario_8
+# 234 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 197 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 235 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MARIO
-# 198 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 236 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	msgbox NorthCampus_LectureHall_Mario_Text_20
-# 199 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 237 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 238 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	releaseall
 	end
 
-NorthCampus_LectureHall_Mario_4:
-# 55 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 56 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 57 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_1
-# 58 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 59 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	call Mario_Facing_Direction
+NorthCampus_LectureHall_Mario_3:
 # 60 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 61 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 62 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_1
-# 63 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 64 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special SpawnCameraObject
-# 65 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_CAMERA, 18, 6
+	goto_if_unset FLAG_HIDE_MARIO_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_1
+	goto NorthCampus_LectureHall_Mario_2
+
+NorthCampus_LectureHall_Mario_4:
+# 60 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	goto_if_set FLAG_POST_PROFESSOR_HANZNEESTOZ, NorthCampus_LectureHall_Mario_3
+	goto NorthCampus_LectureHall_Mario_2
+
+NorthCampus_LectureHall_Mario_8:
 # 66 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_CAMERA, NorthCampus_LectureHall_Mario_Movement_2
+	lockall
 # 67 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	keepobjectloaded LOCALID_MAPLE_LECTURE_HALL
 # 68 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
+	keepobjectloaded LOCALID_MARIO_LECTURE_HALL
 # 69 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_2
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
 # 70 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
 # 71 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special RemoveCameraObject
+	setspeaker SP_NAME_MARIO
 # 72 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_CAMERA
+	msgbox NorthCampus_LectureHall_Mario_Text_1
 # 73 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	trainerbattle_no_intro TRAINER_MARIO_1, NorthCampus_LectureHall_Mario_Text_3
+	closemessage
+# 74 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	call Mario_Facing_Direction
 # 75 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special SpawnCameraObject
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
 # 76 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_CAMERA, 15, 5
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
 # 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_CAMERA, NorthCampus_LectureHall_Mario_Movement_3
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_1
 # 78 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_4
+	waitmovementall
 # 79 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	specialvar VAR_RESULT, SpawnCameraObject
 # 80 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
+	setobjectxy LOCALID_CAMERA, 18, 6
 # 81 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_4
-# 82 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 83 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_5
+	compare VAR_RESULT, TRUE
+	goto_if_eq NorthCampus_LectureHall_Mario_12
+NorthCampus_LectureHall_Mario_11:
 # 84 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	waitmovementall
 # 85 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_6
+	setspeaker SP_NAME_MARIO
 # 86 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_LEDGE
+	msgbox NorthCampus_LectureHall_Mario_Text_2
 # 87 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 88 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_6
+	closemessage
 # 89 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_LEDGE
+	trainerbattle_no_intro TRAINER_MARIO_1, NorthCampus_LectureHall_Mario_Text_3
 # 90 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	specialvar VAR_RESULT, GetBattleOutcome
 # 91 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_7
-# 92 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 93 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_5
-# 94 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 95 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_8
-# 96 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 97 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_9
-# 98 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_9
-# 99 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 100 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 101 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_6
-# 102 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 103 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 104 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_7
-# 105 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 106 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	giveitem ITEM_EXP_SHARE
-# 107 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 108 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_8
-# 109 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 110 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_DING_DONG
-# 111 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitse
-# 112 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 40
-# 113 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_INTERCOM
+	compare VAR_RESULT, B_OUTCOME_WON
+	goto_if_ne NorthCampus_LectureHall_Mario_15
 # 114 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_9
+	specialvar VAR_RESULT, SpawnCameraObject
 # 115 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 116 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 117 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_10
+	compare VAR_RESULT, TRUE
+	goto_if_eq NorthCampus_LectureHall_Mario_18
+NorthCampus_LectureHall_Mario_17:
 # 118 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_5
 # 119 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_10
+	waitmovementall
 # 120 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_PIN
-# 121 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitse
-# 122 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 123 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_11
-# 124 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 125 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MARIO
-# 126 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_12
-# 127 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 121 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_4
+# 122 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
+# 123 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_6
+# 124 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 125 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_7
+# 126 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_LEDGE
+# 127 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
 # 128 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_11
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_7
 # 129 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	playse SE_LEDGE
 # 130 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	waitmovementall
 # 131 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_11
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_8
 # 132 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_LEDGE
+	setspeaker SP_NAME_TRACIE
 # 133 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	msgbox NorthCampus_LectureHall_Mario_Text_5
 # 134 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
+	closemessage
 # 135 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_13
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_9
 # 136 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	waitmovementall
 # 137 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_7
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_3
 # 138 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_12
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_3
 # 139 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	waitmovementall
 # 140 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
+	setspeaker SP_NAME_MAPLE
 # 141 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_14
+	msgbox NorthCampus_LectureHall_Mario_Text_6
 # 142 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	setspeaker SP_NAME_MARIO
 # 143 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_0
+	msgbox NorthCampus_LectureHall_Mario_Text_7
 # 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_13
+	giveitem ITEM_EXP_SHARE
 # 145 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	setspeaker SP_NAME_MARIO
 # 146 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_7
+	msgbox NorthCampus_LectureHall_Mario_Text_8
 # 147 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_7
+	closemessage
 # 148 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_7
+	playse SE_DING_DONG
 # 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_14
-# 150 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 151 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 152 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_15
-# 153 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 154 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_12
-# 155 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 156 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_16
-# 157 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 158 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_9
-# 159 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 160 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_17
-# 161 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 162 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 163 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 164 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 165 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_18
-# 166 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 167 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_0
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_15
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_16
-# 170 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 171 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_7
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_17
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_18
-# 174 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 175 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setflag FLAG_HIDE_TRACIE_LECTURE_HALL
-# 176 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	clearflag FLAG_HIDE_ROUTE_1_BOAT
-# 177 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	clearflag FLAG_HIDE_ROUTE_1_NPCS
-# 178 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_CAMERA
-# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special RemoveCameraObject
-# 180 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_MAPLE_LECTURE_HALL
-# 181 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_MARIO_LECTURE_HALL
-# 182 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
-# 183 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_NORTH_CAMPUS_STATE, 7
-# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_ROUTE1_STATE, 1
-# 185 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	questmenu QUEST_MENU_COMPLETE_QUEST, QUEST_PRESIDENT_TEST
-# 186 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	questmenu QUEST_MENU_SET_ACTIVE, QUEST_NEXT_STOP_ADVENTURE
-# 187 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_DEX_SEARCH
-# 188 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_Mario_Text_19
-# 189 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	waitse
+# 150 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 40
+# 151 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_INTERCOM
+# 152 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_9
+# 153 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
+# 154 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_10
+# 155 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 156 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_10
+# 157 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_PIN
+# 158 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitse
+# 159 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 160 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_11
+# 161 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 162 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_12
+# 163 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_11
+# 164 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_LEDGE
+# 165 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 166 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_11
+# 167 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_LEDGE
+# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 170 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_13
+# 171 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_8
+# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_12
+# 174 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 175 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 176 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_14
+# 177 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 178 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_0
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_13
+# 180 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 181 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_8
+# 182 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_8
+# 183 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_8
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_14
+# 185 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 186 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
+# 187 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_15
+# 188 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_12
+# 189 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
 # 190 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	openquestmenu_active
+	msgbox NorthCampus_LectureHall_Mario_Text_16
 # 191 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	callnative UpdateFollowingPokemon
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_3
 # 192 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 193 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_17
+# 194 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
+# 195 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
+# 196 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 197 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_18
+# 198 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 199 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_0
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_15
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_16
+# 202 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 203 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_8
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_17
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_18
+# 206 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 207 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setflag FLAG_HIDE_TRACIE_LECTURE_HALL
+# 208 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setflag FLAG_HIDE_MARIO_MAPLE_LECTURE_HALL
+# 209 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	clearflag FLAG_HIDE_ROUTE_1_BOAT
+# 210 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	clearflag FLAG_HIDE_ROUTE_1_NPCS
+# 212 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	getobjectxy OBJ_EVENT_ID_PLAYER, CURRENT_POSITION, VAR_0x8004, VAR_0x8005
+# 213 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, VAR_0x8004, VAR_0x8005
+# 214 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	special RemoveCameraObject
+# 215 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject LOCALID_MAPLE_LECTURE_HALL
+# 216 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject LOCALID_MARIO_LECTURE_HALL
+# 217 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 218 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setvar VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_PRESIDENT_TEST
+# 219 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setvar VAR_ROUTE1_STATE, 1
+# 220 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	questmenu QUEST_MENU_COMPLETE_QUEST, QUEST_PRESIDENT_TEST
+# 221 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	questmenu QUEST_MENU_SET_ACTIVE, QUEST_NEXT_STOP_ADVENTURE
+# 222 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_DEX_SEARCH
+# 223 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_Mario_Text_19
+# 224 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitse
+# 225 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	openquestmenu_active
+# 226 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	callnative UpdateFollowingPokemon
+# 227 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_MAPLE_LECTURE_HALL
+# 228 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_MARIO_LECTURE_HALL
+# 229 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 230 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	releaseall
 	end
 
+NorthCampus_LectureHall_Mario_12:
+# 82 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_CAMERA, NorthCampus_LectureHall_Mario_Movement_2
+	goto NorthCampus_LectureHall_Mario_11
+
+NorthCampus_LectureHall_Mario_15:
+# 92 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	cleartrainerflag TRAINER_MARIO_1
+# 93 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	special HealPlayerParty
+# 95 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 96 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_MAPLE_LECTURE_HALL, 11, 6
+# 97 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_MARIO_LECTURE_HALL, 12, 5
+# 98 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, 15, 6
+# 99 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
+# 100 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
+# 101 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_3
+# 102 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 103 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	getobjectxy OBJ_EVENT_ID_PLAYER, CURRENT_POSITION, VAR_0x8004, VAR_0x8005
+# 104 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, VAR_0x8004, VAR_0x8005
+# 105 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	special RemoveCameraObject
+# 106 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_MAPLE_LECTURE_HALL
+# 107 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_MARIO_LECTURE_HALL
+# 108 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 109 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreen FADE_FROM_BLACK
+# 110 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseall
+	end
+
+NorthCampus_LectureHall_Mario_18:
+# 116 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_CAMERA, NorthCampus_LectureHall_Mario_Movement_4
+	goto NorthCampus_LectureHall_Mario_17
+
 
 Mario_Facing_Direction::
-# 216 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 254 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	specialvar VAR_RESULT, GetPlayerFacingDirection
-# 217 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 255 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	switch VAR_RESULT
-# 218 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 256 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	case DIR_NORTH, Mario_Facing_Direction_2
-# 222 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 260 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	case DIR_SOUTH, Mario_Facing_Direction_3
-# 226 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 264 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	case DIR_EAST, Mario_Facing_Direction_4
-# 230 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 268 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	case DIR_WEST, Mario_Facing_Direction_5
 	return
 
 Mario_Facing_Direction_2:
-# 219 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Mario_Facing_Direction_Movement_0
-# 220 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 221 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 258 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 259 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Mario_Facing_Direction_Movement_1
 	return
 
 Mario_Facing_Direction_3:
-# 223 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 261 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Mario_Facing_Direction_Movement_2
-# 224 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 225 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 262 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 263 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Mario_Facing_Direction_Movement_1
 	return
 
 Mario_Facing_Direction_4:
-# 227 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Mario_Facing_Direction_Movement_3
-# 228 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 229 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 266 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 267 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Mario_Facing_Direction_Movement_1
 	return
 
 Mario_Facing_Direction_5:
-# 231 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 269 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Mario_Facing_Direction_Movement_4
-# 232 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 233 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 270 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 271 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Mario_Facing_Direction_Movement_1
 	return
 
 
 NorthCampus_LectureHall_Tracie::
-# 238 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 276 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	lock
-# 239 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 277 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	faceplayer
-# 240 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 278 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_TRACIE
-# 241 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 279 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	msgbox NorthCampus_LectureHall_Tracie_Text_0
-# 242 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 280 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 243 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	release
 	end
 
 
 NorthCampus_LectureHall_WalkNextToTracie1::
-# 248 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	hideobjectat LOCALID_ROTCART_LECTURE_HALL_2, MAP_NORTH_CAMPUS_LECTURE_HALL
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 286 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 287 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracie1_Movement_0
-# 250 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 251 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 290 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 252 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 291 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_TalkToTracie
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracie2::
-# 256 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	hideobjectat LOCALID_ROTCART_LECTURE_HALL_2, MAP_NORTH_CAMPUS_LECTURE_HALL
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 295 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracie2_Movement_0
-# 258 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 259 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 298 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 299 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 260 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 300 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_TalkToTracie
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracie3::
-# 264 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	hideobjectat LOCALID_ROTCART_LECTURE_HALL_2, MAP_NORTH_CAMPUS_LECTURE_HALL
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 304 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 305 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracie3_Movement_0
-# 266 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 267 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 307 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 308 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 268 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 309 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_TalkToTracie
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracie4::
-# 272 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	hideobjectat LOCALID_ROTCART_LECTURE_HALL_2, MAP_NORTH_CAMPUS_LECTURE_HALL
-# 273 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracie3_Movement_0
-# 274 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 275 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 313 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 314 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracie4_Movement_0
+# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 317 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 276 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 318 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_TalkToTracie
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracie5::
-# 280 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	hideobjectat LOCALID_ROTCART_LECTURE_HALL_2, MAP_NORTH_CAMPUS_LECTURE_HALL
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 322 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 323 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracie5_Movement_0
-# 282 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 283 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 325 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 326 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 284 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 327 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_TalkToTracie
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracie6::
-# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	hideobjectat LOCALID_ROTCART_LECTURE_HALL_2, MAP_NORTH_CAMPUS_LECTURE_HALL
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 331 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 332 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracie6_Movement_0
-# 290 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 291 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 334 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 335 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 292 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 336 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_TalkToTracie
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle1::
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 340 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 341 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracieBeforeBattle1_Movement_0
-# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 343 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 344 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_MarioVSRotcart
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle2::
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 348 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 349 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracieBeforeBattle2_Movement_0
-# 302 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 351 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 352 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_MarioVSRotcart
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle3::
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 356 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 357 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracieBeforeBattle3_Movement_0
-# 307 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 359 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 360 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_MarioVSRotcart
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle4::
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 364 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 365 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracieBeforeBattle4_Movement_0
-# 312 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 367 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 368 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_MarioVSRotcart
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle5::
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 372 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 373 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracieBeforeBattle5_Movement_0
-# 317 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 375 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 376 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_MarioVSRotcart
 	return
 
 
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle6::
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 380 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 381 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_WalkNextToTracieBeforeBattle6_Movement_0
-# 322 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 383 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 384 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	call NorthCampus_LectureHall_MarioVSRotcart
 	return
 
 
 NorthCampus_LectureHall_MarioVSRotcart::
-# 326 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	addobject LOCALID_ROTCART_LECTURE_HALL_2
-# 327 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	clearflag FLAG_HIDE_TRACIEROTCART
-# 328 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 329 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_7
-# 330 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 331 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadeoutbgm 0
-# 332 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_0
-# 334 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 335 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 20
-# 336 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_TO_BLACK
-# 337 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8004, 15
-# 338 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8005, 6
-# 339 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special TeleportCamera
-# 340 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 10
-# 341 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_FROM_BLACK
-# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 10
-# 343 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_ROTCART
-# 344 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_1
-# 345 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 346 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 347 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_2
-# 348 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 349 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_ROTCART
-# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_3
-# 351 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 352 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 353 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_4
-# 354 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 355 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_ROTCART
-# 356 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_5
-# 357 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_ROTCART_LECTURE_HALL_2, NorthCampus_LectureHall_MarioVSRotcart_Movement_0
-# 359 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 360 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_ROTCART_LECTURE_HALL_2
-# 361 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setflag FLAG_HIDE_TRACIEROTCART
-# 362 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special SpawnCameraObject
-# 363 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_CAMERA, 15, 5
-# 364 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_CAMERA, NorthCampus_LectureHall_MarioVSRotcart_Movement_1
-# 365 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special RemoveCameraObject
-# 367 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_CAMERA
-# 368 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 369 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_6
-# 370 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 371 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 372 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_7
-# 373 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 50
-# 375 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_7
-# 376 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 377 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 378 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_8
-# 379 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 380 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 20
-# 381 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_TO_BLACK
-# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8004, 15
-# 383 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8005, 19
-# 384 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special TeleportCamera
-# 385 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 10
-# 386 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_FROM_BLACK
-# 387 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 10
 # 388 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
+	keepobjectloaded LOCALID_MAPLE_LECTURE_HALL
 # 389 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_9
+	keepobjectloaded LOCALID_MARIO_LECTURE_HALL
 # 390 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	keepobjectloaded LOCALID_ROTCART_LECTURE_HALL_2
 # 391 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 20
+	clearflag FLAG_HIDE_NORTH_CAMPUS_LECTURE_ROTCART
 # 392 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_TO_BLACK
+	addobject LOCALID_ROTCART_LECTURE_HALL_2
 # 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_MarioVSRotcart_Movement_2
+	waitmovementall
 # 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_MarioVSRotcart_Movement_3
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_8
 # 395 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	waitmovementall
 # 396 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8004, 15
+	fadeoutbgm 0
 # 397 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8005, 6
+	setspeaker SP_NAME_TRACIE
 # 398 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special TeleportCamera
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_0
 # 399 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_FROM_BLACK
+	closemessage
 # 400 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	delay 20
 # 401 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special SpawnCameraObject
+	fadescreenswapbuffers FADE_TO_BLACK
 # 402 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_CAMERA, 15, 5
+	setobjectxy LOCALID_CAMERA, 15, 6
 # 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_MarioVSRotcart_Movement_4
+	delay 10
 # 404 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_MarioVSRotcart_Movement_4
+	fadescreenswapbuffers FADE_FROM_BLACK
 # 405 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	delay 10
 # 406 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special RemoveCameraObject
+	setspeaker SP_NAME_ROTCART
 # 407 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_CAMERA
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_1
 # 408 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playbgm MUS_OCEANIC_MUSEUM, TRUE
-# 409 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MARIO
+# 409 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_2
 # 410 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_10
+	setspeaker SP_NAME_ROTCART
 # 411 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_3
 # 412 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_MarioVSRotcart_Movement_5
+	setspeaker SP_NAME_MARIO
 # 413 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_4
 # 414 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
+	setspeaker SP_NAME_ROTCART
 # 415 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_11
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_5
 # 416 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
 # 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
+	applymovement LOCALID_ROTCART_LECTURE_HALL_2, NorthCampus_LectureHall_MarioVSRotcart_Movement_0
 # 418 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_12
+	waitmovementall
 # 419 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	removeobject LOCALID_ROTCART_LECTURE_HALL_2
 # 420 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
+	setflag FLAG_HIDE_NORTH_CAMPUS_LECTURE_ROTCART
 # 421 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_13
+	specialvar VAR_RESULT, SpawnCameraObject
 # 422 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	setobjectxy LOCALID_CAMERA, 15, 5
 # 423 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_11
-# 424 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_LEDGE
-# 425 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	compare VAR_RESULT, TRUE
+	goto_if_eq NorthCampus_LectureHall_MarioVSRotcart_2
+NorthCampus_LectureHall_MarioVSRotcart_1:
 # 426 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_11
+	waitmovementall
 # 427 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_LEDGE
-# 428 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	special RemoveCameraObject
 # 429 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_7
-# 430 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_12
-# 431 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 432 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 433 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_14
-# 434 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 435 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_9
-# 436 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_9
-# 437 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 438 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 439 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_15
-# 440 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 441 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_MAPLE_LECTURE_HALL, 11, 6
-# 442 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_MARIO_LECTURE_HALL, 12, 5
-# 443 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, 16, 5
-# 444 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype LOCALID_MAPLE_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
-# 445 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype LOCALID_MARIO_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
-# 446 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, MOVEMENT_TYPE_FACE_LEFT
-# 447 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_NORTH_CAMPUS_STATE, 7
-# 448 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	questmenu QUEST_MENU_COMPLETE_QUEST, QUEST_BACK_TO_LAB_AGAIN
-# 449 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	questmenu QUEST_MENU_SET_ACTIVE, QUEST_PRESIDENT_TEST
-# 450 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_DEX_SEARCH
-# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_16
-# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitse
-# 453 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	openquestmenu_active
-# 454 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	releaseall
-	end
-
-
-NorthCampus_LectureHall_TalkToTracie::
-# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 460 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_0
-# 461 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 462 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_0
-# 463 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_PIN
-# 464 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitse
-# 465 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_12
-# 466 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 467 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 4, NorthCampus_LectureHall_Mario_Movement_12
-# 468 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 5
-# 469 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 5, NorthCampus_LectureHall_Mario_Movement_12
-# 470 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 6, NorthCampus_LectureHall_Mario_Movement_12
-# 471 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 5
-# 472 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 7, NorthCampus_LectureHall_Mario_Movement_12
-# 473 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_1
-# 474 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 475 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadeoutbgm 0
-# 476 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_TO_BLACK
-# 477 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	lockall
-# 478 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8004, 15
-# 479 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8005, 6
-# 480 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special TeleportCamera
-# 481 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 90
-# 482 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_FROM_BLACK
-# 483 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playbgm CUS_ANCIENT_PONI_PATH, TRUE
-# 484 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 30
-# 485 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MAPLE
+# 430 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_6
+# 431 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 432 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_7
+# 433 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 434 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 50
+# 435 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_8
+# 436 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 437 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 438 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_8
+# 439 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 440 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 20
+# 441 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_TO_BLACK
+# 442 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, 15, 19
+# 443 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 10
+# 444 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_FROM_BLACK
+# 445 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 10
+# 446 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 447 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_9
+# 448 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 449 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 20
+# 450 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_TO_BLACK
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_MarioVSRotcart_Movement_2
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_MarioVSRotcart_Movement_3
+# 453 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 454 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, 15, 6
+# 455 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_FROM_BLACK
+# 456 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 20
+# 457 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	special SpawnCameraObject
+# 458 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, 15, 5
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_MarioVSRotcart_Movement_4
+# 460 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_MarioVSRotcart_Movement_4
+# 461 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 462 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	special RemoveCameraObject
+# 464 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playbgm MUS_OCEANIC_MUSEUM, TRUE
+# 465 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 466 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_10
+# 467 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 468 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_MarioVSRotcart_Movement_5
+# 469 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 470 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
+# 471 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_11
+# 472 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 473 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_12
+# 474 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 475 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_13
+# 476 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_11
+# 477 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_LEDGE
+# 478 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 479 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_11
+# 480 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_LEDGE
+# 481 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 482 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_8
+# 483 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_12
+# 484 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 485 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
 # 486 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_2
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_14
 # 487 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
 # 488 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_1
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_3
 # 489 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_3
 # 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_2
+	waitmovementall
 # 491 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_APPLAUSE
+	setspeaker SP_NAME_MARIO
 # 492 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_CROWD
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_15
 # 493 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_3
+	closemessage
 # 494 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	setobjectxyperm LOCALID_MAPLE_LECTURE_HALL, 11, 6
 # 495 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 5
+	setobjectxyperm LOCALID_MARIO_LECTURE_HALL, 12, 5
 # 496 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_CROWD
+	setobjectxyperm LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, 15, 6
 # 497 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_4
+	setobjectmovementtype LOCALID_MAPLE_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
 # 498 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	setobjectmovementtype LOCALID_MARIO_LECTURE_HALL, MOVEMENT_TYPE_FACE_RIGHT
 # 499 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 5
+	setobjectmovementtype LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2, MOVEMENT_TYPE_FACE_LEFT
 # 500 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_CROWD
+	getobjectxy OBJ_EVENT_ID_PLAYER, CURRENT_POSITION, VAR_0x8004, VAR_0x8005
 # 501 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_5
+	setobjectxy LOCALID_CAMERA, VAR_0x8004, VAR_0x8005
 # 502 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 503 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 5
-# 504 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_MAPLE_LECTURE_HALL, 16, 5
-# 505 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_MARIO_LECTURE_HALL, 15, 5
-# 506 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_7
-# 507 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 508 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_6
-# 509 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 510 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadeoutbgm 0
-# 511 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 30
-# 512 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
-# 513 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playbgm MUS_GYM, FALSE
-# 514 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_7
-# 515 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 516 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special SpawnCameraObject
-# 517 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm LOCALID_CAMERA, 15, 5
-# 518 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_CAMERA, NorthCampus_LectureHall_TalkToTracie_Movement_3
-# 519 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 520 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	special RemoveCameraObject
-# 521 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_CAMERA
-# 522 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_9
-# 523 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 524 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 525 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 526 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_8
-# 527 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 528 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_UNKNOWN
-# 529 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_9
-# 530 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadeoutbgm 0
-# 531 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 532 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_TalkToTracie_Movement_4
-# 533 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_10
-# 534 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 4, NorthCampus_LectureHall_Mario_Movement_0
-# 535 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 5, NorthCampus_LectureHall_Mario_Movement_0
-# 536 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 6, NorthCampus_LectureHall_Mario_Movement_0
-# 537 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 7, NorthCampus_LectureHall_Mario_Movement_0
-# 538 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_PIN
-# 539 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 503 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setvar VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_PRESIDENT_TEST
+# 504 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_MAPLE_LECTURE_HALL
+# 505 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_MARIO_LECTURE_HALL
+# 506 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_ROTCART_LECTURE_HALL_2
+# 507 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2
+# 508 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	questmenu QUEST_MENU_COMPLETE_QUEST, QUEST_BACK_TO_LAB_AGAIN
+# 509 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	questmenu QUEST_MENU_SET_ACTIVE, QUEST_PRESIDENT_TEST
+# 510 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_DEX_SEARCH
+# 511 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_MarioVSRotcart_Text_16
+# 512 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	waitse
-# 540 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_TO_BLACK
-# 541 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8004, 25
-# 542 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8005, 16
-# 543 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special TeleportCamera
-# 544 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 20
-# 545 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_FROM_BLACK
-# 546 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_ROTCART
-# 547 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_10
-# 548 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 513 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	openquestmenu_active
+# 514 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseall
+	end
+
+NorthCampus_LectureHall_MarioVSRotcart_2:
+# 424 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_CAMERA, NorthCampus_LectureHall_MarioVSRotcart_Movement_1
+	goto NorthCampus_LectureHall_MarioVSRotcart_1
+
+
+NorthCampus_LectureHall_TalkToTracie::
+# 519 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_MAPLE_LECTURE_HALL
+# 520 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_ROTCART_LECTURE_HALL
+# 521 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded 4
+# 522 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded 5
+# 523 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded 6
+# 524 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded 7
+# 525 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_MARIO_LECTURE_HALL
+# 526 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	keepobjectloaded LOCALID_ROTCART_LECTURE_HALL_2
+# 527 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 528 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_0
+# 529 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 549 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_TO_BLACK
-# 550 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8004, 15
-# 551 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8005, 6
-# 552 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 530 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_0
+# 531 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_PIN
+# 532 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitse
+# 533 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_12
-# 553 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_12
-# 554 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special TeleportCamera
-# 555 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 20
-# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 534 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 535 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 4, NorthCampus_LectureHall_Mario_Movement_12
+# 536 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 5
+# 537 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 5, NorthCampus_LectureHall_Mario_Movement_12
+# 538 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 6, NorthCampus_LectureHall_Mario_Movement_12
+# 539 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 5
+# 540 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 7, NorthCampus_LectureHall_Mario_Movement_12
+# 541 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_1
+# 542 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 543 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadeoutbgm 0
+# 544 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_TO_BLACK
+# 545 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	lockall
+# 546 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, 15, 6
+# 547 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 90
+# 548 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	fadescreenswapbuffers FADE_FROM_BLACK
+# 549 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playbgm CUS_ANCIENT_PONI_PATH, TRUE
+# 550 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 30
+# 551 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
+# 552 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_2
+# 553 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 554 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_1
+# 555 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_2
 # 557 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 20
+	playse SE_APPLAUSE
 # 558 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
+	setspeaker SP_NAME_CROWD
 # 559 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_11
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_3
 # 560 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
 # 561 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 4, NorthCampus_LectureHall_Mario_Movement_12
+	delay 5
 # 562 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 5, NorthCampus_LectureHall_Mario_Movement_12
+	setspeaker SP_NAME_CROWD
 # 563 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 6, NorthCampus_LectureHall_Mario_Movement_12
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_4
 # 564 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 7, NorthCampus_LectureHall_Mario_Movement_12
+	closemessage
 # 565 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
+	delay 5
 # 566 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playbgm MUS_OCEANIC_MUSEUM, TRUE
+	setspeaker SP_NAME_CROWD
 # 567 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_12
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_5
 # 568 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
 # 569 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
+	delay 5
 # 570 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_9
+	waitmovementall
 # 571 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MARIO
+	setobjectxyperm LOCALID_MAPLE_LECTURE_HALL, 16, 5
 # 572 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_13
+	setobjectxyperm LOCALID_MARIO_LECTURE_HALL, 15, 5
 # 573 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_8
 # 574 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
+	setspeaker SP_NAME_MARIO
 # 575 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_14
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_6
 # 576 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
 # 577 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_7
-# 578 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_7
-# 579 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 580 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_15
-# 581 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_TO_BLACK
-# 582 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8004, 15
-# 583 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_0x8005, 13
-# 584 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	special TeleportCamera
-# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 10
-# 586 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadescreenswapbuffers FADE_FROM_BLACK
-# 587 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_9
-# 588 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 4, NorthCampus_LectureHall_TalkToTracie_Movement_5
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 5, NorthCampus_LectureHall_TalkToTracie_Movement_6
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 6, NorthCampus_LectureHall_TalkToTracie_Movement_7
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 7, NorthCampus_LectureHall_TalkToTracie_Movement_8
-# 593 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectxyperm 6, 12, 5
-# 594 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setobjectmovementtype 6, MOVEMENT_TYPE_FACE_RIGHT
-# 595 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 596 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_16
-# 597 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_TalkToTracie_Movement_9
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_10
-# 600 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 601 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	addobject LOCALID_ROTCART_LECTURE_HALL_2
-# 602 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 603 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_17
-# 604 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 605 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playfanfare MUS_RG_OBTAIN_KEY_ITEM
-# 606 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_18
-# 607 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitfanfare
-# 608 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 6, NorthCampus_LectureHall_TalkToTracie_Movement_11
-# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 7, NorthCampus_LectureHall_TalkToTracie_Movement_12
-# 611 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 20
-# 612 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 4, NorthCampus_LectureHall_TalkToTracie_Movement_12
-# 613 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement 5, NorthCampus_LectureHall_TalkToTracie_Movement_12
-# 614 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setflag FLAG_SYS_POKEDEX_GET
-# 615 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 616 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_19
-# 617 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 618 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 619 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_20
-# 620 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 621 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_TRACIE
-# 622 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_21
-# 623 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 624 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	fadeoutbgm 0
-# 625 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_UNKNOWN
-# 626 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_22
-# 627 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 628 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_TalkToTracie_Movement_4
-# 629 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_4
-# 630 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_PIN
-# 631 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitse
-# 632 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playbgm CUS_ENCOUNTER_ROTCART, FALSE
-# 633 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	showobjectat LOCALID_ROTCART_LECTURE_HALL_2, MAP_NORTH_CAMPUS_LECTURE_HALL
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_ROTCART_LECTURE_HALL_2, NorthCampus_LectureHall_TalkToTracie_Movement_13
-# 635 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 636 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_ROTCART
-# 637 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_23
-# 638 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 639 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_12
-# 640 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_12
-# 641 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_ROTCART_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_12
-# 642 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 578 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 30
+# 579 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MARIO
-# 643 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_24
-# 644 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 580 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playbgm MUS_GYM, FALSE
+# 581 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_7
+# 582 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 645 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_ROTCART
-# 646 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_25
-# 647 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 648 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playfanfare MUS_RG_OBTAIN_KEY_ITEM
-# 649 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_26
-# 650 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitfanfare
-# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_0
-# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 583 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	special SpawnCameraObject
+# 584 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, 15, 5
+# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_CAMERA, NorthCampus_LectureHall_TalkToTracie_Movement_3
+# 587 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 588 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	special RemoveCameraObject
+# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_3
+# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_ROTCART_LECTURE_HALL_2, NorthCampus_LectureHall_TalkToTracie_Movement_14
-# 655 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 656 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_12
-# 657 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_12
-# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	fadedefaultbgm
-# 660 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_27
-# 661 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 662 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 593 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_TRACIE
-# 663 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_28
-# 664 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 594 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_8
+# 595 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_UNKNOWN
+# 596 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_9
+# 597 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadeoutbgm 0
+# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 665 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_DING_DONG
-# 666 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_TalkToTracie_Movement_4
+# 600 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_10
+# 601 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 4, NorthCampus_LectureHall_Mario_Movement_0
+# 602 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 5, NorthCampus_LectureHall_Mario_Movement_0
+# 603 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 6, NorthCampus_LectureHall_Mario_Movement_0
+# 604 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 7, NorthCampus_LectureHall_Mario_Movement_0
+# 605 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_PIN
+# 606 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	waitse
-# 667 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	delay 40
-# 668 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_INTERCOM
-# 669 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_29
-# 670 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 607 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 608 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_TO_BLACK
+# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, 25, 16
+# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 20
+# 611 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_FROM_BLACK
+# 612 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_ROTCART
+# 613 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_10
+# 614 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
-# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setspeaker SP_NAME_MAPLE
-# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_30
-# 673 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
-# 674 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 615 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_TO_BLACK
+# 616 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_12
+# 617 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_12
+# 618 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 619 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, 15, 6
+# 620 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 20
+# 621 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_FROM_BLACK
+# 622 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 20
+# 623 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_MARIO
-# 675 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_31
-# 676 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 624 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_11
+# 625 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
+# 626 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 4, NorthCampus_LectureHall_Mario_Movement_12
+# 627 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 5, NorthCampus_LectureHall_Mario_Movement_12
+# 628 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 6, NorthCampus_LectureHall_Mario_Movement_12
+# 629 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 7, NorthCampus_LectureHall_Mario_Movement_12
+# 630 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 631 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playbgm MUS_OCEANIC_MUSEUM, TRUE
+# 632 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_12
+# 633 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
+# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_3
+# 635 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 636 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_13
+# 637 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
+# 638 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_14
+# 639 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 640 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MARIO_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_8
+# 641 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_MAPLE_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_8
+# 642 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
+# 643 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_15
+# 644 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 645 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_TO_BLACK
+# 646 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, 15, 13
+# 647 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 10
+# 648 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadescreenswapbuffers FADE_FROM_BLACK
+# 649 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_3
+# 650 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 4, NorthCampus_LectureHall_TalkToTracie_Movement_5
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 5, NorthCampus_LectureHall_TalkToTracie_Movement_6
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 6, NorthCampus_LectureHall_TalkToTracie_Movement_7
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 7, NorthCampus_LectureHall_TalkToTracie_Movement_8
+# 655 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 656 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_16
+# 657 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_TalkToTracie_Movement_9
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_10
+# 660 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 661 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
+# 662 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_17
+# 663 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 664 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playfanfare MUS_RG_OBTAIN_KEY_ITEM
+# 665 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_18
+# 666 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitfanfare
+# 667 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 668 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 669 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxyperm 6, 12, 5
+# 670 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectmovementtype 6, MOVEMENT_TYPE_FACE_RIGHT
+# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 6, NorthCampus_LectureHall_TalkToTracie_Movement_11
+# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 7, NorthCampus_LectureHall_TalkToTracie_Movement_12
+# 673 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 20
+# 674 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 4, NorthCampus_LectureHall_TalkToTracie_Movement_12
+# 675 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement 5, NorthCampus_LectureHall_TalkToTracie_Movement_12
+# 676 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setflag FLAG_SYS_POKEDEX_GET
 # 677 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_TRACIE
 # 678 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_32
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_19
 # 679 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	closemessage
+	setspeaker SP_NAME_MAPLE
 # 680 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_9
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_20
 # 681 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_0
-# 682 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
-# 683 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	setspeaker SP_NAME_TRACIE
-# 684 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_33
-# 685 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 682 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_21
+# 683 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	closemessage
+# 684 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadeoutbgm 0
+# 685 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_UNKNOWN
 # 686 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_MarioVSRotcart_Movement_0
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_22
 # 687 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	waitmovement 0
+	closemessage
 # 688 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setflag FLAG_HIDE_LECTURE_HALL_STUDENTS
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_TalkToTracie_Movement_4
 # 689 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	setvar VAR_NORTH_CAMPUS_STATE, 3
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_TalkToTracie_Movement_4
 # 690 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL
+	playse SE_PIN
 # 691 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_ROTCART_LECTURE_HALL
-# 692 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject LOCALID_ROTCART_LECTURE_HALL_2
-# 693 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject 4
-# 694 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject 5
-# 695 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject 6
-# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	removeobject 7
-# 697 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	questmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION
-# 698 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	questmenu QUEST_MENU_SET_ACTIVE, QUEST_POKEMON_BATTLES_101
-# 699 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	playse SE_DEX_SEARCH
-# 700 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	msgbox NorthCampus_LectureHall_TalkToTracie_Text_34
-# 701 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	waitse
+# 692 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playbgm CUS_ENCOUNTER_ROTCART, FALSE
+# 693 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	clearflag FLAG_HIDE_NORTH_CAMPUS_LECTURE_ROTCART
+# 694 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	addobject LOCALID_ROTCART_LECTURE_HALL_2
+# 695 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_ROTCART_LECTURE_HALL_2, NorthCampus_LectureHall_TalkToTracie_Movement_13
+# 697 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 698 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_ROTCART
+# 699 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_23
+# 700 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_12
+# 701 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_12
 # 702 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	openquestmenu_active
+	applymovement LOCALID_ROTCART_LECTURE_HALL_2, NorthCampus_LectureHall_Mario_Movement_12
 # 703 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 704 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_24
+# 705 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_ROTCART
+# 706 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_25
+# 707 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 708 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playfanfare MUS_RG_OBTAIN_KEY_ITEM
+# 709 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_26
+# 710 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitfanfare
+# 711 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 712 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_0
+# 713 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_0
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_ROTCART_LECTURE_HALL_2, NorthCampus_LectureHall_TalkToTracie_Movement_14
+# 715 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 716 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_12
+# 717 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_12
+# 718 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
+# 719 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	fadedefaultbgm
+# 720 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_27
+# 721 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 722 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_28
+# 723 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 724 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_DING_DONG
+# 725 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitse
+# 726 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	delay 40
+# 727 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_INTERCOM
+# 728 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_29
+# 729 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 730 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MAPLE
+# 731 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_30
+# 732 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_MARIO
+# 733 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_31
+# 734 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setspeaker SP_NAME_TRACIE
+# 735 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_32
+# 736 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_Mario_Movement_3
+# 737 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, NorthCampus_LectureHall_Mario_Movement_0
+# 738 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 739 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_33
+# 740 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	closemessage
+# 741 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	applymovement LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL, NorthCampus_LectureHall_MarioVSRotcart_Movement_0
+# 742 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitmovementall
+# 743 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setflag FLAG_HIDE_LECTURE_HALL_STUDENTS
+# 744 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setvar VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_BATTLE_REVIEW
+# 745 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL
+# 746 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject LOCALID_ROTCART_LECTURE_HALL
+# 747 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setflag FLAG_HIDE_NORTH_CAMPUS_LECTURE_ROTCART
+# 748 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject LOCALID_ROTCART_LECTURE_HALL_2
+# 749 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject 4
+# 750 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject 5
+# 751 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject 6
+# 752 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	removeobject 7
+# 753 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	getobjectxy OBJ_EVENT_ID_PLAYER, CURRENT_POSITION, VAR_0x8004, VAR_0x8005
+# 754 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	setobjectxy LOCALID_CAMERA, VAR_0x8004, VAR_0x8005
+# 755 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	special RemoveCameraObject
+# 756 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_MAPLE_LECTURE_HALL
+# 757 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL
+# 758 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_ROTCART_LECTURE_HALL
+# 759 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject 4
+# 760 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject 5
+# 761 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject 6
+# 762 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject 7
+# 763 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_MARIO_LECTURE_HALL
+# 764 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	releaseobject LOCALID_ROTCART_LECTURE_HALL_2
+# 765 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	questmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION
+# 766 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	questmenu QUEST_MENU_SET_ACTIVE, QUEST_POKEMON_BATTLES_101
+# 767 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	playse SE_DEX_SEARCH
+# 768 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	msgbox NorthCampus_LectureHall_TalkToTracie_Text_34
+# 769 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	waitse
+# 770 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	openquestmenu_active
+# 771 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	releaseall
 	end
 
 
-# 60 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 75 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_0:
-# 60 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 75 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_right
 	step_end
 
-# 62 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_1:
-# 62 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 62 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 62 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 62 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 62 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 62 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_left
 	step_end
 
-# 66 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 82 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_2:
-# 66 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 82 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_slow_left
-# 66 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 82 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_slow_left
-# 66 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 82 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_slow_left
 	step_end
 
-# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 101 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_3:
-# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-# 77 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
+# 101 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	face_left
 	step_end
 
-# 78 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 116 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_4:
-# 78 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 116 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 78 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 116 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 78 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-# 78 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-# 78 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 116 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 83 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 118 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_5:
-# 83 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 118 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+# 118 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+# 118 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+# 118 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+# 118 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+	step_end
+
+# 123 "data/maps/NorthCampus_LectureHall/scripts.pory"
+NorthCampus_LectureHall_Mario_Movement_6:
+# 123 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_left
-# 83 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 123 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_left
-# 83 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 123 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_up
 	step_end
 
-# 85 "data/maps/NorthCampus_LectureHall/scripts.pory"
-NorthCampus_LectureHall_Mario_Movement_6:
-# 85 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 125 "data/maps/NorthCampus_LectureHall/scripts.pory"
+NorthCampus_LectureHall_Mario_Movement_7:
+# 125 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	jump_in_place_up
 	step_end
 
-# 91 "data/maps/NorthCampus_LectureHall/scripts.pory"
-NorthCampus_LectureHall_Mario_Movement_7:
-# 91 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 131 "data/maps/NorthCampus_LectureHall/scripts.pory"
+NorthCampus_LectureHall_Mario_Movement_8:
+# 131 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_down
 	step_end
 
-# 95 "data/maps/NorthCampus_LectureHall/scripts.pory"
-NorthCampus_LectureHall_Mario_Movement_8:
-# 95 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-# 95 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-# 95 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-# 95 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-# 95 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-# 95 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	walk_right
-	step_end
-
-# 97 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 135 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_9:
-# 97 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	face_left
+# 135 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+# 135 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+# 135 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+# 135 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+# 135 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
+# 135 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_right
 	step_end
 
-# 119 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 156 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_10:
-# 119 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 156 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 128 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 163 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_11:
-# 128 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 163 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	jump_in_place_left
 	step_end
 
-# 138 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_12:
-# 138 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_up
 	step_end
 
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_13:
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_right
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_right
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_right
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_right
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_right
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_up
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_right
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_right
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 144 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 179 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
 	step_end
 
-# 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_14:
-# 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_left
-# 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_left
-# 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_left
-# 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 149 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 184 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
 	step_end
 
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_15:
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 168 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 200 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
 	step_end
 
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_16:
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 169 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 201 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_17:
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 172 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 204 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
 	step_end
 
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_Mario_Movement_18:
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 173 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 205 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
 	step_end
 
-# 219 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
 Mario_Facing_Direction_Movement_0:
-# 219 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 219 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 219 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 219 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 221 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 259 "data/maps/NorthCampus_LectureHall/scripts.pory"
 Mario_Facing_Direction_Movement_1:
-# 221 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 259 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 221 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 259 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 221 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 259 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 221 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 259 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_left
 	step_end
 
-# 223 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 261 "data/maps/NorthCampus_LectureHall/scripts.pory"
 Mario_Facing_Direction_Movement_2:
-# 223 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 261 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 223 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 261 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 223 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 261 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 223 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 261 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 227 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
 Mario_Facing_Direction_Movement_3:
-# 227 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 227 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 227 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 227 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 227 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 227 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 231 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 269 "data/maps/NorthCampus_LectureHall/scripts.pory"
 Mario_Facing_Direction_Movement_4:
-# 231 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 269 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 231 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 269 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracie1_Movement_0:
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 249 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 288 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_left
 	step_end
 
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracie2_Movement_0:
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 257 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 297 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_left
 	step_end
 
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracie3_Movement_0:
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 265 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_left
 	step_end
 
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+NorthCampus_LectureHall_WalkNextToTracie4_Movement_0:
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_up
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_up
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_up
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_up
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_up
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_up
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_up
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_up
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_left
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_left
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_left
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_left
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_left
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_left
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	walk_down
+# 315 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	face_left
+	step_end
+
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracie5_Movement_0:
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 281 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 324 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_left
 	step_end
 
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracie6_Movement_0:
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 289 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_left
 	step_end
 
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle1_Movement_0:
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 296 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 342 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_up
 	step_end
 
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle2_Movement_0:
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 301 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_up
 	step_end
 
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle3_Movement_0:
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 306 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_up
 	step_end
 
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle4_Movement_0:
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 311 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 366 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_up
 	step_end
 
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle5_Movement_0:
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 316 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 374 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_up
 	step_end
 
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_WalkNextToTracieBeforeBattle6_Movement_0:
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 321 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 382 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_up
 	step_end
 
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_MarioVSRotcart_Movement_0:
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 358 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 417 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 364 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 424 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_MarioVSRotcart_Movement_1:
-# 364 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 424 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 364 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 424 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 364 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 424 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
 	step_end
 
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_MarioVSRotcart_Movement_2:
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 393 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
 	step_end
 
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_MarioVSRotcart_Movement_3:
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_right
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
-# 394 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 452 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	slide_up
 	step_end
 
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_MarioVSRotcart_Movement_4:
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 403 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 459 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
 	step_end
 
-# 412 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 468 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_MarioVSRotcart_Movement_5:
-# 412 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 468 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 412 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 468 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 462 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 530 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_0:
-# 462 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 530 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_up
-# 462 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 530 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 488 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 554 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_1:
-# 488 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 554 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 488 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 554 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_left
 	step_end
 
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_2:
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 490 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 556 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_down
 	step_end
 
-# 518 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_3:
-# 518 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 518 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 518 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 518 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 518 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 518 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
-# 518 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 585 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_fast_down
 	step_end
 
-# 532 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_4:
-# 532 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	face_right
-# 532 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_5:
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 589 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 651 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
 	step_end
 
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_6:
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 590 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 652 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
 	step_end
 
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_7:
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 591 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 653 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_8:
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 592 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
 	step_end
 
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_9:
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 598 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 658 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
 	step_end
 
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_10:
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_down
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 599 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 659 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_up
 	step_end
 
-# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_11:
-# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 609 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 671 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
 	step_end
 
-# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_12:
-# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 610 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_13:
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
-# 634 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 696 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_left
 	step_end
 
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 NorthCampus_LectureHall_TalkToTracie_Movement_14:
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
-# 654 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 714 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	walk_right
 	step_end
 
 NorthCampus_LectureHall_Maple_Text_0:
-# 32 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 43 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Don't underestimate President Mario!\n"
 	.string "He's an {COLOR GREEN}Elite Four{COLOR DARK_GRAY} member for a reason!\p"
 	.string "Give it your all in the battle!$"
 
 NorthCampus_LectureHall_Maple_Text_1:
-# 41 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	.string "I've got faith you in you two.\n"
+# 52 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	.string "I've got faith in you two.\n"
 	.string "Good luck!$"
 
 NorthCampus_LectureHall_Mario_Text_0:
-# 53 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 64 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Are you ready for our battle?$"
 
 NorthCampus_LectureHall_Mario_Text_1:
-# 57 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 72 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Great!\n"
 	.string "Let's get into position!$"
 
 NorthCampus_LectureHall_Mario_Text_2:
-# 69 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 86 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Show me what a top student at\n"
 	.string "{COLOR GREEN}Tractor University{COLOR DARK_GRAY} can do!$"
 
 NorthCampus_LectureHall_Mario_Text_3:
-# 73 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 89 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Well done!\n"
 	.string "You truly are a remarkable Trainer!$"
 
 NorthCampus_LectureHall_Mario_Text_4:
-# 81 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 121 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Very impressive, {PLAYER}!\p"
 	.string "You've proven to be more than\n"
 	.string "ready for the {COLOR GREEN}Tractoria League{COLOR DARK_GRAY}!$"
 
 NorthCampus_LectureHall_Mario_Text_5:
-# 93 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 133 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Wow!\n"
 	.string "That was amazing, {PLAYER}!\p"
 	.string "You actually beat President Mario!\n"
@@ -2688,7 +2878,7 @@ NorthCampus_LectureHall_Mario_Text_5:
 	.string "{COLOR GREEN}Tractoria League{COLOR DARK_GRAY} now!$"
 
 NorthCampus_LectureHall_Mario_Text_6:
-# 101 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 141 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Now, now, Tracie.\n"
 	.string "Let's not get ahead of ourselves.\p"
 	.string "{PLAYER} was very impressive,\n"
@@ -2697,7 +2887,7 @@ NorthCampus_LectureHall_Mario_Text_6:
 	.string "at the League.$"
 
 NorthCampus_LectureHall_Mario_Text_7:
-# 104 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 143 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "I wouldn't say I was taking it that\n"
 	.string "easy.\p"
 	.string "{PLAYER} really put me through the\n"
@@ -2707,7 +2897,7 @@ NorthCampus_LectureHall_Mario_Text_7:
 	.string "Here, I'd like to give you this.$"
 
 NorthCampus_LectureHall_Mario_Text_8:
-# 108 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 146 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "This {COLOR GREEN}Exp. Share{COLOR DARK_GRAY} will equally divide up\n"
 	.string "experience among all your Pokémon.\p"
 	.string "I think it'll be very useful on your\n"
@@ -2715,7 +2905,7 @@ NorthCampus_LectureHall_Mario_Text_8:
 	.string "Just don't forget to turn it on!$"
 
 NorthCampus_LectureHall_Mario_Text_9:
-# 114 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 152 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Attention seniors.\p"
 	.string "The boat has arrived at the\n"
 	.string "{COLOR GREEN}Route 1{COLOR DARK_GRAY} dock.\p"
@@ -2723,16 +2913,16 @@ NorthCampus_LectureHall_Mario_Text_9:
 	.string "boarding.$"
 
 NorthCampus_LectureHall_Mario_Text_10:
-# 117 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 154 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Oh, there's our ride!$"
 
 NorthCampus_LectureHall_Mario_Text_11:
-# 123 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 160 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Wait!\n"
 	.string "We're taking a boat!?$"
 
 NorthCampus_LectureHall_Mario_Text_12:
-# 126 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 162 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Yes!\n"
 	.string "It's a boat the University owns.\n"
 	.string "The {COLOR GREEN}S.S. Tractoria{COLOR DARK_GRAY}!\p"
@@ -2740,55 +2930,55 @@ NorthCampus_LectureHall_Mario_Text_12:
 	.string "and back.$"
 
 NorthCampus_LectureHall_Mario_Text_13:
-# 135 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 170 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Wow!\n"
 	.string "I've never been on a boat before!$"
 
 NorthCampus_LectureHall_Mario_Text_14:
-# 141 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 176 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "{PLAYER}, what are we waiting for!?\n"
 	.string "Let's go!$"
 
 NorthCampus_LectureHall_Mario_Text_15:
-# 152 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 187 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Well, someone certainly seems excited!$"
 
 NorthCampus_LectureHall_Mario_Text_16:
-# 156 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 190 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Best not to keep her waiting.\p"
 	.string "Shall we, President Mario?$"
 
 NorthCampus_LectureHall_Mario_Text_17:
-# 160 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 193 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Of course, Professor Maple.\n"
 	.string "After you.$"
 
 NorthCampus_LectureHall_Mario_Text_18:
-# 165 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 197 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "We'll meet you there, {PLAYER}!$"
 
 NorthCampus_LectureHall_Mario_Text_19:
-# 188 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 223 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "{COLOR BLUE}Next Stop: Adventure!{COLOR DARK_GRAY} has been added\n"
 	.string "to your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}.$"
 
 NorthCampus_LectureHall_Mario_Text_20:
-# 198 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 236 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Take your time.$"
 
 NorthCampus_LectureHall_Mario_Text_21:
-# 208 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 246 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Remembering the basics is important!\p"
 	.string "Be sure to complete your review and\n"
 	.string "come back.$"
 
 NorthCampus_LectureHall_Tracie_Text_0:
-# 241 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 279 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "A battle with the President!\n"
 	.string "I can't wait!$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_0:
-# 333 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 398 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "{PLAYER}…\n"
 	.string "It's Rotcart…\p"
 	.string "He challenged President Mario\n"
@@ -2797,7 +2987,7 @@ NorthCampus_LectureHall_MarioVSRotcart_Text_0:
 	.string "Badly…$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_1:
-# 344 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 407 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "What!?\n"
 	.string "No… That's impossible!\p"
 	.string "I had that!\n"
@@ -2805,7 +2995,7 @@ NorthCampus_LectureHall_MarioVSRotcart_Text_1:
 	.string "You just got lucky, that's all!$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_2:
-# 347 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 409 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "No, Rotcart.\p"
 	.string "This wasn't about luck…\n"
 	.string "It was about how you battled.\p"
@@ -2818,12 +3008,12 @@ NorthCampus_LectureHall_MarioVSRotcart_Text_2:
 	.string "that's weakness and fear.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_3:
-# 350 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 411 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Tch!\n"
 	.string "You don't know anything about me.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_4:
-# 353 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 413 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "I know enough.\n"
 	.string "I've seen people just like you.\p"
 	.string "If you keep this up, treat your Pokémon\n"
@@ -2834,30 +3024,30 @@ NorthCampus_LectureHall_MarioVSRotcart_Text_4:
 	.string "It's not too late to change your ways.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_5:
-# 356 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 415 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "… … …$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_6:
-# 369 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 430 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "I hope that Rotcart takes your words\n"
 	.string "to heart, President Mario.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_7:
-# 372 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 432 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "I do too, Professor Maple.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_8:
-# 378 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 438 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "It's okay, {PLAYER} and Tracie.\p"
 	.string "You guys can come up.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_9:
-# 389 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 447 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Umm…\n"
 	.string "Okay!$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_10:
-# 410 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 466 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "I'm sorry you two had to witness that.\p"
 	.string "As an educator, it's never easy having\n"
 	.string "these conversations with students.\p"
@@ -2865,7 +3055,7 @@ NorthCampus_LectureHall_MarioVSRotcart_Text_10:
 	.string "day.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_11:
-# 415 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 471 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Let's focus on you two.\p"
 	.string "We heard excellent things about the\n"
 	.string "both of you today!\p"
@@ -2873,12 +3063,12 @@ NorthCampus_LectureHall_MarioVSRotcart_Text_11:
 	.string "flying colors.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_12:
-# 418 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 473 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Thank you, Professor Maple!\n"
 	.string "That's very nice of you to say.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_13:
-# 421 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 475 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "I never doubted you two for a second.\p"
 	.string "And, actually…\p"
 	.string "{PLAYER}, I've heard from your\n"
@@ -2890,7 +3080,7 @@ NorthCampus_LectureHall_MarioVSRotcart_Text_13:
 	.string "One friendly battle, just you and me.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_14:
-# 433 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 486 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Oh! Oh!\n"
 	.string "{PLAYER}!\p"
 	.string "You GOTTA do it!\n"
@@ -2900,29 +3090,29 @@ NorthCampus_LectureHall_MarioVSRotcart_Text_14:
 	.string "This is a HUGE honor!$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_15:
-# 439 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 492 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Haha!\n"
 	.string "Take some time to prepare.\p"
 	.string "I'll be waiting right here when you're\n"
 	.string "ready.$"
 
 NorthCampus_LectureHall_MarioVSRotcart_Text_16:
-# 451 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 511 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "{COLOR BLUE}The President's Test{COLOR DARK_GRAY} has been added to\n"
 	.string "your {COLOR BLUE}Quest Log{COLOR DARK_GRAY}.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_0:
-# 460 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 528 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Looks like we got here just in time!\p"
 	.string "Professor Maple is getting ready to\n"
 	.string "speak.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_1:
-# 473 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 541 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Oh! It's starting!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_2:
-# 486 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 552 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Welcome back, students.\n"
 	.string "And of course, congratulations!\p"
 	.string "You’ve all made it to your fourth and\n"
@@ -2937,29 +3127,29 @@ NorthCampus_LectureHall_TalkToTracie_Text_2:
 	.string "but character as well.\p"
 	.string "As head of the Pokémon Research\n"
 	.string "department, I’m very proud of you all.\p"
-	.string "With that being said, it’s time to go over\n"
-	.string "your final, big assignment.\p"
+	.string "With that being said, it’s time to go\n"
+	.string "over your final, big assignment.\p"
 	.string "To provide details, I’m happy to\n"
-	.string "introduce to you our own {COLOR GREEN}President {COLOR DARK_GRAY}and\l"
-	.string "{COLOR GREEN}Elite Four{COLOR DARK_GRAY} member, President Mario!$"
+	.string "introduce to you our own {COLOR GREEN}President {COLOR DARK_GRAY}\l"
+	.string "and {COLOR GREEN}Elite Four{COLOR DARK_GRAY} member, President Mario!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_3:
-# 493 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 559 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Wait, what!?\n"
 	.string "President Mario is here!?$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_4:
-# 497 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 563 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Nobody told me the President was\n"
 	.string "coming!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_5:
-# 501 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 567 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Wow!\n"
 	.string "This is such an honor!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_6:
-# 508 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 575 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Hi, everybody!\p"
 	.string "Thank you all for joining us\n"
 	.string "on this wonderful day!\p"
@@ -2974,7 +3164,7 @@ NorthCampus_LectureHall_TalkToTracie_Text_6:
 	.string "and put it to the test!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_7:
-# 514 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 581 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "The {COLOR GREEN}Tractoria League{COLOR DARK_GRAY}!\p"
 	.string "You will travel the region, challenging\n"
 	.string "the eight {COLOR GREEN}Gym Leaders{COLOR DARK_GRAY}, {COLOR GREEN}Elite Four{COLOR DARK_GRAY}, and\l"
@@ -2982,7 +3172,7 @@ NorthCampus_LectureHall_TalkToTracie_Text_7:
 	.string "you've learned.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_8:
-# 526 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 594 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "The {COLOR GREEN}Tractoria Pokémon League\n"
 	.string "Challenge{COLOR DARK_GRAY}!?\n"
 	.string "Really?\p"
@@ -2990,22 +3180,22 @@ NorthCampus_LectureHall_TalkToTracie_Text_8:
 	.string "I hope I’m ready.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_9:
-# 529 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 596 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Pft!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_10:
-# 547 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 613 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "That hardly sounds like a challenge.\p"
 	.string "If they’re anything like this overrated\n"
 	.string "loser up on stage, it’ll be a breeze.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_11:
-# 559 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 624 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "… … …\p"
 	.string "Ahem!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_12:
-# 567 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 632 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Some of you may think that this\n"
 	.string "challenge will be a walk in the park.\p"
 	.string "But, I can assure you that this\n"
@@ -3021,23 +3211,23 @@ NorthCampus_LectureHall_TalkToTracie_Text_12:
 	.string "own {COLOR GREEN}PokéDex{COLOR DARK_GRAY}!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_13:
-# 572 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 636 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Anything you'd like to add, Professor\n"
 	.string "Maple?$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_14:
-# 575 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 638 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Thank you so much, Mario!\n"
 	.string "I think that covers it!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_15:
-# 580 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 643 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Good luck, everybody!\n"
 	.string "I’m sure you’ll all excel!\p"
 	.string "Come see me to pick up your {COLOR GREEN}PokéDex{COLOR DARK_GRAY}!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_16:
-# 596 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 656 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Wow… That was… a lot to take in.\p"
 	.string "But also kinda exciting, right?\p"
 	.string "We get to challenge the {COLOR GREEN}Tractoria\n"
@@ -3048,19 +3238,19 @@ NorthCampus_LectureHall_TalkToTracie_Text_16:
 	.string "and get our {COLOR GREEN}PokéDex{COLOR DARK_GRAY}!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_17:
-# 603 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 662 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Ah, {PLAYER} and Tracie!\nHere you are!\pYou'll be needing these!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_18:
-# 606 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	.string "{PLAYER} and Tracie recieved the\n{COLOR GREEN}PokéDex {COLOR DARK_GRAY}from Professor Maple!$"
+# 665 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	.string "{PLAYER} and Tracie received the\n{COLOR GREEN}PokéDex {COLOR DARK_GRAY}from Professor Maple!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_19:
-# 616 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 678 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Wow!\nThanks, Professor Maple!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_20:
-# 619 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 680 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Of course, Tracie!\p"
 	.string "This {COLOR GREEN}PokéDex{COLOR DARK_GRAY} is a special edition,\n"
 	.string "crafted here at the University.\p"
@@ -3073,37 +3263,37 @@ NorthCampus_LectureHall_TalkToTracie_Text_20:
 	.string "the bond between you and your Pokémon.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_21:
-# 622 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 682 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Eeee!\nIt feels so official now!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_22:
-# 626 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 686 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Don't get your hopes up.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_23:
-# 637 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 699 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "You don’t stand a chance out there.\p"
 	.string "You won’t even make it to the first Gym.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_24:
-# 643 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 704 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Now, now, Rotcart.\p"
 	.string "Competition is nice, but there's\n"
 	.string "no need to belittle others.\p"
 	.string "I think Tracie will do quite well!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_25:
-# 646 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 706 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Pfft!\n"
 	.string "Yeah, yeah.\p"
 	.string "Just give me my {COLOR GREEN}PokéDex{COLOR DARK_GRAY} so I can leave.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_26:
-# 649 "data/maps/NorthCampus_LectureHall/scripts.pory"
-	.string "Rotcart recieved the {COLOR GREEN}PokéDex\n{COLOR DARK_GRAY}from Professor Maple!$"
+# 709 "data/maps/NorthCampus_LectureHall/scripts.pory"
+	.string "Rotcart received the {COLOR GREEN}PokéDex\n{COLOR DARK_GRAY}from Professor Maple!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_27:
-# 660 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 720 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Don’t listen to him, Tracie.\p"
 	.string "Everybody has the potential to\n"
 	.string "complete this challenge.\p"
@@ -3111,39 +3301,39 @@ NorthCampus_LectureHall_TalkToTracie_Text_27:
 	.string "you’ll do great!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_28:
-# 663 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 722 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "I…\p"
 	.string "Thank you, Professor Maple…$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_29:
-# 669 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 728 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Attention seniors.\p"
 	.string "Please report to the {COLOR GREEN}Gymnasium{COLOR DARK_GRAY} for\n"
 	.string "your review on Pokémon battles.$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_30:
-# 672 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 731 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Hear that?\n"
 	.string "Time for the first review!\p"
 	.string "The {COLOR GREEN}Gymnasium{COLOR DARK_GRAY} is upstairs in case you\n"
 	.string "forgot. Good luck!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_31:
-# 675 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 733 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Come back once you're all\n"
 	.string "done with your reviews!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_32:
-# 678 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 735 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Will do!\n"
 	.string "Thank you!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_33:
-# 684 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 739 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "Alright, {PLAYER}.\n"
 	.string "I'll meet you at the {COLOR GREEN}Gymnasium{COLOR DARK_GRAY}!$"
 
 NorthCampus_LectureHall_TalkToTracie_Text_34:
-# 700 "data/maps/NorthCampus_LectureHall/scripts.pory"
+# 768 "data/maps/NorthCampus_LectureHall/scripts.pory"
 	.string "{COLOR BLUE}Battling 101{COLOR DARK_GRAY} has been added to your\n"
 	.string "{COLOR BLUE}Quest Log{COLOR DARK_GRAY}.$"

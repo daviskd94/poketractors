@@ -872,13 +872,16 @@ static const u16 sMugshotPal_Yellow[] = INCGFX_U16("graphics/battle_transitions/
 static const u16 sMugshotPal_Brendan[] = INCGFX_U16("graphics/battle_transitions/brendan_bg.pal", ".gbapal");
 static const u16 sMugshotPal_May[] = INCGFX_U16("graphics/battle_transitions/may_bg.pal", ".gbapal");
 
+static const u16 sMugshotPal_Mario[] = INCGFX_U16("graphics/battle_transitions/mario.pal", ".gbapal");
+
 static const u16 *const sOpponentMugshotsPals[MUGSHOT_COLOR_COUNT] =
 {
     [MUGSHOT_COLOR_PURPLE] = sMugshotPal_Purple,
     [MUGSHOT_COLOR_GREEN]  = sMugshotPal_Green,
     [MUGSHOT_COLOR_PINK]   = sMugshotPal_Pink,
     [MUGSHOT_COLOR_BLUE]   = sMugshotPal_Blue,
-    [MUGSHOT_COLOR_YELLOW] = sMugshotPal_Yellow
+    [MUGSHOT_COLOR_YELLOW] = sMugshotPal_Yellow,
+    [MUGSHOT_COLOR_MARIO]  = sMugshotPal_Mario
 };
 
 static const u16 *const sPlayerMugshotsPals[GENDER_COUNT] =

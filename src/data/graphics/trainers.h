@@ -587,6 +587,14 @@ const union AnimCmd *const sBackAnims_OldManPokedude[] = {
 
 const u32 gTrainerFrontPic_Tracie[] = INCGFX_U32("graphics/trainers/front_pics/tracie.png", ".4bpp.smol");
 const u16 gTrainerPalette_Tracie[] = INCGFX_U16("graphics/trainers/front_pics/tracie.png", ".gbapal");
+const u32 gTrainerFrontPic_Rotcart[] = INCGFX_U32("graphics/trainers/front_pics/rotcart.png", ".4bpp.smol");
+const u16 gTrainerPalette_Rotcart[] = INCGFX_U16("graphics/trainers/front_pics/rotcart.png", ".gbapal");
+const u32 gTrainerFrontPic_Mario[] = INCGFX_U32("graphics/trainers/front_pics/mario.png", ".4bpp.smol");
+const u16 gTrainerPalette_Mario[] = INCGFX_U16("graphics/trainers/front_pics/mario.png", ".gbapal");
+const u32 gTrainerFrontPic_Jogger[] = INCGFX_U32("graphics/trainers/front_pics/jogger.png", ".4bpp.smol");
+const u16 gTrainerPalette_Jogger[] = INCGFX_U16("graphics/trainers/front_pics/jogger.png", ".gbapal");
+const u8 gTrainerBackPic_CyrusTutorial[] = INCGFX_U8("graphics/trainers/back_pics/cyrus.png", ".4bpp");
+const u16 gTrainerPalette_CyrusTutorial[] = INCGFX_U16("graphics/trainers/palettes/cyrus.pal", ".gbapal");
 
 const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
 {
@@ -1234,5 +1242,21 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_TRACIE] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Tracie, gTrainerPalette_Tracie),
+    },
+    [TRAINER_PIC_ROTCART] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Rotcart, gTrainerPalette_Rotcart),
+    },
+    [TRAINER_PIC_MARIO] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Mario, gTrainerPalette_Mario),
+    },
+    [TRAINER_PIC_JOGGER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Jogger, gTrainerPalette_Jogger),
+    },
+    [TRAINER_PIC_CYRUS_TUTORIAL] =
+    {
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_CyrusTutorial, gTrainerPalette_CyrusTutorial, sBackAnims_Hoenn),
     },
 };

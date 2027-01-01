@@ -25,6 +25,11 @@ script SouthCampus_PokemonCenter_1F_EventScript_NurseJoy {
 
 // Restore the original daypart greetings here without changing other centers.
 script SouthCampus_PokemonCenter_1F_NurseGreeting {
+    call(University_NurseGreeting)
+    return
+}
+
+script University_NurseGreeting {
     lock
     faceplayer
     setvar(VAR_0x8004, 0)

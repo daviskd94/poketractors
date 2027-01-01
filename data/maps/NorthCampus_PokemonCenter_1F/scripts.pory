@@ -1,5 +1,6 @@
-mapscripts PokemonCenter_1F_MapScripts {
+mapscripts NorthCampus_PokemonCenter_1F_MapScripts {
     MAP_SCRIPT_ON_TRANSITION: NorthCampus_PokemonCenter_OnTransition
+    MAP_SCRIPT_ON_RESUME: CableClub_OnResume
 }
 
 script NorthCampus_PokemonCenter_OnTransition {
@@ -21,6 +22,17 @@ script NorthCampus_PokemonCenter_Juggler {
     faceplayer
     msgbox(format("I don't get it!\pHow come wild Pokémon keep busting my balls?\p…My Poké Balls, I mean."))
     closemessage
+    release
+    end
+}
+
+script NorthCampus_PokemonCenter_EventScript_NurseJoy {
+    setvar(VAR_0x800B, LOCALID_NORTH_CAMPUS_POKEMON_CENTER_NURSE)
+    call(University_NurseGreeting)
+    waitmessage
+    waitbuttonpress
+    applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown)
+    waitmovement(0)
     release
     end
 }

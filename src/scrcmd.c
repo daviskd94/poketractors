@@ -14,6 +14,7 @@
 #include "decoration_inventory.h"
 #include "event_data.h"
 #include "field_door.h"
+#include "field_camera.h"
 #include "field_effect.h"
 #include "field_move.h"
 #include "event_object_lock.h"
@@ -1449,6 +1450,16 @@ bool8 ScrCmd_setobjectxy(struct ScriptContext *ctx)
         SetFollowerNPCData(FNPC_DATA_COME_OUT_DOOR, FNPC_DOOR_NO_POS_SET);
 
     TryMoveObjectEventToMapCoords(localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, x, y);
+
+    // LOCALID_CAMERA is a runtime camera target, not a persistent map template.
+    // Setting its map coordinates also positions the viewport, even if there
+    // was no free object slot for the dummy. Normal objects are unchanged.
+    if (localId == LOCALID_CAMERA)
+    {
+        MoveCameraAndRedrawMap((s16)x - gSaveBlock1Ptr->pos.x,
+                              (s16)y - gSaveBlock1Ptr->pos.y);
+        CameraObjectReset();
+    }
     return FALSE;
 }
 
@@ -3226,6 +3237,23 @@ bool8 ScrCmd_removeallitem(struct ScriptContext *ctx)
     RemoveBagItem(itemId, count);
 
     return FALSE;
+}
+
+// These commands never set or clear hide flags.
+void ScrCmd_keepobjectloaded(struct ScriptContext *ctx)
+{
+    u16 localId = VarGet(ScriptReadHalfword(ctx));
+
+    Script_RequestEffects(SCREFF_V1 | SCREFF_HARDWARE);
+    KeepObjectEventLoaded(localId);
+}
+
+void ScrCmd_releaseobject(struct ScriptContext *ctx)
+{
+    u16 localId = VarGet(ScriptReadHalfword(ctx));
+
+    Script_RequestEffects(SCREFF_V1);
+    ReleaseObjectEventLoading(localId);
 }
 
 bool8 ScrCmd_getobjectxy(struct ScriptContext *ctx)

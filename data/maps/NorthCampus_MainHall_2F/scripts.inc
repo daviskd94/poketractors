@@ -30,15 +30,15 @@ NorthCampus_MainHall_2F_Marcie::
 # 25 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq NorthCampus_MainHall_2F_Marcie_5
-# 35 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 38 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	closemessage
-# 36 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
-	setspeaker SP_NAME_MARCIE
-# 37 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
-	msgbox NorthCampus_MainHall_2F_Marcie_Text_4
 # 39 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
-	closemessage
+	setspeaker SP_NAME_MARCIE
 # 40 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+	msgbox NorthCampus_MainHall_2F_Marcie_Text_4
+# 42 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+	closemessage
+# 43 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	release
 	end
 
@@ -61,59 +61,77 @@ NorthCampus_MainHall_2F_Marcie_5:
 # 29 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	trainerbattle_no_intro TRAINER_MAIN_HALL_MARCIE, NorthCampus_MainHall_2F_Marcie_Text_3
 # 30 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
-	setflag FLAG_DEFEATED_MARCIE_MAIN_HALL
+	specialvar VAR_RESULT, GetBattleOutcome
 # 31 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+	compare VAR_RESULT, B_OUTCOME_WON
+	goto_if_eq NorthCampus_MainHall_2F_Marcie_9
+NorthCampus_MainHall_2F_Marcie_8:
+# 34 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	release
 	end
 
+NorthCampus_MainHall_2F_Marcie_9:
+# 32 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+	setflag FLAG_DEFEATED_MARCIE_MAIN_HALL
+	goto NorthCampus_MainHall_2F_Marcie_8
+
 
 NorthCampus_MainHall_2F_Lyssa::
-# 46 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 49 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	faceplayer
-# 47 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 50 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	setspeaker SP_NAME_LYSSA
-# 48 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 51 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	goto_if_set FLAG_DEFEATED_LYSSA_MAIN_HALL, NorthCampus_MainHall_2F_Lyssa_1
-# 56 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 59 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	msgbox NorthCampus_MainHall_2F_Lyssa_Text_1, MSGBOX_YESNO
-# 57 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 60 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq NorthCampus_MainHall_2F_Lyssa_5
-# 67 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 73 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	closemessage
-# 68 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 74 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	setspeaker SP_NAME_LYSSA
-# 69 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 75 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	msgbox NorthCampus_MainHall_2F_Lyssa_Text_4
-# 71 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 77 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	closemessage
-# 72 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 78 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	release
 	end
 
 NorthCampus_MainHall_2F_Lyssa_1:
-# 50 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 53 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	msgbox NorthCampus_MainHall_2F_Lyssa_Text_0
-# 51 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 54 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	closemessage
-# 52 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 55 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	release
 	end
 
 NorthCampus_MainHall_2F_Lyssa_5:
-# 58 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
-	closemessage
-# 59 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
-	setspeaker SP_NAME_LYSSA
-# 60 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
-	msgbox NorthCampus_MainHall_2F_Lyssa_Text_2
 # 61 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
-	trainerbattle_no_intro TRAINER_MAIN_HALL_LYSSA, NorthCampus_MainHall_2F_Lyssa_Text_3
+	closemessage
 # 62 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
-	setflag FLAG_DEFEATED_LYSSA_MAIN_HALL
+	setspeaker SP_NAME_LYSSA
 # 63 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+	msgbox NorthCampus_MainHall_2F_Lyssa_Text_2
+# 64 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+	trainerbattle_no_intro TRAINER_MAIN_HALL_LYSSA, NorthCampus_MainHall_2F_Lyssa_Text_3
+# 65 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+	specialvar VAR_RESULT, GetBattleOutcome
+# 66 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+	compare VAR_RESULT, B_OUTCOME_WON
+	goto_if_eq NorthCampus_MainHall_2F_Lyssa_9
+NorthCampus_MainHall_2F_Lyssa_8:
+# 69 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	release
 	end
+
+NorthCampus_MainHall_2F_Lyssa_9:
+# 67 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+	setflag FLAG_DEFEATED_LYSSA_MAIN_HALL
+	goto NorthCampus_MainHall_2F_Lyssa_8
 
 
 NorthCampus_MainHall_2F_Coach_Cedar_Text_0:
@@ -142,32 +160,32 @@ NorthCampus_MainHall_2F_Marcie_Text_3:
 	.string "You're good!$"
 
 NorthCampus_MainHall_2F_Marcie_Text_4:
-# 37 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 40 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	.string "Oh, that's OK.\n"
 	.string "Let me know if you change your mind!$"
 
 NorthCampus_MainHall_2F_Lyssa_Text_0:
-# 50 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 53 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	.string "You did well to beat my Tinkatink.\n"
 	.string "But we'll be back even stonger next\l"
 	.string "time!$"
 
 NorthCampus_MainHall_2F_Lyssa_Text_1:
-# 56 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 59 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	.string "I'm kind of bored.\nWant to have a battle?$"
 
 NorthCampus_MainHall_2F_Lyssa_Text_2:
-# 60 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 63 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	.string "Wonderful!\n"
 	.string "Good luck!$"
 
 NorthCampus_MainHall_2F_Lyssa_Text_3:
-# 61 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 64 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	.string "Darn!\n"
 	.string "I thought I had that!$"
 
 NorthCampus_MainHall_2F_Lyssa_Text_4:
-# 69 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
+# 75 "data/maps/NorthCampus_MainHall_2F/scripts.pory"
 	.string "No worries.\n"
 	.string "Do you need some time to prepare?\p"
 	.string "That's fine!$"

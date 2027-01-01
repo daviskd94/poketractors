@@ -1,60 +1,65 @@
 mapscripts NorthCampus_MainHall_MapScripts {
         MAP_SCRIPT_ON_FRAME_TABLE [
-            VAR_NORTH_CAMPUS_STATE, 1: NorthCampus_MainHall_Registration
+            VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_REGISTRATION: NorthCampus_MainHall_Registration
         ]
-        MAP_SCRIPT_ON_LOAD {
-            hideobjectat(3, MAP_NORTH_CAMPUS_MAIN_HALL) //hiding Tracie
+        MAP_SCRIPT_ON_TRANSITION {
+            setflag(FLAG_HIDE_NORTH_CAMPUS_MAIN_HALL_ROTCART)
+            setflag(FLAG_HIDE_NORTH_CAMPUS_MAIN_HALL_TRACIE)
         }
 }
 
 script NorthCampus_MainHall_Registration {
     lockall
-    addobject(2) //showing Rotcart
+    keepobjectloaded(LOCALID_RECEPTIONIST)
+    keepobjectloaded(LOCALID_ROTCART)
+    keepobjectloaded(LOCALID_TRACIE_MAINHALL)
+    clearflag(FLAG_HIDE_NORTH_CAMPUS_MAIN_HALL_ROTCART)
+    addobject(LOCALID_ROTCART) //showing Rotcart
     applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up))
-    waitmovement(0)
-    addobject(3) //showing Tracie
+    waitmovementall
+    clearflag(FLAG_HIDE_NORTH_CAMPUS_MAIN_HALL_TRACIE)
+    addobject(LOCALID_TRACIE_MAINHALL) //showing Tracie
     applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up))
-    applymovement(3, moves(walk_up*2, walk_right, walk_up))
-    waitmovement(0)
+    applymovement(LOCALID_TRACIE_MAINHALL, moves(walk_up*2, walk_right, walk_up))
+    waitmovementall
     delay(20)
-    applymovement(3, moves(emote_exclamation_mark)) 
+    applymovement(LOCALID_TRACIE_MAINHALL, moves(emote_exclamation_mark))
     setspeaker(SP_NAME_TRACIE)
     playse(SE_PIN)
     waitse
     delay(60)
     msgbox(format("Oh! It's… Rotcart…"))
     closemessage
-    special(SpawnCameraObject)
-    setobjectxyperm(LOCALID_CAMERA, 37, 32)
-    applymovement(LOCALID_CAMERA, moves(walk_up*5))
-    waitmovement(0)
+    specialvar(VAR_RESULT, SpawnCameraObject)
+    setobjectxy(LOCALID_CAMERA, 37, 32)
+    if (var(VAR_RESULT) == TRUE) {
+        applymovement(LOCALID_CAMERA, moves(walk_up*5))
+    }
+    waitmovementall
     delay(10)
     setspeaker(SP_NAME_RECEPTIONIST)
     msgbox(format("Alright, Rotcart.\nYou're all checked in for orientation!"))
-    closemessage
-    applymovement(2, moves(walk_right*6, walk_up*3)) // Rotcart leaving
+    applymovement(LOCALID_ROTCART, moves(walk_right*6, walk_up*3)) // Rotcart leaving
     setspeaker(SP_NAME_RECEPTIONIST)
     message("We'll be starting in…\nRotcart?{PAUSE 50}")
     waitmessage
-    applymovement(1, moves(face_right)) // Receptionist facing Rotcart
-    waitmovement(0)
-    delay(55)
-    hideobjectat(2, MAP_NORTH_CAMPUS_MAIN_HALL)
-    removeobject(2)
+    applymovement(LOCALID_RECEPTIONIST, moves(face_right)) // Receptionist facing Rotcart
+    waitmovementall
+    //delay(55)
+    hideobjectat(LOCALID_ROTCART, MAP_NORTH_CAMPUS_MAIN_HALL)
+    removeobject(LOCALID_ROTCART)
     playse(SE_EXIT)
     waitse
     closemessage
     applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up*5))
-    applymovement(3, moves(walk_up*5)) // Tracie walking with player
-    waitmovement(0)
-    applymovement(1, moves(face_down)) // Receptionist facing towards player and Tracie
-    waitmovement(0)
+    applymovement(LOCALID_TRACIE_MAINHALL, moves(walk_up*5)) // Tracie walking with player
+    waitmovementall
+    applymovement(LOCALID_RECEPTIONIST, moves(face_down)) // Receptionist facing towards player and Tracie
+    waitmovementall
     setspeaker(SP_NAME_RECEPTIONIST)
     msgbox(format("Hi, {PLAYER} and Tracie!\nHappy to see you both here.\pAre you both here for\norientation as well?"))
-    closemessage
     setspeaker(SP_NAME_TRACIE)
     msgbox(format("Yep! We're both super\nexcited to get started!\pIs there anything we need\nto do for check in?"))
-    closemessage
     setspeaker(SP_NAME_RECEPTIONIST)
     msgbox(format("Yes, there is!\pI'll need to see your student IDs."))
     closemessage
@@ -66,27 +71,30 @@ script NorthCampus_MainHall_Registration {
     msgbox(format("Name: {PLAYER}\nAge: 21\pProgram: Pokémon Trainer Studies\nYear: Senior\pName: Tracie\nAge: 21\pProgram: Pokémon Trainer Studies\nYear: Senior"))
     closemessage
     msgbox(format("{PLAYER} and Tracie both receive\ntheir student IDs back."))
-    closemessage
     setspeaker(SP_NAME_RECEPTIONIST)
-    msgbox(format("Okay, thanks for waiting!\pYou're both all checked in.\pOrientation starts in the {COLOR GREEN}Lecture Hall{COLOR DARK_GRAY}.\pJust head through either of these doors. We're starting soon!"))
-    closemessage
+    msgbox(format("Okay, thanks for waiting!\pYou're both all checked in.\pOrientation starts in the\n{COLOR GREEN}Lecture Hall{COLOR DARK_GRAY}.\pJust head through either of these doors. We're starting soon!"))
     setspeaker(SP_NAME_TRACIE)
     msgbox(format("Thank you so much!"))
-    closemessage
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_right))
-    applymovement(3, moves(face_left))
-    waitmovement(0)
+    applymovement(LOCALID_TRACIE_MAINHALL, moves(face_left))
+    waitmovementall
     setspeaker(SP_NAME_TRACIE)
     msgbox(format("C'mon, {PLAYER}.\nLet's get inside!\pWe don't want to keep Professor Maple waiting!"))
     closemessage
-    applymovement(3, moves(walk_right*5, walk_up*3))
-    waitmovement(0)
-    removeobject(3)
+    applymovement(LOCALID_TRACIE_MAINHALL, moves(walk_right*5, walk_up*3))
+    waitmovementall
+    setflag(FLAG_HIDE_NORTH_CAMPUS_MAIN_HALL_TRACIE)
+    removeobject(LOCALID_TRACIE_MAINHALL)
     playse(SE_EXIT)
     waitse
+    getobjectxy(OBJ_EVENT_ID_PLAYER, CURRENT_POSITION, VAR_0x8004, VAR_0x8005)
+    setobjectxy(LOCALID_CAMERA, VAR_0x8004, VAR_0x8005)
     special(RemoveCameraObject)
-	removeobject(LOCALID_CAMERA)
-    setvar(VAR_NORTH_CAMPUS_STATE, 2)
+
+    setvar(VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_ORIENTATION)
+    releaseobject(LOCALID_RECEPTIONIST)
+    releaseobject(LOCALID_ROTCART)
+    releaseobject(LOCALID_TRACIE_MAINHALL)
     callnative(UpdateFollowingPokemon)
     releaseall
     end

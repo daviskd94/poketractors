@@ -32,110 +32,116 @@ SouthCampus_PokemonCenter_1F_EventScript_NurseJoy::
 
 SouthCampus_PokemonCenter_1F_NurseGreeting::
 # 28 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	lock
-# 29 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	faceplayer
-# 30 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	setvar VAR_0x8004, 0
-# 31 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	specialvar VAR_RESULT, CountPlayerTrainerStars
-# 32 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	setspeaker SP_NAME_NURSE_JOY
-# 33 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	compare VAR_RESULT, 4
-	goto_if_eq SouthCampus_PokemonCenter_1F_NurseGreeting_2
-# 37 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	gettimeofday
-# 38 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	compare VAR_0x8000, TIME_NIGHT
-	goto_if_eq SouthCampus_PokemonCenter_1F_NurseGreeting_6
-# 42 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	compare VAR_0x8000, TIME_MORNING
-	goto_if_eq SouthCampus_PokemonCenter_1F_NurseGreeting_12
-# 46 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	msgbox SouthCampus_PokemonCenter_1F_NurseGreeting_Text_2, MSGBOX_YESNO
-SouthCampus_PokemonCenter_1F_NurseGreeting_5:
-# 49 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	compare VAR_RESULT, YES
-	goto_if_eq SouthCampus_PokemonCenter_1F_NurseGreeting_9
-# 53 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	call EventScript_PkmnCenterNurse_Goodbye
-SouthCampus_PokemonCenter_1F_NurseGreeting_1:
+	call University_NurseGreeting
 	return
 
-SouthCampus_PokemonCenter_1F_NurseGreeting_2:
+
+University_NurseGreeting::
+# 33 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	lock
 # 34 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	call EventScript_PkmnCenterNurse_GoldCard
-	goto SouthCampus_PokemonCenter_1F_NurseGreeting_1
-
-SouthCampus_PokemonCenter_1F_NurseGreeting_6:
-# 39 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	msgbox SouthCampus_PokemonCenter_1F_NurseGreeting_Text_0, MSGBOX_YESNO
-	goto SouthCampus_PokemonCenter_1F_NurseGreeting_5
-
-SouthCampus_PokemonCenter_1F_NurseGreeting_9:
-# 50 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	call EventScript_PkmnCenterNurse_HealPkmn
-	goto SouthCampus_PokemonCenter_1F_NurseGreeting_1
-
-SouthCampus_PokemonCenter_1F_NurseGreeting_12:
+	faceplayer
+# 35 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	setvar VAR_0x8004, 0
+# 36 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	specialvar VAR_RESULT, CountPlayerTrainerStars
+# 37 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	setspeaker SP_NAME_NURSE_JOY
+# 38 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	compare VAR_RESULT, 4
+	goto_if_eq University_NurseGreeting_2
+# 42 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	gettimeofday
 # 43 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
-	msgbox SouthCampus_PokemonCenter_1F_NurseGreeting_Text_1, MSGBOX_YESNO
-	goto SouthCampus_PokemonCenter_1F_NurseGreeting_5
+	compare VAR_0x8000, TIME_NIGHT
+	goto_if_eq University_NurseGreeting_6
+# 47 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	compare VAR_0x8000, TIME_MORNING
+	goto_if_eq University_NurseGreeting_12
+# 51 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	msgbox University_NurseGreeting_Text_2, MSGBOX_YESNO
+University_NurseGreeting_5:
+# 54 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	compare VAR_RESULT, YES
+	goto_if_eq University_NurseGreeting_9
+# 58 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	call EventScript_PkmnCenterNurse_Goodbye
+University_NurseGreeting_1:
+	return
+
+University_NurseGreeting_2:
+# 39 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	call EventScript_PkmnCenterNurse_GoldCard
+	goto University_NurseGreeting_1
+
+University_NurseGreeting_6:
+# 44 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	msgbox University_NurseGreeting_Text_0, MSGBOX_YESNO
+	goto University_NurseGreeting_5
+
+University_NurseGreeting_9:
+# 55 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	call EventScript_PkmnCenterNurse_HealPkmn
+	goto University_NurseGreeting_1
+
+University_NurseGreeting_12:
+# 48 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+	msgbox University_NurseGreeting_Text_1, MSGBOX_YESNO
+	goto University_NurseGreeting_5
 
 
 SouthCampus_PokemonCenter_1F_NPC1::
-# 60 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 65 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	lock
-# 61 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 66 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	faceplayer
-# 62 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 67 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	msgbox SouthCampus_PokemonCenter_1F_NPC1_Text_0
-# 63 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 68 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	closemessage
-# 64 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 69 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	release
 	end
 
 
 SouthCampus_PokemonCenter_1F_NPC2::
-# 69 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 74 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	lock
-# 70 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 75 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	faceplayer
-# 71 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 76 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	msgbox SouthCampus_PokemonCenter_1F_NPC2_Text_0
-# 72 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 77 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	closemessage
-# 73 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 78 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	release
 	end
 
 
-SouthCampus_PokemonCenter_1F_NurseGreeting_Text_0:
-# 39 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+University_NurseGreeting_Text_0:
+# 44 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	.string "Welcome to the Pokémon Center.\n"
 	.string "You're up late!\p"
 	.string "Would you like to rest your Pokémon?$"
 
-SouthCampus_PokemonCenter_1F_NurseGreeting_Text_1:
-# 43 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+University_NurseGreeting_Text_1:
+# 48 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	.string "Good morning! Welcome to\n"
 	.string "the Pokémon Center.\p"
 	.string "Would you like to rest your Pokémon?$"
 
-SouthCampus_PokemonCenter_1F_NurseGreeting_Text_2:
-# 46 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+University_NurseGreeting_Text_2:
+# 51 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	.string "Welcome to the Pokémon Center.\p"
 	.string "Would you like to rest your Pokémon?$"
 
 SouthCampus_PokemonCenter_1F_NPC1_Text_0:
-# 62 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 67 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	.string "This is a great place to relax in\n"
 	.string "between classes!$"
 
 SouthCampus_PokemonCenter_1F_NPC2_Text_0:
-# 71 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
+# 76 "data/maps/SouthCampus_PokemonCenter_1F/scripts.pory"
 	.string "Talk to Nurse Joy if your Pokémon are\n"
 	.string "injured.\p"
 	.string "She'll heal them up free of charge!$"

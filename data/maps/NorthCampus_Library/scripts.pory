@@ -1,4 +1,12 @@
-mapscripts NorthCampus_Library_MapScripts {}
+mapscripts NorthCampus_Library_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        if (var(VAR_NORTH_CAMPUS_STATE) < NORTH_CAMPUS_STATE_CAVERN_REVIEW) {
+            setflag(FLAG_HIDE_PROFESSOR_HANZNEESTOZ)
+        } else {
+            clearflag(FLAG_HIDE_PROFESSOR_HANZNEESTOZ)
+        }
+    }
+}
 
 script NorthCampus_Library_Book1 {
     msgbox(format("“The History of Tractor University:\pFounded in 1910, Tractor University has a long and proud tradition of academic excellence, research, and farm handling.”"))
@@ -130,7 +138,7 @@ script NorthCampus_Library_ProfessorHanzneestoz {
     lock
     faceplayer
     setspeaker(SP_NAME_HANZNEESTOZ)
-    if(flag(FLAG_POST_PROFESSOR_HANZNEESTOZ) == TRUE) {
+    if(flag(FLAG_POST_PROFESSOR_HANZNEESTOZ) == TRUE || var(VAR_NORTH_CAMPUS_STATE) > NORTH_CAMPUS_STATE_CAVERN_REVIEW) {
         checkplayergender()
         if (var(VAR_RESULT) == MALE) {
             msgbox(format("Ah, Herr {PLAYER}!\pI trust your explorations are going vell, ja?\pRemember, science is all about curiosity und discovery!\pVunderbar!"))
@@ -142,7 +150,7 @@ script NorthCampus_Library_ProfessorHanzneestoz {
         end
     }
     checkitem(ITEM_ESCAPE_ROPE)
-    if(var(VAR_RESULT) == TRUE) {
+    if(var(VAR_RESULT) == TRUE && flag(FLAG_FIELDSTONE_CAVERN_ENTER)) {
         checkplayergender()
         if (var(VAR_RESULT) == MALE) {
             msgbox(format("Ah, Herr {PLAYER}!\pI see you found the {COLOR GREEN}Escape Rope!\p{COLOR DARK_GRAY}Vunderbar!\nExcellent work!\pThat rope ist very essential for cave exploration und research.\pThat ist yours to keep now!\nUse it visely!"))
@@ -166,7 +174,7 @@ script NorthCampus_Library_ProfessorHanzneestoz {
         waitse
         openquestmenu_active
         setflag(FLAG_POST_PROFESSOR_HANZNEESTOZ)
-        setvar(VAR_NORTH_CAMPUS_STATE, 6)
+        setvar(VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL)
         release
         end
     }

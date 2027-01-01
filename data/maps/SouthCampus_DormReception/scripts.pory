@@ -1,6 +1,10 @@
 mapscripts SouthCampus_DormReception_MapScripts {}
 
 script SouthCampus_DormReception_Trash {
+    goto(University_Trash)
+}
+
+script University_Trash {
     lock
     msgbox("Nothing but trash inside…")
     release

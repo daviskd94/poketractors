@@ -2684,6 +2684,19 @@
 	.2byte \itemId
 	.endm
 
+	@ Keep this map NPC loaded during off-screen cutscene movement.
+	@ Does not clear hide flags; addobject still controls hidden actors.
+	.macro keepobjectloaded localId:req
+	callnative ScrCmd_keepobjectloaded, requests_effects=1
+	.2byte \localId
+	.endm
+
+	@ Restore normal off-screen despawning without hiding/removing the NPC.
+	.macro releaseobject localId:req
+	callnative ScrCmd_releaseobject, requests_effects=1
+	.2byte \localId
+	.endm
+
 	@ Stores the position of the given object in destX and destY. Mode CURRENT_POSITION will take the object's current position. Mode TEMPLATE_POSITION will take the object's template position.
 	.macro getobjectxy localId:req, posType:req, destX:req, destY:req
 	callnative ScrCmd_getobjectxy, requests_effects=1

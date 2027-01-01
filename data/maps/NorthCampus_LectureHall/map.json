@@ -134,7 +134,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
-      "flag": "FLAG_HIDE_TRACIEROTCART"
+      "flag": "FLAG_HIDE_NORTH_CAMPUS_LECTURE_ROTCART"
     },
     {
       "local_id": "LOCALID_TRACIE_NORTH_CAMPUS_LECTURE_HALL_2",
@@ -174,7 +174,7 @@
       "y": 20,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "2",
+      "var_value": "NORTH_CAMPUS_STATE_ORIENTATION",
       "script": "NorthCampus_LectureHall_WalkNextToTracie6"
     },
     {
@@ -183,7 +183,7 @@
       "y": 20,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "2",
+      "var_value": "NORTH_CAMPUS_STATE_ORIENTATION",
       "script": "NorthCampus_LectureHall_WalkNextToTracie5"
     },
     {
@@ -192,7 +192,7 @@
       "y": 20,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "2",
+      "var_value": "NORTH_CAMPUS_STATE_ORIENTATION",
       "script": "NorthCampus_LectureHall_WalkNextToTracie4"
     },
     {
@@ -201,7 +201,7 @@
       "y": 20,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "2",
+      "var_value": "NORTH_CAMPUS_STATE_ORIENTATION",
       "script": "NorthCampus_LectureHall_WalkNextToTracie3"
     },
     {
@@ -210,7 +210,7 @@
       "y": 20,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "2",
+      "var_value": "NORTH_CAMPUS_STATE_ORIENTATION",
       "script": "NorthCampus_LectureHall_WalkNextToTracie1"
     },
     {
@@ -219,7 +219,7 @@
       "y": 20,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "2",
+      "var_value": "NORTH_CAMPUS_STATE_ORIENTATION",
       "script": "NorthCampus_LectureHall_WalkNextToTracie2"
     },
     {
@@ -228,7 +228,7 @@
       "y": 21,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "6",
+      "var_value": "NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL",
       "script": "NorthCampus_LectureHall_WalkNextToTracieBeforeBattle6"
     },
     {
@@ -237,7 +237,7 @@
       "y": 21,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "6",
+      "var_value": "NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL",
       "script": "NorthCampus_LectureHall_WalkNextToTracieBeforeBattle5"
     },
     {
@@ -246,7 +246,7 @@
       "y": 21,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "6",
+      "var_value": "NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL",
       "script": "NorthCampus_LectureHall_WalkNextToTracieBeforeBattle4"
     },
     {
@@ -255,7 +255,7 @@
       "y": 21,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "6",
+      "var_value": "NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL",
       "script": "NorthCampus_LectureHall_WalkNextToTracieBeforeBattle3"
     },
     {
@@ -264,7 +264,7 @@
       "y": 21,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "6",
+      "var_value": "NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL",
       "script": "NorthCampus_LectureHall_WalkNextToTracieBeforeBattle1"
     },
     {
@@ -273,7 +273,7 @@
       "y": 21,
       "elevation": 0,
       "var": "VAR_NORTH_CAMPUS_STATE",
-      "var_value": "6",
+      "var_value": "NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL",
       "script": "NorthCampus_LectureHall_WalkNextToTracieBeforeBattle2"
     }
   ],

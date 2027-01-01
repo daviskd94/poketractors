@@ -1,7 +1,7 @@
 {
   "id": "MAP_NORTH_CAMPUS_FOSSIL_RESEARCH_LAB",
-  "name": "NorthCampus_FossilResearchLab",
-  "layout": "LAYOUT_NORTH_CAMPUS_FOSSIL_RESEARCH_LAB",
+  "name": "NorthCampus_FossilResearch",
+  "layout": "LAYOUT_NORTH_CAMPUS_FOSSIL_RESEARCH",
   "music": "MUS_LILYCOVE_MUSEUM",
   "region_map_section": "MAPSEC_NORTH_CAMPUS",
   "requires_flash": false,
@@ -73,7 +73,7 @@
       "y": 29,
       "elevation": 0,
       "dest_map": "MAP_NORTH_CAMPUS",
-      "dest_warp_id": "8"
+      "dest_warp_id": "7"
     }
   ],
   "coord_events": [],

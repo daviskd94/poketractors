@@ -27,8 +27,8 @@ NorthCampus_Classroom1_Chalkboard_IVs::
 NorthCampus_Classroom1_NPC1_Text_0:
 # 6 "data/maps/NorthCampus_Classroom1/scripts.pory"
 	.string "My goal is to collect every kind of\n"
-	.string "Pokémon you can find around the school\l"
-	.string "before I leave on my journey.$"
+	.string "Pokémon you can find around the\l"
+	.string "school before I leave on my journey.$"
 
 NorthCampus_Classroom1_Chalkboard_IVs_Text_0:
 # 13 "data/maps/NorthCampus_Classroom1/scripts.pory"

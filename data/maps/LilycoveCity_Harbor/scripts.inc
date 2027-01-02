@@ -1089,17 +1089,17 @@ LilycoveCity_Harbor_Text_MayISeeYourTicket:
 # 545 "data/maps/LilycoveCity_Harbor/scripts.pory"
 	.string "Hello, are you here for the ferry?\n"
 # 546 "data/maps/LilycoveCity_Harbor/scripts.pory"
-	.string "May I see your TICKET?$"
+	.string "May I see your Ticket?$"
 # 547 "data/maps/LilycoveCity_Harbor/scripts.pory"
 
 # 548 "data/maps/LilycoveCity_Harbor/scripts.pory"
 LilycoveCity_Harbor_Text_NoTicket:
 # 549 "data/maps/LilycoveCity_Harbor/scripts.pory"
-	.string "{PLAYER} doesn't have the TICKET…\p"
+	.string "{PLAYER} doesn't have the Ticket…\p"
 # 550 "data/maps/LilycoveCity_Harbor/scripts.pory"
 	.string "I'm terribly sorry.\p"
 # 551 "data/maps/LilycoveCity_Harbor/scripts.pory"
-	.string "You must have a TICKET to board\n"
+	.string "You must have a Ticket to board\n"
 # 552 "data/maps/LilycoveCity_Harbor/scripts.pory"
 	.string "the ferry.$"
 # 553 "data/maps/LilycoveCity_Harbor/scripts.pory"
@@ -1107,7 +1107,7 @@ LilycoveCity_Harbor_Text_NoTicket:
 # 554 "data/maps/LilycoveCity_Harbor/scripts.pory"
 LilycoveCity_Harbor_Text_FlashTicketWhereTo:
 # 555 "data/maps/LilycoveCity_Harbor/scripts.pory"
-	.string "{PLAYER} flashed the TICKET.\p"
+	.string "{PLAYER} flashed the Ticket.\p"
 # 556 "data/maps/LilycoveCity_Harbor/scripts.pory"
 	.string "Perfect! That's all you need!\p"
 # 557 "data/maps/LilycoveCity_Harbor/scripts.pory"
@@ -1123,13 +1123,13 @@ LilycoveCity_Harbor_Text_SailAnotherTime:
 # 562 "data/maps/LilycoveCity_Harbor/scripts.pory"
 LilycoveCity_Harbor_Text_SlateportItIs:
 # 563 "data/maps/LilycoveCity_Harbor/scripts.pory"
-	.string "SLATEPORT CITY it is, then!$"
+	.string "Slateport City it is, then!$"
 # 564 "data/maps/LilycoveCity_Harbor/scripts.pory"
 
 # 565 "data/maps/LilycoveCity_Harbor/scripts.pory"
 LilycoveCity_Harbor_Text_BattleFrontierItIs:
 # 566 "data/maps/LilycoveCity_Harbor/scripts.pory"
-	.string "BATTLE FRONTIER it is, then!$"
+	.string "Battle Frontier it is, then!$"
 # 567 "data/maps/LilycoveCity_Harbor/scripts.pory"
 
 # 568 "data/maps/LilycoveCity_Harbor/scripts.pory"
@@ -1155,17 +1155,17 @@ LilycoveCity_Harbor_Text_SailorFerryUnavailable:
 # 578 "data/maps/LilycoveCity_Harbor/scripts.pory"
 	.string "I wish they'd get a move on, the folks\n"
 # 579 "data/maps/LilycoveCity_Harbor/scripts.pory"
-	.string "at the SHIPYARD in SLATEPORT.$"
+	.string "at the Shipyard in Slateport.$"
 # 580 "data/maps/LilycoveCity_Harbor/scripts.pory"
 
 # 581 "data/maps/LilycoveCity_Harbor/scripts.pory"
 LilycoveCity_Harbor_Text_SailorFerryAvailable:
 # 582 "data/maps/LilycoveCity_Harbor/scripts.pory"
-	.string "The ferry S.S. TIDAL is finally in\n"
+	.string "The ferry S.S. Tidal is finally in\n"
 # 583 "data/maps/LilycoveCity_Harbor/scripts.pory"
 	.string "operation.\p"
 # 584 "data/maps/LilycoveCity_Harbor/scripts.pory"
-	.string "The folks at the SHIPYARD in SLATEPORT\n"
+	.string "The folks at the Shipyard in Slateport\n"
 # 585 "data/maps/LilycoveCity_Harbor/scripts.pory"
 	.string "must've worked extra hard.\p"
 # 586 "data/maps/LilycoveCity_Harbor/scripts.pory"

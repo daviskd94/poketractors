@@ -31,7 +31,7 @@ Route11_Text_HugoDefeat::
 # 16 "data/maps/Route11_Frlg/scripts.pory"
 Route11_Text_HugoPostBattle::
 # 17 "data/maps/Route11_Frlg/scripts.pory"
-	.string "POKéMON is life!\n"
+	.string "Pokémon is life!\n"
 # 18 "data/maps/Route11_Frlg/scripts.pory"
 	.string "And to live is to play games!$"
 # 19 "data/maps/Route11_Frlg/scripts.pory"
@@ -55,7 +55,7 @@ Route11_Text_JasperPostBattle::
 # 28 "data/maps/Route11_Frlg/scripts.pory"
 	.string "You can't be a coward in the world\n"
 # 29 "data/maps/Route11_Frlg/scripts.pory"
-	.string "of POKéMON!$"
+	.string "of Pokémon!$"
 # 30 "data/maps/Route11_Frlg/scripts.pory"
 
 # 31 "data/maps/Route11_Frlg/scripts.pory"
@@ -103,7 +103,7 @@ Route11_Text_BraxtonPostBattle::
 # 52 "data/maps/Route11_Frlg/scripts.pory"
 Route11_Text_DillonIntro::
 # 53 "data/maps/Route11_Frlg/scripts.pory"
-	.string "I just became a TRAINER.\n"
+	.string "I just became a Trainer.\n"
 # 54 "data/maps/Route11_Frlg/scripts.pory"
 	.string "But, I think I can win.$"
 # 55 "data/maps/Route11_Frlg/scripts.pory"
@@ -111,7 +111,7 @@ Route11_Text_DillonIntro::
 # 56 "data/maps/Route11_Frlg/scripts.pory"
 Route11_Text_DillonDefeat::
 # 57 "data/maps/Route11_Frlg/scripts.pory"
-	.string "My POKéMON couldn't win…\n"
+	.string "My Pokémon couldn't win…\n"
 # 58 "data/maps/Route11_Frlg/scripts.pory"
 	.string "Haven't they grown enough?$"
 # 59 "data/maps/Route11_Frlg/scripts.pory"
@@ -175,13 +175,13 @@ Route11_Text_YasuDefeat::
 # 88 "data/maps/Route11_Frlg/scripts.pory"
 	.string "Darn!\n"
 # 89 "data/maps/Route11_Frlg/scripts.pory"
-	.string "My POKéMON need to be stronger!$"
+	.string "My Pokémon need to be stronger!$"
 # 90 "data/maps/Route11_Frlg/scripts.pory"
 
 # 91 "data/maps/Route11_Frlg/scripts.pory"
 Route11_Text_YasuPostBattle::
 # 92 "data/maps/Route11_Frlg/scripts.pory"
-	.string "There's a fat POKéMON that comes\n"
+	.string "There's a fat Pokémon that comes\n"
 # 93 "data/maps/Route11_Frlg/scripts.pory"
 	.string "down from the mountains.\p"
 # 94 "data/maps/Route11_Frlg/scripts.pory"
@@ -213,7 +213,7 @@ Route11_Text_BerniePostBattle::
 # 107 "data/maps/Route11_Frlg/scripts.pory"
 Route11_Text_DaveIntro::
 # 108 "data/maps/Route11_Frlg/scripts.pory"
-	.string "I raised my POKéMON carefully.\n"
+	.string "I raised my Pokémon carefully.\n"
 # 109 "data/maps/Route11_Frlg/scripts.pory"
 	.string "They should be ready by now!$"
 # 110 "data/maps/Route11_Frlg/scripts.pory"
@@ -237,4 +237,4 @@ Route11_Text_DavePostBattle::
 # 119 "data/maps/Route11_Frlg/scripts.pory"
 Route11_Text_DiglettsCave::
 # 120 "data/maps/Route11_Frlg/scripts.pory"
-	.string "DIGLETT'S CAVE$"
+	.string "Diglett's Cave$"

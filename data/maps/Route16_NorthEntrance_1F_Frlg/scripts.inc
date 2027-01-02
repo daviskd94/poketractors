@@ -235,13 +235,13 @@ Route16_NorthEntrance_1F_Text_NoPedestriansOnCyclingRoad::
 # 118 "data/maps/Route16_NorthEntrance_1F_Frlg/scripts.pory"
 	.string "No pedestrians are allowed on\n"
 # 119 "data/maps/Route16_NorthEntrance_1F_Frlg/scripts.pory"
-	.string "CYCLING ROAD!$"
+	.string "Cycling Road!$"
 # 120 "data/maps/Route16_NorthEntrance_1F_Frlg/scripts.pory"
 
 # 121 "data/maps/Route16_NorthEntrance_1F_Frlg/scripts.pory"
 Route16_NorthEntrance_1F_Text_CyclingRoadIsDownhillCourse::
 # 122 "data/maps/Route16_NorthEntrance_1F_Frlg/scripts.pory"
-	.string "CYCLING ROAD is a downhill course\n"
+	.string "Cycling Road is a downhill course\n"
 # 123 "data/maps/Route16_NorthEntrance_1F_Frlg/scripts.pory"
 	.string "by the sea. It's a great ride.$"
 # 124 "data/maps/Route16_NorthEntrance_1F_Frlg/scripts.pory"

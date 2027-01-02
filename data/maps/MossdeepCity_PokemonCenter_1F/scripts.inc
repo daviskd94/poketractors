@@ -53,7 +53,7 @@ MossdeepCity_PokemonCenter_1F_EventScript_Girl::
 # 27 "data/maps/MossdeepCity_PokemonCenter_1F/scripts.pory"
 MossdeepCity_PokemonCenter_1F_Text_GymLeaderDuoFormidable:
 # 28 "data/maps/MossdeepCity_PokemonCenter_1F/scripts.pory"
-	.string "The GYM LEADERS in this town are\n"
+	.string "The Gym Leaders in this town are\n"
 # 29 "data/maps/MossdeepCity_PokemonCenter_1F/scripts.pory"
 	.string "a formidable duo.\p"
 # 30 "data/maps/MossdeepCity_PokemonCenter_1F/scripts.pory"
@@ -67,6 +67,6 @@ MossdeepCity_PokemonCenter_1F_Text_AbilitiesMightChangeMoves:
 # 34 "data/maps/MossdeepCity_PokemonCenter_1F/scripts.pory"
 	.string "Depending on the special abilities of\n"
 # 35 "data/maps/MossdeepCity_PokemonCenter_1F/scripts.pory"
-	.string "POKéMON, some moves might change\l"
+	.string "Pokémon, some moves might change\l"
 # 36 "data/maps/MossdeepCity_PokemonCenter_1F/scripts.pory"
 	.string "or not work at all.$"

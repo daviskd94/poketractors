@@ -1,0 +1,47 @@
+diff --git a/src/battle_interface.c b/src/battle_interface.c
+index 16e9ef2..c28ba61 100644
+--- a/src/battle_interface.c
++++ b/src/battle_interface.c
+@@ -3035,7 +3035,7 @@ static const struct SpriteSheet sSpriteSheet_BattleStatusWindow =
+ static const struct SpriteTemplate sSpriteTemplate_BattleStatusHint =
+ {
+     .tileTag = BATTLE_STATUS_HINT_WINDOW_TAG,
+-    .paletteTag = TAG_BATTLE_HINT_PAL,
++    .paletteTag = (BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES) ? TAG_BW_WINDOW_PAL : TAG_BATTLE_HINT_PAL,
+     .oam = &sOamData_MoveInfoWindow,
+     .callback = SpriteCB_BattleStatusHint
+ };
+@@ -3127,22 +3127,25 @@ void TryFreeBattleHintPalettes(void)
+                      || GetSpriteTileStartByTag(MOVE_INFO_WINDOW_TAG) != 0xFFFF;
+     bool32 hasStatus = GetSpriteTileStartByTag(BATTLE_STATUS_HINT_WINDOW_TAG) != 0xFFFF;
+ 
+-    if (BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES)
++    if (!hasWindows && !hasStatus)
+     {
+-        if (!hasWindows)
++        if (BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES)
+             FreeSpritePaletteByTag(TAG_BW_WINDOW_PAL);
+-        if (!hasStatus)
++        else
+             FreeSpritePaletteByTag(TAG_BATTLE_HINT_PAL);
+     }
+-    else if (!hasWindows && !hasStatus)
+-    {
+-        FreeSpritePaletteByTag(TAG_BATTLE_HINT_PAL);
+-    }
+ }
+ 
+ static u32 CreateBattleHintSprite(const struct SpriteSheet *sheet, const struct SpriteTemplate *template, s16 x, s16 y, u32 subpriority)
+ {
+-    if (LoadSpritePalette(&sSpritePalette_BattleHint) == 0xFF)
++    u32 paletteIndex;
++
++    if (template->paletteTag == TAG_BW_WINDOW_PAL)
++        paletteIndex = BattleUI_LoadSpritePalette(BUI_SPRITE_PAL_TEXTBOX_0, TAG_BW_WINDOW_PAL);
++    else
++        paletteIndex = LoadSpritePalette(&sSpritePalette_BattleHint);
++
++    if (paletteIndex == 0xFF)
+         return MAX_SPRITES;
+ 
+     if (GetSpriteTileStartByTag(sheet->tag) == 0xFFFF)

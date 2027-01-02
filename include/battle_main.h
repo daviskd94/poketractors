@@ -90,6 +90,7 @@ void SpriteCB_TrainerThrowObject(struct Sprite *sprite);
 void AnimSetCenterToCornerVecX(struct Sprite *sprite);
 void BeginBattleIntroDummy(void);
 void BeginBattleIntro(void);
+bool32 IsFastBattleIntroSlideEnabled(void);
 void SwitchInClearSetData(enum BattlerId battler, struct Volatiles *volatilesCopy);
 void FaintClearSetData(enum BattlerId battler);
 void BattleTurnPassed(void);

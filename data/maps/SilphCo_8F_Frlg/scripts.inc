@@ -83,7 +83,7 @@ SilphCo_8F_EventScript_Grunt2::
 # 42 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 SilphCo_8F_Text_WonderIfSilphIsFinished::
 # 43 "data/maps/SilphCo_8F_Frlg/scripts.pory"
-	.string "I wonder if SILPH is finished…$"
+	.string "I wonder if Silph is finished…$"
 # 44 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 
 # 45 "data/maps/SilphCo_8F_Frlg/scripts.pory"
@@ -129,7 +129,7 @@ SilphCo_8F_Text_ParkerDefeat::
 # 65 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 SilphCo_8F_Text_ParkerPostBattle::
 # 66 "data/maps/SilphCo_8F_Frlg/scripts.pory"
-	.string "So, what do you think of SILPH\n"
+	.string "So, what do you think of Silph\n"
 # 67 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 	.string "BUILDING's maze?$"
 # 68 "data/maps/SilphCo_8F_Frlg/scripts.pory"
@@ -137,7 +137,7 @@ SilphCo_8F_Text_ParkerPostBattle::
 # 69 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 SilphCo_8F_Text_Grunt2Intro::
 # 70 "data/maps/SilphCo_8F_Frlg/scripts.pory"
-	.string "I am one of the four ROCKET\n"
+	.string "I am one of the four Rocket\n"
 # 71 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 	.string "BROTHERS!$"
 # 72 "data/maps/SilphCo_8F_Frlg/scripts.pory"
@@ -159,7 +159,7 @@ SilphCo_8F_Text_Grunt2PostBattle::
 # 80 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 SilphCo_8F_Text_FloorSign::
 # 81 "data/maps/SilphCo_8F_Frlg/scripts.pory"
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. HEAD Office\n"
 # 82 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 	.string "8F$"
 # 83 "data/maps/SilphCo_8F_Frlg/scripts.pory"
@@ -167,11 +167,11 @@ SilphCo_8F_Text_FloorSign::
 # 84 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 SilphCo_8F_Text_ToRocketBossMonsAreTools::
 # 85 "data/maps/SilphCo_8F_Frlg/scripts.pory"
-	.string "TEAM ROCKET's BOSS is terribly\n"
+	.string "Team Rocket's Boss is terribly\n"
 # 86 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 	.string "cruel!\p"
 # 87 "data/maps/SilphCo_8F_Frlg/scripts.pory"
-	.string "To him, POKéMON are just tools to\n"
+	.string "To him, Pokémon are just tools to\n"
 # 88 "data/maps/SilphCo_8F_Frlg/scripts.pory"
 	.string "be used.\p"
 # 89 "data/maps/SilphCo_8F_Frlg/scripts.pory"

@@ -241,7 +241,7 @@ Route110_TrickHousePuzzle2_Text_TedPostBattle:
 # 121 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
 Route110_TrickHousePuzzle2_Text_PaulIntro:
 # 122 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
-	.string "Oh! You're on your second TRICK HOUSE\n"
+	.string "Oh! You're on your second Trick House\n"
 # 123 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
 	.string "challenge!$"
 # 124 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
@@ -263,7 +263,7 @@ Route110_TrickHousePuzzle2_Text_PaulPostBattle:
 # 132 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
 Route110_TrickHousePuzzle2_Text_GeorgiaIntro:
 # 133 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
-	.string "I want to make my own GYM one day.\n"
+	.string "I want to make my own Gym one day.\n"
 # 134 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
 	.string "So, I'm studying how to set traps.$"
 # 135 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
@@ -279,4 +279,4 @@ Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle:
 # 140 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
 	.string "You're strong, aren't you?\n"
 # 141 "data/maps/Route110_TrickHousePuzzle2/scripts.pory"
-	.string "Maybe even enough to be a GYM LEADER!$"
+	.string "Maybe even enough to be a Gym Leader!$"

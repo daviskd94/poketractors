@@ -79,7 +79,7 @@ ThreeIsland_Port_EventScript_Biker2::
 # 40 "data/maps/ThreeIsland_Port_Frlg/scripts.pory"
 ThreeIsland_Port_Text_WereKantoRiderFederation::
 # 41 "data/maps/ThreeIsland_Port_Frlg/scripts.pory"
-	.string "We're the KANTO RIDER FEDERATION!\n"
+	.string "We're the Kanto RIDER FEDERATION!\n"
 # 42 "data/maps/ThreeIsland_Port_Frlg/scripts.pory"
 	.string "Vroom! Vavavavooom! Vroom!\p"
 # 43 "data/maps/ThreeIsland_Port_Frlg/scripts.pory"
@@ -123,6 +123,6 @@ ThreeIsland_Port_Text_EverythingTurnedOutForBest::
 # 62 "data/maps/ThreeIsland_Port_Frlg/scripts.pory"
 	.string "Those BIKERS ran off, and\n"
 # 63 "data/maps/ThreeIsland_Port_Frlg/scripts.pory"
-	.string "LOSTELLE was found safe.\p"
+	.string "Lostelle was found safe.\p"
 # 64 "data/maps/ThreeIsland_Port_Frlg/scripts.pory"
 	.string "Everything turned out for the best!$"

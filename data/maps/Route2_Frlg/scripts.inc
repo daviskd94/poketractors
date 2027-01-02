@@ -25,12 +25,12 @@ Route2_EventScript_DiglettsCaveSign::
 # 13 "data/maps/Route2_Frlg/scripts.pory"
 Route2_Text_RouteSign::
 # 14 "data/maps/Route2_Frlg/scripts.pory"
-	.string "ROUTE 2\n"
+	.string "Route 2\n"
 # 15 "data/maps/Route2_Frlg/scripts.pory"
-	.string "VIRIDIAN CITY - PEWTER CITY$"
+	.string "Viridian City - Pewter City$"
 # 16 "data/maps/Route2_Frlg/scripts.pory"
 
 # 17 "data/maps/Route2_Frlg/scripts.pory"
 Route2_Text_DiglettsCave::
 # 18 "data/maps/Route2_Frlg/scripts.pory"
-	.string "DIGLETT'S CAVE$"
+	.string "Diglett's Cave$"

@@ -41,7 +41,7 @@ CeladonCity_Hotel_EventScript_BeautyBrother::
 # 21 "data/maps/CeladonCity_Hotel_Frlg/scripts.pory"
 CeladonCity_Hotel_Text_ThisHotelIsForPeople::
 # 22 "data/maps/CeladonCity_Hotel_Frlg/scripts.pory"
-	.string "POKéMON?\n"
+	.string "Pokémon?\n"
 # 23 "data/maps/CeladonCity_Hotel_Frlg/scripts.pory"
 	.string "No, this is a hotel for people.\p"
 # 24 "data/maps/CeladonCity_Hotel_Frlg/scripts.pory"
@@ -55,7 +55,7 @@ CeladonCity_Hotel_Text_OnVacationWithBrotherAndBoyfriend::
 # 28 "data/maps/CeladonCity_Hotel_Frlg/scripts.pory"
 	.string "boyfriend.\p"
 # 29 "data/maps/CeladonCity_Hotel_Frlg/scripts.pory"
-	.string "CELADON is such a pretty city!$"
+	.string "Celadon is such a pretty city!$"
 # 30 "data/maps/CeladonCity_Hotel_Frlg/scripts.pory"
 
 # 31 "data/maps/CeladonCity_Hotel_Frlg/scripts.pory"

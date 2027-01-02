@@ -1,0 +1,712 @@
+diff --git a/data/maps/Fieldstone_Cavern/map.json b/data/maps/Fieldstone_Cavern/map.json
+index 66c97afca43fb01736167fb70076496f6e7e9508..1b6b606f01c19458ac2e76defe3027c8d8ee7adb 100644
+--- a/data/maps/Fieldstone_Cavern/map.json
++++ b/data/maps/Fieldstone_Cavern/map.json
+@@ -2,19 +2,126 @@
+   "id": "MAP_FIELDSTONE_CAVERN",
+   "name": "Fieldstone_Cavern",
+   "layout": "LAYOUT_FIELDSTONE_CAVERN",
+-  "music": "MUS_DUMMY",
+-  "region_map_section": "MAPSEC_ABANDONED_SHIP",
++  "music": "MUS_RG_MT_MOON",
++  "region_map_section": "MAPSEC_FIELDSTONE_CAVERN",
+   "requires_flash": false,
+   "weather": "WEATHER_NONE",
+-  "map_type": "MAP_TYPE_NONE",
+-  "allow_cycling": false,
+-  "allow_escaping": false,
+-  "allow_running": false,
++  "map_type": "MAP_TYPE_UNDERGROUND",
++  "allow_cycling": true,
++  "allow_escaping": true,
++  "allow_running": true,
+   "show_map_name": true,
+   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+   "connections": null,
+-  "object_events": [],
+-  "warp_events": [],
++  "object_events": [
++    {
++      "local_id": "LOCALID_FIELDSTONE_ESCAPE_ROPE",
++      "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
++      "x": 47,
++      "y": 10,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_NONE",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "ITEM_ESCAPE_ROPE",
++      "script": "Common_EventScript_FindItem",
++      "flag": "FLAG_ITEM_FIELDSTONE_CAVERN_ESCAPE_ROPE"
++    },
++    {
++      "local_id": "LOCALID_FIELDSTONE_BUCK",
++      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT",
++      "x": 43,
++      "y": 6,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_NONE",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "1",
++      "script": "FieldstoneCavern_EventScript_Buck",
++      "flag": "FLAG_HIDE_MARIO_MAPLE_LECTURE_HALL"
++    },
++    {
++      "local_id": "LOCALID_FIELDSTONE_COLTON",
++      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
++      "x": 36,
++      "y": 16,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_NONE",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "FieldstoneCavern_EventScript_Colton",
++      "flag": "FLAG_HIDE_MARIO_MAPLE_LECTURE_HALL"
++    },
++    {
++      "local_id": "LOCALID_FIELDSTONE_BERTIE",
++      "graphics_id": "OBJ_EVENT_GFX_RANCHER",
++      "x": 48,
++      "y": 26,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "4",
++      "script": "FieldstoneCavern_EventScript_Bertie",
++      "flag": "FLAG_HIDE_MARIO_MAPLE_LECTURE_HALL"
++    },
++    {
++      "local_id": "LOCALID_FIELDSTONE_GABE",
++      "graphics_id": "OBJ_EVENT_GFX_POKE_BREEDER_M",
++      "x": 18,
++      "y": 28,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_NONE",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "FieldstoneCavern_EventScript_PokemonBreederGabe",
++      "flag": "FLAG_HIDE_MARIO_MAPLE_LECTURE_HALL"
++    },
++    {
++      "local_id": "LOCALID_FIELDSTONE_CELESTE",
++      "graphics_id": "OBJ_EVENT_GFX_POKE_BREEDER_F",
++      "x": 35,
++      "y": 40,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_NONE",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "FieldstoneCavern_EventScript_PokemonBreederCeleste",
++      "flag": "FLAG_HIDE_MARIO_MAPLE_LECTURE_HALL"
++    },
++    {
++      "local_id": "LOCALID_FIELDSTONE_CHESTO_BERRY",
++      "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
++      "x": 45,
++      "y": 35,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_NONE",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "ITEM_CHESTO_BERRY",
++      "script": "Common_EventScript_FindItem",
++      "flag": "FLAG_ITEM_FIELDSTONE_CAVERN_CHESTO_BERRY"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 52,
++      "y": 52,
++      "elevation": 0,
++      "dest_map": "MAP_NORTH_CAMPUS",
++      "dest_warp_id": "8"
++    }
++  ],
+   "coord_events": [],
+   "bg_events": []
+ }
+diff --git a/data/maps/Fieldstone_Cavern/scripts.pory b/data/maps/Fieldstone_Cavern/scripts.pory
+index 693ec78d7d24d0613240bd8d7c4a7bea900da8b0..407714b7ed47c9833e59787abc513744ea7293de 100644
+--- a/data/maps/Fieldstone_Cavern/scripts.pory
++++ b/data/maps/Fieldstone_Cavern/scripts.pory
+@@ -1 +1,81 @@
+ mapscripts Fieldstone_Cavern_MapScripts {}
++
++script FieldstoneCavern_EventScript_PokemonBreederCeleste {
++    trainerbattle_single(TRAINER_CELESTE, Celeste_Intro, Celeste_Outro)
++    setspeaker(SP_NAME_CELESTE)
++    msgbox(format("My brother is somewhere deeper in the cave.\pHe will probably want to battle you too."))
++    closemessage
++    end
++}
++
++text Celeste_Intro {
++    "It's so boring in this cave.\pWill you battle me to pass the time?"
++}
++
++text Celeste_Outro {
++    "Aww.\nThat didn't take as long as I hoped."
++}
++
++script FieldstoneCavern_EventScript_PokemonBreederGabe {
++    trainerbattle_single(TRAINER_GABE, Gabe_Intro, Gabe_Outro)
++    setspeaker(SP_NAME_GABE)
++    msgbox(format("You battled my sister earlier?\nWhat did she say about me?\pNothing good I'm certain…"))
++    closemessage
++    end
++}
++
++text Gabe_Intro {
++    "Pip, pip, cheerio, and all that!\pWould you do me the honour\nof a battle?"
++}
++
++text Gabe_Outro {
++    "My goodness, it seems I was\nthoroughly thrashed!"
++}
++
++script FieldstoneCavern_EventScript_Bertie {
++    trainerbattle_single(TRAINER_BERTIE, Bertie_Intro, Bertie_Outro)
++    setspeaker(SP_NAME_BERTIE)
++    msgbox(format("Congratulations on your win!\nI hope we can battle again!"))
++    closemessage
++    end
++}
++
++text Bertie_Intro {
++    "Hi! Wanna battle?\nLet's make it a good one!"
++}
++
++text Bertie_Outro {
++    "Wow!\nThat was amazing!"
++}
++
++script FieldstoneCavern_EventScript_Colton {
++    trainerbattle_single(TRAINER_COLTON, Colton_Intro, Colton_Outro)
++    setspeaker(SP_NAME_COLTON)
++    msgbox(format("Thanks for the battle.\nWe should do it again sometime!"))
++    closemessage
++    end
++}
++
++text Colton_Intro {
++    "Ahh!\nDon't sneak up on me like that!\p…Oh, a battle?\nSure, I guess that's okay."
++}
++
++text Colton_Outro {
++    "I need to study more…"
++}
++
++script FieldstoneCavern_EventScript_Buck {
++    trainerbattle_single(TRAINER_BUCK, Buck_Intro, Buck_Outro)
++    setspeaker(SP_NAME_BUCK)
++    msgbox(format("Go ahead and take the Escape Rope.\nYou earned it!"))
++    closemessage
++    end
++}
++
++text Buck_Intro {
++    "Hey there!\nAre you looking for the rope too?\pYou'll have to battle me for it!"
++}
++
++text Buck_Outro {
++    "Hey!\nYou're pretty good!"
++}
+diff --git a/data/maps/NorthCampus/map.json b/data/maps/NorthCampus/map.json
+index f4860ae95e070dae78c1d35975c622034d688249..cacb47f7c540c35174b0ded0dcbed294ed8e5c28 100644
+--- a/data/maps/NorthCampus/map.json
++++ b/data/maps/NorthCampus/map.json
+@@ -406,7 +406,7 @@
+       "trainer_type": "TRAINER_TYPE_NONE",
+       "trainer_sight_or_berry_tree_id": "0",
+       "script": "NorthCampus_Cave_Guard",
+-      "flag": "0"
++      "flag": "FLAG_FIELDSTONE_CAVERN_ENTER"
+     }
+   ],
+   "warp_events": [
+@@ -465,6 +465,13 @@
+       "elevation": 0,
+       "dest_map": "MAP_NORTH_CAMPUS_FOSSIL_RESEARCH_LAB",
+       "dest_warp_id": "0"
++    },
++    {
++      "x": 22,
++      "y": 9,
++      "elevation": 0,
++      "dest_map": "MAP_FIELDSTONE_CAVERN",
++      "dest_warp_id": "0"
+     }
+   ],
+   "coord_events": [
+diff --git a/data/maps/NorthCampus/scripts.pory b/data/maps/NorthCampus/scripts.pory
+index 0fcf7c030829b26ffb73dcedf52df6e44e800a86..a3f3fe0e6cda56f7559ec7cb506f2acd536c164d 100644
+--- a/data/maps/NorthCampus/scripts.pory
++++ b/data/maps/NorthCampus/scripts.pory
+@@ -299,6 +299,11 @@ script NorthCampus_EnterWildArea {
+     releaseobject(LOCALID_PROFESSOR_ASPEN)
+     fadedefaultbgm
+     callnative(UpdateFollowingPokemon)
++    subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW)
++    playse(SE_DEX_SEARCH)
++    msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}To the Library!{COLOR DARK_GRAY} is now active."))
++    waitse
++    openquestmenu_active
+     releaseall
+     end
+ }
+diff --git a/data/maps/NorthCampus_Library/scripts.pory b/data/maps/NorthCampus_Library/scripts.pory
+index 02a0445d2ea73e6d82a611464f1e8f97da718652..7e03a6df1d91e81f086ea46266b5aca0b6892267 100644
+--- a/data/maps/NorthCampus_Library/scripts.pory
++++ b/data/maps/NorthCampus_Library/scripts.pory
+@@ -138,6 +138,11 @@ script NorthCampus_Library_ProfessorHanzneestoz {
+     lock
+     faceplayer
+     setspeaker(SP_NAME_HANZNEESTOZ)
++    // Older saves may have received the assignment before these two steps were wired up.
++    if(flag(FLAG_FIELDSTONE_CAVERN_ENTER)) {
++        subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW)
++        subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_LIBRARY)
++    }
+     if(flag(FLAG_POST_PROFESSOR_HANZNEESTOZ) == TRUE || var(VAR_NORTH_CAMPUS_STATE) > NORTH_CAMPUS_STATE_CAVERN_REVIEW) {
+         checkplayergender()
+         if (var(VAR_RESULT) == MALE) {
+@@ -197,12 +202,14 @@ script NorthCampus_Library_ProfessorHanzneestoz {
+         msgbox(format("Ahh, guten tag, Frau {PLAYER}!\pYou are here for the review, ja?\pVunderbar!\pNow, as you know, I am Professor Hanzneestoz.\pI am specialist in subterranenan studies, expert in fossil research, and part-time enthusiast of yelling “AH-HAH!” vhen I make a discovery!\pZis ist completely normal scientific behavior, ja?\pNow, today's review ist simple.\pYou vill be exploring der little cave to the vest of Main Hall.\pInside, you vill retrieve a rope I have hidden!\pNow, be very, very careful, Frau {PLAYER}, as falling into holes ist NOT on ze syllabus!\pVe had an incident last year zat resulted in a student losing his eyebrows!\pYour mission ist to retrieve ze rope and show me here in ze Library!\pGot it?\nVunderbar!\pNow, off you go!"))
+     }
+     closemessage
++    // Ready, Set, Throw may already be done; also catch up an older save.
+     subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW)
++    subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_LIBRARY)
++    setflag(FLAG_FIELDSTONE_CAVERN_ENTER)
+     playse(SE_DEX_SEARCH)
+     msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}Subterranean Hunt{COLOR DARK_GRAY} is now active."))
+     waitse
+     openquestmenu_active
+-    setflag(FLAG_FIELDSTONE_CAVERN_ENTER)
+     release
+     closemessage
+     }
+diff --git a/include/constants/flags.h b/include/constants/flags.h
+index 3b632c573f914cf3144d4d073343a14e764b271f..b02731162095b9822776e78a77cfa481fb5e9dc0 100644
+--- a/include/constants/flags.h
++++ b/include/constants/flags.h
+@@ -82,8 +82,8 @@
+ #define FLAG_DEFEATED_MARCIE_MAIN_HALL          0x3B // Unused Flag
+ #define FLAG_DEFEATED_LYSSA_MAIN_HALL           0x3C // Unused Flag
+ #define FLAG_UNUSED_0x03D    0x3D // Unused Flag
+-#define FLAG_UNUSED_0x03E    0x3E // Unused Flag
+-#define FLAG_UNUSED_0x03F    0x3F // Unused Flag
++#define FLAG_ITEM_FIELDSTONE_CAVERN_ESCAPE_ROPE 0x3E // Fieldstone Cavern quest item
++#define FLAG_ITEM_FIELDSTONE_CAVERN_CHESTO_BERRY 0x3F // Fieldstone Cavern item
+ #define FLAG_UNUSED_0x040    0x40 // Unused Flag
+ #define FLAG_UNUSED_0x041    0x41 // Unused Flag
+ #define FLAG_UNUSED_0x042    0x42 // Unused Flag
+diff --git a/include/constants/opponents.h b/include/constants/opponents.h
+index 51782648148c9e281c660af5ca1912d7bbf6ec2d..61408fc8b25caf7a2f72a6bf237e4118417bd3d9 100644
+--- a/include/constants/opponents.h
++++ b/include/constants/opponents.h
+@@ -5,10 +5,16 @@
+ #include "constants/opponents_frlg.h"
+ 
+ #define TRAINER_NONE                          0
+-#define TRAINER_SAWYER_1                      1
+-#define TRAINER_GRUNT_AQUA_HIDEOUT_1          2
+-#define TRAINER_GRUNT_AQUA_HIDEOUT_2          3
+-#define TRAINER_GRUNT_AQUA_HIDEOUT_3          4
++#define TRAINER_CELESTE                        1
++#define TRAINER_GABE                           2
++#define TRAINER_BERTIE                         3
++#define TRAINER_BUCK                           4
++// Compatibility aliases for the vanilla scripts that still refer to the reused trainer slots.
++#define TRAINER_SAWYER_1                       TRAINER_CELESTE
++#define TRAINER_GRUNT_AQUA_HIDEOUT_1           TRAINER_GABE
++#define TRAINER_GRUNT_AQUA_HIDEOUT_2           TRAINER_BERTIE
++#define TRAINER_GRUNT_AQUA_HIDEOUT_3           TRAINER_BUCK
++
+ #define TRAINER_GRUNT_AQUA_HIDEOUT_4          5
+ #define TRAINER_GRUNT_SEAFLOOR_CAVERN_1       6
+ #define TRAINER_GRUNT_SEAFLOOR_CAVERN_2       7
+diff --git a/include/constants/quests.h b/include/constants/quests.h
+index 03a4a98dcca26c5d0da496149befa14eb090a8da..f72d864baec74ed4a9892b7b27b1bd8e64b0c6e0 100644
+--- a/include/constants/quests.h
++++ b/include/constants/quests.h
+@@ -86,7 +86,7 @@
+ #define SUB_QUEST_30        29
+ 
+ // Subquest indexes within QUEST_ORIENTATION, in story order.
+-// Global subquest IDs SUB_QUEST_1 through SUB_QUEST_7 are reserved for these.
++// Global subquest IDs SUB_QUEST_1 through SUB_QUEST_8 are reserved for these.
+ #define ORIENTATION_SUB_SENIOR_YEAR       0
+ #define ORIENTATION_SUB_BATTLING_101      1
+ #define ORIENTATION_SUB_READY_SET_THROW   2
+diff --git a/include/constants/trainers.h b/include/constants/trainers.h
+index 6e50bfc5b37e2a009defa2d714fb0458a55675fe..69867740da8e4b0aaf100aabf0a3304454d24f5b 100644
+--- a/include/constants/trainers.h
++++ b/include/constants/trainers.h
+@@ -182,6 +182,7 @@ enum __attribute__((packed)) TrainerPicID
+     TRAINER_PIC_MARIO,
+     TRAINER_PIC_JOGGER,
+     TRAINER_PIC_CYRUS_TUTORIAL,
++    TRAINER_PIC_RANCHER,
+     TRAINER_PIC_COUNT,
+ };
+ 
+@@ -531,6 +532,7 @@ enum TrainerClassID
+     TRAINER_CLASS_ROTCART,
+     TRAINER_CLASS_PRESIDENT,
+     TRAINER_CLASS_JOGGER,
++    TRAINER_CLASS_RANCHER,
+     TRAINER_CLASS_COUNT,
+ };
+ 
+diff --git a/src/battle_main.c b/src/battle_main.c
+index 8ad7cf18cc27442aa7c15056fe05dca1bd4be5cc..28ce22bac3efdb26968f8d1eddc95f557a4be3c3 100644
+--- a/src/battle_main.c
++++ b/src/battle_main.c
+@@ -421,6 +421,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
+     [TRAINER_CLASS_ROTCART] =              { _("Rival"), 15 },
+     [TRAINER_CLASS_PRESIDENT] =            { _("President"), 15, BALL_DUSK },
+     [TRAINER_CLASS_JOGGER] =               { _("Jogger") },
++    [TRAINER_CLASS_RANCHER] =              { _("Rancher") },
+ };
+ 
+ static void (*const sTurnActionsFuncsTable[])(void) =
+diff --git a/src/data/graphics/trainers.h b/src/data/graphics/trainers.h
+index 093012d4e310e80fb9f1e7377c13b924b3e6c7ee..e39445d321c58f5bd32326a3588137cbcd6687c5 100644
+--- a/src/data/graphics/trainers.h
++++ b/src/data/graphics/trainers.h
+@@ -593,6 +593,8 @@ const u32 gTrainerFrontPic_Mario[] = INCGFX_U32("graphics/trainers/front_pics/ma
+ const u16 gTrainerPalette_Mario[] = INCGFX_U16("graphics/trainers/front_pics/mario.png", ".gbapal");
+ const u32 gTrainerFrontPic_Jogger[] = INCGFX_U32("graphics/trainers/front_pics/jogger.png", ".4bpp.smol");
+ const u16 gTrainerPalette_Jogger[] = INCGFX_U16("graphics/trainers/front_pics/jogger.png", ".gbapal");
++const u32 gTrainerFrontPic_Rancher[] = INCGFX_U32("graphics/trainers/front_pics/rancher.png", ".4bpp.smol");
++const u16 gTrainerPalette_Rancher[] = INCGFX_U16("graphics/trainers/front_pics/rancher.png", ".gbapal");
+ const u8 gTrainerBackPic_CyrusTutorial[] = INCGFX_U8("graphics/trainers/back_pics/cyrus.png", ".4bpp");
+ const u16 gTrainerPalette_CyrusTutorial[] = INCGFX_U16("graphics/trainers/palettes/cyrus.pal", ".gbapal");
+ 
+@@ -1259,4 +1261,8 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
+     {
+         .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_CyrusTutorial, gTrainerPalette_CyrusTutorial, sBackAnims_Hoenn),
+     },
++    [TRAINER_PIC_RANCHER] =
++    {
++        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Rancher, gTrainerPalette_Rancher),
++    },
+ };
+diff --git a/src/data/region_map/region_map_sections.json b/src/data/region_map/region_map_sections.json
+index b332abe06146555d4310dc7debf7e19ace226373..c3512013e8769554b47e0f7ed3e1962f3c38e27a 100644
+--- a/src/data/region_map/region_map_sections.json
++++ b/src/data/region_map/region_map_sections.json
+@@ -1638,6 +1638,10 @@
+     {
+       "id": "MAPSEC_NORTH_CAMPUS",
+       "name": "North Campus"
++    },
++    {
++      "id": "MAPSEC_FIELDSTONE_CAVERN",
++      "name": "Fieldstone Cavern"
+     }
+   ]
+ }
+diff --git a/src/data/trainers.party b/src/data/trainers.party
+index 7e8eef75ab7bc1bac020e9d8d7bc2d223828230b..1534e683b8c412e00f2a88672668c1c247fbb9f5 100644
+--- a/src/data/trainers.party
++++ b/src/data/trainers.party
+@@ -83,60 +83,64 @@ Gender: Male
+ Music: Male
+ Double Battle: No
+ 
+-=== TRAINER_SAWYER_1 ===
+-Name: SAWYER
+-Class: Hiker
+-Pic: Hiker
+-Gender: Male
+-Music: Hiker
++=== TRAINER_CELESTE ===
++Name: Celeste
++Class: Pkmn Breeder
++Pic: Pokemon Breeder F
++Gender: Female
++Music: Female
+ Double Battle: No
+ AI: Basic Trainer
+ 
+-Geodude
+-Level: 21
++Bulbasaur
++Level: 8
+ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+ 
+-=== TRAINER_GRUNT_AQUA_HIDEOUT_1 ===
+-Name: GRUNT
+-Class: Team Aqua
+-Pic: Aqua Grunt M
++Pidgey
++Level: 8
++IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
++
++=== TRAINER_GABE ===
++Name: Gabe
++Class: Pkmn Breeder
++Pic: Pokemon Breeder M
+ Gender: Male
+-Music: Aqua
++Music: Male
+ Double Battle: No
+-AI: Check Bad Move
++AI: Basic Trainer
+ 
+-Poochyena
+-Level: 32
++Treecko
++Level: 10
+ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+ 
+-=== TRAINER_GRUNT_AQUA_HIDEOUT_2 ===
+-Name: GRUNT
+-Class: Team Aqua
+-Pic: Aqua Grunt M
++=== TRAINER_BERTIE ===
++Name: Bertie
++Class: Rancher
++Pic: Rancher
+ Gender: Male
+-Music: Aqua
++Music: Male
+ Double Battle: No
+-AI: Check Bad Move
++AI: Basic Trainer
+ 
+-Zubat
+-Level: 31
++Poliwag
++Level: 8
+ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+ 
+-Carvanha
+-Level: 31
++Lillipup
++Level: 9
+ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+ 
+-=== TRAINER_GRUNT_AQUA_HIDEOUT_3 ===
+-Name: GRUNT
+-Class: Team Aqua
+-Pic: Aqua Grunt M
++=== TRAINER_BUCK ===
++Name: Buck
++Class: Black Belt
++Pic: Black Belt
+ Gender: Male
+-Music: Aqua
++Music: Intense
+ Double Battle: No
+-AI: Check Bad Move
++AI: Basic Trainer
+ 
+-Zubat
+-Level: 32
++Mudkip
++Level: 11
+ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+ 
+ === TRAINER_GRUNT_AQUA_HIDEOUT_4 ===
+@@ -5519,61 +5523,17 @@ Level: 15
+ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+ 
+ === TRAINER_COLTON ===
+-Name: COLTON
+-Class: Pokefan
+-Pic: Pokefan M
++Name: Colton
++Class: School Kid
++Pic: School Kid M
+ Gender: Male
+-Music: Twins
++Music: Male
+ Double Battle: No
+-AI: Check Bad Move
+-
+-Skitty @ Oran Berry
+-Level: 22
+-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+-- Assist
+-- Charm
+-- Feint Attack
+-- Heal Bell
+-
+-Skitty @ Oran Berry
+-Level: 36
+-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+-- Assist
+-- Charm
+-- Feint Attack
+-- Heal Bell
+-
+-Skitty @ Oran Berry
+-Level: 40
+-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+-- Assist
+-- Charm
+-- Feint Attack
+-- Heal Bell
+-
+-Skitty @ Oran Berry
+-Level: 12
+-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+-- Assist
+-- Charm
+-- Feint Attack
+-- Heal Bell
+-
+-Skitty @ Oran Berry
+-Level: 30
+-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+-- Assist
+-- Charm
+-- Feint Attack
+-- Heal Bell
++AI: Basic Trainer
+ 
+-Delcatty @ Oran Berry
+-Level: 42
++Ralts
++Level: 11
+ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+-- Assist
+-- Charm
+-- Feint Attack
+-- Heal Bell
+ 
+ === TRAINER_MIGUEL_2 ===
+ Name: MIGUEL
+diff --git a/src/data/wild_encounters.json b/src/data/wild_encounters.json
+index 8521bcde82b649535400992208c54a5f6932f41c..393e1a0ad5292930f85e64f8dd431919a2fab602 100644
+--- a/src/data/wild_encounters.json
++++ b/src/data/wild_encounters.json
+@@ -36715,6 +36715,75 @@
+               }
+             ]
+           }
++        },
++        {
++          "map": "MAP_FIELDSTONE_CAVERN",
++          "base_label": "gFieldstone_Cavern",
++          "land_mons": {
++            "encounter_rate": 10,
++            "mons": [
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_ZUBAT"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_ZUBAT"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_GEODUDE"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_ARON"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_ROGGENROLA"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_SANDSHREW"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_GEODUDE"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_GEODUDE"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_TEDDIURSA"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_SANDSHREW"
++              },
++              {
++                "min_level": 6,
++                "max_level": 8,
++                "species": "SPECIES_TEDDIURSA"
++              },
++              {
++                "min_level": 6,
++                "max_level": 10,
++                "species": "SPECIES_LARVITAR"
++              }
++            ]
++          }
+         }
+       ]
+     },
+diff --git a/src/strings.c b/src/strings.c
+index af349c0e601f64755fe2f782abce040a1c118db8..ccc4ce1ac3349315b95d4dc1c95a62a0e9f72547 100644
+--- a/src/strings.c
++++ b/src/strings.c
+@@ -1161,7 +1161,7 @@ const u8 gText_SideQuestDesc_1[] = _("It's your senior year! Travel to\nNorth Ca
+ const u8 gText_SideQuestDesc_2[] = _("Part 1 of your review. Go to the\nupstairs Gymnasium to review\nPokémon battles.");
+ const u8 gText_SideQuestDesc_3[] = _("Part 2 of your review. Visit the\nWild Area in North Campus\nto review catching Pokémon.");
+ const u8 gText_SideQuestDesc_4[] = _("Report to Mahindra Library.");
+-const u8 gText_SideQuestDesc_5[] = _("Part 3 of your review. Explore\nFieldstone Cavern in North Campus\nand find the hidden rope.");
++const u8 gText_SideQuestDesc_5[] = _("Part 3 of your review. Find the\nrope in Fieldstone Cavern and\nshow it to Hanzneestoz.");
+ const u8 gText_SideQuestDesc_6[] = _("Return to the Lecture Hall and\nlearn what President Mario and\nProfessor Maple have to say.");
+ const u8 gText_SideQuestDesc_7[] = _("President Mario has challenged\nyou to a battle. Show him what\nyou've got!");
+ const u8 gText_SideQuestDesc_8[] = _("Time for adventure! Head to Route\n1 and meet with everybody down\nat the dock.");
+@@ -1193,7 +1193,7 @@ const u8 gText_SideQuestDoneDesc_1[] = _("It's your senior year! Travel to\nNort
+ const u8 gText_SideQuestDoneDesc_2[] = _("Part 1 of your review. Go to the\nupstairs Gymnasium to review\nPokémon battles.");
+ const u8 gText_SideQuestDoneDesc_3[] = _("Part 2 of your review. Visit the\nWild Area in North Campus\nto review catching Pokémon.");
+ const u8 gText_SideQuestDoneDesc_4[] = _("Report to Mahindra Library.");
+-const u8 gText_SideQuestDoneDesc_5[] = _("Part 3 of your review. Explore\nFieldstone Cavern in North Campus\nand find the hidden rope.");
++const u8 gText_SideQuestDoneDesc_5[] = _("Part 3 of your review. Find the\nrope in Fieldstone Cavern and\nshow it to Hanzneestoz.");
+ const u8 gText_SideQuestDoneDesc_6[] = _("Return to the Lecture Hall and\nlearn what President Mario and\nProfessor Maple have to say.");
+ const u8 gText_SideQuestDoneDesc_7[] = _("President Mario has challenged\nyou to a battle. Show him what\nyou've got!");
+ const u8 gText_SideQuestDoneDesc_8[] = _("Time for adventure! Head to Route\n1 and meet with everybody down\nat the dock.");
+@@ -1224,11 +1224,11 @@ const u8 gText_SideQuestDoneDesc_30[] = _("Completed Quest 30");
+ const u8 gText_SideQuestMap1[] = _("North Campus, Lecture Hall");
+ const u8 gText_SideQuestMap2[] = _("North Campus, Gymnasium");
+ const u8 gText_SideQuestMap3[] = _("North Campus, Wild Area");
+-const u8 gText_SideQuestMap4[] = _("Fieldstone Cavern");
+-const u8 gText_SideQuestMap5[] = _("North Campus, Lecture Hall");
++const u8 gText_SideQuestMap4[] = _("North Campus, Library");
++const u8 gText_SideQuestMap5[] = _("Fieldstone Cavern");
+ const u8 gText_SideQuestMap6[] = _("North Campus, Lecture Hall");
+-const u8 gText_SideQuestMap7[] = _("Route 1, Dock");
+-const u8 gText_SideQuestMap8[] = _("Map 8");
++const u8 gText_SideQuestMap7[] = _("North Campus, Lecture Hall");
++const u8 gText_SideQuestMap8[] = _("Route 1, Dock");
+ const u8 gText_SideQuestMap9[] = _("Map 9");
+ const u8 gText_SideQuestMap10[] = _("Map 10");
+ const u8 gText_SideQuestMap11[] = _("Map 11");

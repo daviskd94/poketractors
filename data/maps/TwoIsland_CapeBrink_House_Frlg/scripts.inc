@@ -41,7 +41,7 @@ Text_AllowMeToTeachMonUltimateMove::
 # 21 "data/maps/TwoIsland_CapeBrink_House_Frlg/scripts.pory"
 	.string "Oh! This is the one!\n"
 # 22 "data/maps/TwoIsland_CapeBrink_House_Frlg/scripts.pory"
-	.string "This is the POKéMON!\p"
+	.string "This is the Pokémon!\p"
 # 23 "data/maps/TwoIsland_CapeBrink_House_Frlg/scripts.pory"
 	.string "This {STR_VAR_1} is worthy of\n"
 # 24 "data/maps/TwoIsland_CapeBrink_House_Frlg/scripts.pory"

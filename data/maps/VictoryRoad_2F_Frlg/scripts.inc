@@ -161,7 +161,7 @@ VictoryRoad_2F_Text_DawsonIntro::
 # 81 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 	.string "If you can get through here,\n"
 # 82 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
-	.string "you can go meet the ELITE FOUR.$"
+	.string "you can go meet the Elite Four.$"
 # 83 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 
 # 84 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
@@ -177,15 +177,15 @@ VictoryRoad_2F_Text_DawsonPostBattle::
 # 89 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 	.string "I can beat you when it comes to\n"
 # 90 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
-	.string "knowledge about POKéMON!$"
+	.string "knowledge about Pokémon!$"
 # 91 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 
 # 92 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 VictoryRoad_2F_Text_DaisukeIntro::
 # 93 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
-	.string "This here is VICTORY ROAD.\n"
+	.string "This here is Victory Road.\n"
 # 94 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
-	.string "It's the final test for TRAINERS!$"
+	.string "It's the final test for Trainers!$"
 # 95 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 
 # 96 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
@@ -207,7 +207,7 @@ VictoryRoad_2F_Text_NelsonIntro::
 # 104 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 	.string "Ah, so you wish to challenge the\n"
 # 105 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
-	.string "ELITE FOUR?$"
+	.string "Elite Four?$"
 # 106 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 
 # 107 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
@@ -241,13 +241,13 @@ VictoryRoad_2F_Text_VincentPostBattle::
 # 121 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 	.string "You earned the right to be on\n"
 # 122 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
-	.string "VICTORY ROAD…$"
+	.string "Victory Road…$"
 # 123 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 
 # 124 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 VictoryRoad_2F_Text_GregoryIntro::
 # 125 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
-	.string "Is VICTORY ROAD too tough?$"
+	.string "Is Victory Road too tough?$"
 # 126 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 
 # 127 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
@@ -259,7 +259,7 @@ VictoryRoad_2F_Text_GregoryDefeat::
 # 130 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 VictoryRoad_2F_Text_GregoryPostBattle::
 # 131 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
-	.string "Many TRAINERS give up their\n"
+	.string "Many Trainers give up their\n"
 # 132 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"
 	.string "challenge here and go home.$"
 # 133 "data/maps/VictoryRoad_2F_Frlg/scripts.pory"

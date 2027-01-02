@@ -67,9 +67,9 @@ CinnabarIsland_PokemonLab_Entrance_EventScript_TestingRoomSign::
 # 34 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
 # 35 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
-	.string "It's a photo of BLAINE and\n"
+	.string "It's a photo of Blaine and\n"
 # 36 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
-	.string "MR. FUJI.\p"
+	.string "Mr. Fuji.\p"
 # 37 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 	.string "They're standing shoulder to\n"
 # 38 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
@@ -79,11 +79,11 @@ CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
 # 40 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 CinnabarIsland_PokemonLab_Entrance_Text_StudyMonsExtensively::
 # 41 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
-	.string "We study POKéMON extensively\n"
+	.string "We study Pokémon extensively\n"
 # 42 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 	.string "every day.\p"
 # 43 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
-	.string "People often bring us rare POKéMON\n"
+	.string "People often bring us rare Pokémon\n"
 # 44 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 	.string "for examination.$"
 # 45 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
@@ -91,7 +91,7 @@ CinnabarIsland_PokemonLab_Entrance_Text_StudyMonsExtensively::
 # 46 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::
 # 47 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
-	.string "A photo of the LAB's founder…\n"
+	.string "A photo of the lab's founder…\n"
 # 48 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 	.string "DR. FUJI?!$"
 # 49 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
@@ -99,7 +99,7 @@ CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::
 # 50 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 CinnabarIsland_PokemonLab_Entrance_Text_MeetingRoomSign::
 # 51 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
-	.string "POKéMON LAB\n"
+	.string "Pokémon Lab\n"
 # 52 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 	.string "Meeting Room$"
 # 53 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
@@ -107,7 +107,7 @@ CinnabarIsland_PokemonLab_Entrance_Text_MeetingRoomSign::
 # 54 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 CinnabarIsland_PokemonLab_Entrance_Text_RAndDRoomSign::
 # 55 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
-	.string "POKéMON LAB\n"
+	.string "Pokémon Lab\n"
 # 56 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 	.string "R & D Room$"
 # 57 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
@@ -115,6 +115,6 @@ CinnabarIsland_PokemonLab_Entrance_Text_RAndDRoomSign::
 # 58 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 CinnabarIsland_PokemonLab_Entrance_Text_TestingRoomSign::
 # 59 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
-	.string "POKéMON LAB\n"
+	.string "Pokémon Lab\n"
 # 60 "data/maps/CinnabarIsland_PokemonLab_Entrance_Frlg/scripts.pory"
 	.string "Testing Room$"

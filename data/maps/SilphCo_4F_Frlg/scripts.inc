@@ -95,15 +95,15 @@ SilphCo_4F_Text_TeamRocketIsGone::
 # 48 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 	.string "Huh?\n"
 # 49 "data/maps/SilphCo_4F_Frlg/scripts.pory"
-	.string "TEAM ROCKET is gone?$"
+	.string "Team Rocket is gone?$"
 # 50 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 
 # 51 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 SilphCo_4F_Text_Grunt1Intro::
 # 52 "data/maps/SilphCo_4F_Frlg/scripts.pory"
-	.string "TEAM ROCKET has taken control\n"
+	.string "Team Rocket has taken control\n"
 # 53 "data/maps/SilphCo_4F_Frlg/scripts.pory"
-	.string "of SILPH CO.!$"
+	.string "of Silph Co.!$"
 # 54 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 
 # 55 "data/maps/SilphCo_4F_Frlg/scripts.pory"
@@ -117,13 +117,13 @@ SilphCo_4F_Text_Grunt1PostBattle::
 # 59 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 	.string "Fwahahaha!\n"
 # 60 "data/maps/SilphCo_4F_Frlg/scripts.pory"
-	.string "My BOSS has been after this place!$"
+	.string "My Boss has been after this place!$"
 # 61 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 
 # 62 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 SilphCo_4F_Text_RodneyIntro::
 # 63 "data/maps/SilphCo_4F_Frlg/scripts.pory"
-	.string "My POKéMON is my loyal servant.$"
+	.string "My Pokémon is my loyal servant.$"
 # 64 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 
 # 65 "data/maps/SilphCo_4F_Frlg/scripts.pory"
@@ -131,7 +131,7 @@ SilphCo_4F_Text_RodneyDefeat::
 # 66 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 	.string "Darn!\n"
 # 67 "data/maps/SilphCo_4F_Frlg/scripts.pory"
-	.string "You weak POKéMON!$"
+	.string "You weak Pokémon!$"
 # 68 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 
 # 69 "data/maps/SilphCo_4F_Frlg/scripts.pory"
@@ -141,7 +141,7 @@ SilphCo_4F_Text_RodneyPostBattle::
 # 71 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 	.string "locked.\p"
 # 72 "data/maps/SilphCo_4F_Frlg/scripts.pory"
-	.string "It takes a CARD KEY to open the\n"
+	.string "It takes a Card Key to open the\n"
 # 73 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 	.string "doors here.$"
 # 74 "data/maps/SilphCo_4F_Frlg/scripts.pory"
@@ -161,12 +161,12 @@ SilphCo_4F_Text_Grunt2Defeat::
 # 81 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 SilphCo_4F_Text_Grunt2PostBattle::
 # 82 "data/maps/SilphCo_4F_Frlg/scripts.pory"
-	.string "I better tell the BOSS on 11F!$"
+	.string "I better tell the Boss on 11F!$"
 # 83 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 
 # 84 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 SilphCo_4F_Text_FloorSign::
 # 85 "data/maps/SilphCo_4F_Frlg/scripts.pory"
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. HEAD Office\n"
 # 86 "data/maps/SilphCo_4F_Frlg/scripts.pory"
 	.string "4F$"

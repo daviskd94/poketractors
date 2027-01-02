@@ -25,7 +25,7 @@ Route2_ViridianForest_SouthEntrance_EventScript_Woman2::
 # 13 "data/maps/Route2_ViridianForest_SouthEntrance_Frlg/scripts.pory"
 Route2_ViridianForest_SouthEntrance_Text_ForestIsMaze::
 # 14 "data/maps/Route2_ViridianForest_SouthEntrance_Frlg/scripts.pory"
-	.string "Are you going to VIRIDIAN FOREST?\n"
+	.string "Are you going to Viridian Forest?\n"
 # 15 "data/maps/Route2_ViridianForest_SouthEntrance_Frlg/scripts.pory"
 	.string "It's a natural maze in there.\l"
 # 16 "data/maps/Route2_ViridianForest_SouthEntrance_Frlg/scripts.pory"
@@ -35,7 +35,7 @@ Route2_ViridianForest_SouthEntrance_Text_ForestIsMaze::
 # 18 "data/maps/Route2_ViridianForest_SouthEntrance_Frlg/scripts.pory"
 Route2_ViridianForest_SouthEntrance_Text_RattataHasWickedBite::
 # 19 "data/maps/Route2_ViridianForest_SouthEntrance_Frlg/scripts.pory"
-	.string "RATTATA may be small, but don't\n"
+	.string "Rattata may be small, but don't\n"
 # 20 "data/maps/Route2_ViridianForest_SouthEntrance_Frlg/scripts.pory"
 	.string "underestimate its wicked bite.\p"
 # 21 "data/maps/Route2_ViridianForest_SouthEntrance_Frlg/scripts.pory"

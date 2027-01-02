@@ -187,7 +187,7 @@ FiveIsland_MemorialPillar_Text_MiloDefeat::
 # 94 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 FiveIsland_MemorialPillar_Text_MiloPostBattle::
 # 95 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
-	.string "You can fly to FOUR ISLAND from\n"
+	.string "You can fly to Four Island from\n"
 # 96 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 	.string "here.$"
 # 97 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
@@ -243,7 +243,7 @@ FiveIsland_MemorialPillar_Text_HaroldPostBattle::
 # 122 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 	.string "It fills me with happiness when\n"
 # 123 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
-	.string "bird POKéMON beg playfully…$"
+	.string "bird Pokémon beg playfully…$"
 # 124 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 
 # 125 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
@@ -257,13 +257,13 @@ FiveIsland_MemorialPillar_Text_YourMonsLookHealthy::
 # 129 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 	.string "Hello…\n"
 # 130 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
-	.string "Your POKéMON look healthy…$"
+	.string "Your Pokémon look healthy…$"
 # 131 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 
 # 132 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 FiveIsland_MemorialPillar_Text_ThisIsWhereIBuriedMyOnix::
 # 133 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
-	.string "This is where I buried my ONIX…\n"
+	.string "This is where I buried my Onix…\n"
 # 134 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 	.string "It was named TECTONIX…$"
 # 135 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
@@ -275,7 +275,7 @@ FiveIsland_MemorialPillar_Text_HereLiesTectonixLemonadeOffering::
 # 138 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 	.string "on a boulder.\p"
 # 139 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
-	.string "There is a LEMONADE placed as an\n"
+	.string "There is a Lemonade placed as an\n"
 # 140 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 	.string "offering in front of the grave.$"
 # 141 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
@@ -285,13 +285,13 @@ FiveIsland_MemorialPillar_Text_LeaveAnotherLemonadeOffering::
 # 143 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 	.string "Would you like to leave another\n"
 # 144 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
-	.string "LEMONADE as an offering?$"
+	.string "Lemonade as an offering?$"
 # 145 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 
 # 146 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade::
 # 147 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
-	.string "{PLAYER} placed a can of LEMONADE\n"
+	.string "{PLAYER} placed a can of Lemonade\n"
 # 148 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 	.string "in front of the grave.$"
 # 149 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
@@ -319,7 +319,7 @@ FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis::
 # 160 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo::
 # 161 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
-	.string "Please be good to your POKéMON,\n"
+	.string "Please be good to your Pokémon,\n"
 # 162 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"
 	.string "too.$"
 # 163 "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.pory"

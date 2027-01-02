@@ -635,7 +635,7 @@ Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
 # 318 "data/maps/Route110_TrickHouseEnd/scripts.pory"
 	.string "Actually there are two--\n"
 # 319 "data/maps/Route110_TrickHouseEnd/scripts.pory"
-	.string "a RED TENT and a BLUE TENT.\l"
+	.string "a Red Tent and a Blue Tent.\l"
 # 320 "data/maps/Route110_TrickHouseEnd/scripts.pory"
 	.string "Which do you prefer?$"
 # 321 "data/maps/Route110_TrickHouseEnd/scripts.pory"

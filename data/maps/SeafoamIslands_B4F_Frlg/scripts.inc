@@ -405,7 +405,7 @@ Text_RockSlideTeach::
 # 203 "data/maps/SeafoamIslands_B4F_Frlg/scripts.pory"
 	.string "You don't seem to be scared.\n"
 # 204 "data/maps/SeafoamIslands_B4F_Frlg/scripts.pory"
-	.string "Want to try using ROCK SLIDE?$"
+	.string "Want to try using Rock Slide?$"
 # 205 "data/maps/SeafoamIslands_B4F_Frlg/scripts.pory"
 
 # 206 "data/maps/SeafoamIslands_B4F_Frlg/scripts.pory"
@@ -417,9 +417,9 @@ Text_RockSlideDeclined::
 # 209 "data/maps/SeafoamIslands_B4F_Frlg/scripts.pory"
 Text_RockSlideWhichMon::
 # 210 "data/maps/SeafoamIslands_B4F_Frlg/scripts.pory"
-	.string "Which POKéMON should I teach\n"
+	.string "Which Pokémon should I teach\n"
 # 211 "data/maps/SeafoamIslands_B4F_Frlg/scripts.pory"
-	.string "ROCK SLIDE?$"
+	.string "Rock Slide?$"
 # 212 "data/maps/SeafoamIslands_B4F_Frlg/scripts.pory"
 
 # 213 "data/maps/SeafoamIslands_B4F_Frlg/scripts.pory"

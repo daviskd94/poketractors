@@ -29,7 +29,7 @@ SixIsland_GreenPath_Text_JaclynIntro::
 # 15 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
 	.string "I was envisioning my house, but\n"
 # 16 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
-	.string "this is where I TELEPORT?$"
+	.string "this is where I Teleport?$"
 # 17 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
 
 # 18 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
@@ -43,7 +43,7 @@ SixIsland_GreenPath_Text_JaclynPostBattle::
 # 22 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
 	.string "I am so scatterbrained!\p"
 # 23 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
-	.string "I need to focus so I can TELEPORT\n"
+	.string "I need to focus so I can Teleport\n"
 # 24 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
 	.string "properly to my house!$"
 # 25 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
@@ -51,14 +51,14 @@ SixIsland_GreenPath_Text_JaclynPostBattle::
 # 26 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
 SixIsland_GreenPath_Text_LeftRouteSign::
 # 27 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
-	.string "GREEN PATH\n"
+	.string "Green Path\n"
 # 28 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
-	.string "PATTERN BUSH AHEAD$"
+	.string "Pattern Bush AHEAD$"
 # 29 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
 
 # 30 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
 SixIsland_GreenPath_Text_RightRouteSign::
 # 31 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
-	.string "GREEN PATH\n"
+	.string "Green Path\n"
 # 32 "data/maps/SixIsland_GreenPath_Frlg/scripts.pory"
 	.string "Think Green, Keep Nature Clean!$"

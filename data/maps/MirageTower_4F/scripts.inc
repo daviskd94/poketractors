@@ -123,34 +123,34 @@ MirageTower_4F_EventScript_CollapseMirageTower::
 # 62 "data/maps/MirageTower_4F/scripts.pory"
 MirageTower_4F_Text_TakeRootFossil:
 # 63 "data/maps/MirageTower_4F/scripts.pory"
-	.string "You found the ROOT FOSSIL.\p"
+	.string "You found the Root Fossil.\p"
 # 64 "data/maps/MirageTower_4F/scripts.pory"
-	.string "If this FOSSIL is taken, the ground\n"
+	.string "If this Fossil is taken, the ground\n"
 # 65 "data/maps/MirageTower_4F/scripts.pory"
 	.string "around it will likely crumble away…\p"
 # 66 "data/maps/MirageTower_4F/scripts.pory"
-	.string "Take the ROOT FOSSIL anyway?$"
+	.string "Take the Root Fossil anyway?$"
 # 67 "data/maps/MirageTower_4F/scripts.pory"
 
 # 68 "data/maps/MirageTower_4F/scripts.pory"
 MirageTower_4F_Text_LeftRootFossilAlone:
 # 69 "data/maps/MirageTower_4F/scripts.pory"
-	.string "{PLAYER} left the ROOT FOSSIL alone.$"
+	.string "{PLAYER} left the Root Fossil alone.$"
 # 70 "data/maps/MirageTower_4F/scripts.pory"
 
 # 71 "data/maps/MirageTower_4F/scripts.pory"
 MirageTower_4F_Text_TakeClawFossil:
 # 72 "data/maps/MirageTower_4F/scripts.pory"
-	.string "You found the CLAW FOSSIL.\p"
+	.string "You found the Claw Fossil.\p"
 # 73 "data/maps/MirageTower_4F/scripts.pory"
-	.string "If this FOSSIL is taken, the ground\n"
+	.string "If this Fossil is taken, the ground\n"
 # 74 "data/maps/MirageTower_4F/scripts.pory"
 	.string "around it will likely crumble away…\p"
 # 75 "data/maps/MirageTower_4F/scripts.pory"
-	.string "Take the CLAW FOSSIL anyway?$"
+	.string "Take the Claw Fossil anyway?$"
 # 76 "data/maps/MirageTower_4F/scripts.pory"
 
 # 77 "data/maps/MirageTower_4F/scripts.pory"
 MirageTower_4F_Text_LeaveClawFossilAlone:
 # 78 "data/maps/MirageTower_4F/scripts.pory"
-	.string "{PLAYER} left the CLAW FOSSIL alone.$"
+	.string "{PLAYER} left the Claw Fossil alone.$"

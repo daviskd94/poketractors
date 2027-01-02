@@ -17,7 +17,7 @@ Route8_EventScript_UndergroundPathSign::
 # 9 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_AidanIntro::
 # 10 "data/maps/Route8_Frlg/scripts.pory"
-	.string "You look good at POKéMON, but how\n"
+	.string "You look good at Pokémon, but how\n"
 # 11 "data/maps/Route8_Frlg/scripts.pory"
 	.string "is your chemistry grade?$"
 # 12 "data/maps/Route8_Frlg/scripts.pory"
@@ -75,7 +75,7 @@ Route8_Text_GlennDefeat::
 # 38 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_GlennPostBattle::
 # 39 "data/maps/Route8_Frlg/scripts.pory"
-	.string "Go with GRIMER first…and…\n"
+	.string "Go with Grimer first…and…\n"
 # 40 "data/maps/Route8_Frlg/scripts.pory"
 	.string "…and…then…$"
 # 41 "data/maps/Route8_Frlg/scripts.pory"
@@ -97,7 +97,7 @@ Route8_Text_PaigeDefeat::
 # 49 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_PaigePostBattle::
 # 50 "data/maps/Route8_Frlg/scripts.pory"
-	.string "When POKéMON grow up, they get\n"
+	.string "When Pokémon grow up, they get\n"
 # 51 "data/maps/Route8_Frlg/scripts.pory"
 	.string "ugly! They shouldn't evolve.$"
 # 52 "data/maps/Route8_Frlg/scripts.pory"
@@ -105,7 +105,7 @@ Route8_Text_PaigePostBattle::
 # 53 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_LeslieIntro::
 # 54 "data/maps/Route8_Frlg/scripts.pory"
-	.string "School is fun, but so are POKéMON.$"
+	.string "School is fun, but so are Pokémon.$"
 # 55 "data/maps/Route8_Frlg/scripts.pory"
 
 # 56 "data/maps/Route8_Frlg/scripts.pory"
@@ -125,13 +125,13 @@ Route8_Text_LesliePostBattle::
 # 63 "data/maps/Route8_Frlg/scripts.pory"
 	.string "We're stuck here because of the\n"
 # 64 "data/maps/Route8_Frlg/scripts.pory"
-	.string "gates at SAFFRON.$"
+	.string "gates at Saffron.$"
 # 65 "data/maps/Route8_Frlg/scripts.pory"
 
 # 66 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_AndreaIntro::
 # 67 "data/maps/Route8_Frlg/scripts.pory"
-	.string "MEOWTH is so cute, meow, meow,\n"
+	.string "Meowth is so cute, meow, meow,\n"
 # 68 "data/maps/Route8_Frlg/scripts.pory"
 	.string "meow!$"
 # 69 "data/maps/Route8_Frlg/scripts.pory"
@@ -145,7 +145,7 @@ Route8_Text_AndreaDefeat::
 # 73 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_AndreaPostBattle::
 # 74 "data/maps/Route8_Frlg/scripts.pory"
-	.string "I think PIDGEY and RATTATA are\n"
+	.string "I think Pidgey and Rattata are\n"
 # 75 "data/maps/Route8_Frlg/scripts.pory"
 	.string "cute, too!$"
 # 76 "data/maps/Route8_Frlg/scripts.pory"
@@ -163,13 +163,13 @@ Route8_Text_MeganDefeat::
 # 82 "data/maps/Route8_Frlg/scripts.pory"
 	.string "Look what you did to my poor, cute\n"
 # 83 "data/maps/Route8_Frlg/scripts.pory"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 # 84 "data/maps/Route8_Frlg/scripts.pory"
 
 # 85 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_MeganPostBattle::
 # 86 "data/maps/Route8_Frlg/scripts.pory"
-	.string "SAFFRON's gatekeeper won't let us\n"
+	.string "Saffron's gatekeeper won't let us\n"
 # 87 "data/maps/Route8_Frlg/scripts.pory"
 	.string "go through.\p"
 # 88 "data/maps/Route8_Frlg/scripts.pory"
@@ -193,7 +193,7 @@ Route8_Text_RichDefeat::
 # 97 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_RichPostBattle::
 # 98 "data/maps/Route8_Frlg/scripts.pory"
-	.string "Playing games and POKéMON are like\n"
+	.string "Playing games and Pokémon are like\n"
 # 99 "data/maps/Route8_Frlg/scripts.pory"
 	.string "eating peanuts! I just can't stop!$"
 # 100 "data/maps/Route8_Frlg/scripts.pory"
@@ -203,7 +203,7 @@ Route8_Text_JuliaIntro::
 # 102 "data/maps/Route8_Frlg/scripts.pory"
 	.string "What's a cute, round, and fluffy\n"
 # 103 "data/maps/Route8_Frlg/scripts.pory"
-	.string "POKéMON?$"
+	.string "Pokémon?$"
 # 104 "data/maps/Route8_Frlg/scripts.pory"
 
 # 105 "data/maps/Route8_Frlg/scripts.pory"
@@ -211,17 +211,17 @@ Route8_Text_JuliaDefeat::
 # 106 "data/maps/Route8_Frlg/scripts.pory"
 	.string "Stop!\p"
 # 107 "data/maps/Route8_Frlg/scripts.pory"
-	.string "Don't be so mean to my CLEFAIRY!$"
+	.string "Don't be so mean to my Clefairy!$"
 # 108 "data/maps/Route8_Frlg/scripts.pory"
 
 # 109 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_JuliaPostBattle::
 # 110 "data/maps/Route8_Frlg/scripts.pory"
-	.string "I read that CLEFAIRY evolves when\n"
+	.string "I read that Clefairy evolves when\n"
 # 111 "data/maps/Route8_Frlg/scripts.pory"
-	.string "it's exposed to a MOON STONE.\p"
+	.string "it's exposed to a Moon Stone.\p"
 # 112 "data/maps/Route8_Frlg/scripts.pory"
-	.string "I read that in a POKéMON JOURNAL.\n"
+	.string "I read that in a Pokémon Journal.\n"
 # 113 "data/maps/Route8_Frlg/scripts.pory"
 	.string "I wonder if it's true?$"
 # 114 "data/maps/Route8_Frlg/scripts.pory"
@@ -229,15 +229,15 @@ Route8_Text_JuliaPostBattle::
 # 115 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_UndergroundPathSign::
 # 116 "data/maps/Route8_Frlg/scripts.pory"
-	.string "UNDERGROUND PATH\n"
+	.string "Underground Path\n"
 # 117 "data/maps/Route8_Frlg/scripts.pory"
-	.string "CELADON CITY - LAVENDER TOWN$"
+	.string "Celadon City - Lavender Town$"
 # 118 "data/maps/Route8_Frlg/scripts.pory"
 
 # 119 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_EliIntro::
 # 120 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ELI: Twin power is fantastic.\n"
+	.string "Eli: Twin power is fantastic.\n"
 # 121 "data/maps/Route8_Frlg/scripts.pory"
 	.string "Did you know?$"
 # 122 "data/maps/Route8_Frlg/scripts.pory"
@@ -245,7 +245,7 @@ Route8_Text_EliIntro::
 # 123 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_EliDefeat::
 # 124 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ELI: But…\n"
+	.string "Eli: But…\n"
 # 125 "data/maps/Route8_Frlg/scripts.pory"
 	.string "We used our twin power…$"
 # 126 "data/maps/Route8_Frlg/scripts.pory"
@@ -253,23 +253,23 @@ Route8_Text_EliDefeat::
 # 127 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_EliPostBattle::
 # 128 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ELI: I caught my POKéMON with\n"
+	.string "Eli: I caught my Pokémon with\n"
 # 129 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ANNE!$"
+	.string "Anne!$"
 # 130 "data/maps/Route8_Frlg/scripts.pory"
 
 # 131 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_EliNotEnoughMons::
 # 132 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ELI: We can't battle if you don't\n"
+	.string "Eli: We can't battle if you don't\n"
 # 133 "data/maps/Route8_Frlg/scripts.pory"
-	.string "have two POKéMON.$"
+	.string "have two Pokémon.$"
 # 134 "data/maps/Route8_Frlg/scripts.pory"
 
 # 135 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_AnneIntro::
 # 136 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ANNE: We'll shock you with our twin\n"
+	.string "Anne: We'll shock you with our twin\n"
 # 137 "data/maps/Route8_Frlg/scripts.pory"
 	.string "power!$"
 # 138 "data/maps/Route8_Frlg/scripts.pory"
@@ -277,23 +277,23 @@ Route8_Text_AnneIntro::
 # 139 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_AnneDefeat::
 # 140 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ANNE: Our twin power…$"
+	.string "Anne: Our twin power…$"
 # 141 "data/maps/Route8_Frlg/scripts.pory"
 
 # 142 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_AnnePostBattle::
 # 143 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ANNE: I'm raising POKéMON with\n"
+	.string "Anne: I'm raising Pokémon with\n"
 # 144 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ELI.$"
+	.string "Eli.$"
 # 145 "data/maps/Route8_Frlg/scripts.pory"
 
 # 146 "data/maps/Route8_Frlg/scripts.pory"
 Route8_Text_AnneNotEnoughMons::
 # 147 "data/maps/Route8_Frlg/scripts.pory"
-	.string "ANNE: Hi, hi! Let's battle!\n"
+	.string "Anne: Hi, hi! Let's battle!\n"
 # 148 "data/maps/Route8_Frlg/scripts.pory"
-	.string "But bring two POKéMON.$"
+	.string "But bring two Pokémon.$"
 # 149 "data/maps/Route8_Frlg/scripts.pory"
 
 # 150 "data/maps/Route8_Frlg/scripts.pory"

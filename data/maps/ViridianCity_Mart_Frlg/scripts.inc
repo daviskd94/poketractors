@@ -175,13 +175,13 @@ ViridianCity_Mart_Text_YouCameFromPallet::
 # 88 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 	.string "Hey!\n"
 # 89 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
-	.string "You came from PALLET TOWN?$"
+	.string "You came from Pallet Town?$"
 # 90 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 
 # 91 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 ViridianCity_Mart_Text_TakeThisToProfOak::
 # 92 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
-	.string "You know PROF. OAK, right?\p"
+	.string "You know Prof. Oak, right?\p"
 # 93 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 	.string "His order came in.\n"
 # 94 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
@@ -191,9 +191,9 @@ ViridianCity_Mart_Text_TakeThisToProfOak::
 # 96 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 ViridianCity_Mart_Text_ReceivedOaksParcelFromClerk::
 # 97 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
-	.string "{PLAYER} received OAK'S PARCEL\n"
+	.string "{PLAYER} received Oak's Parcel\n"
 # 98 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
-	.string "from the POKéMON MART clerk.$"
+	.string "from the Pokémon Mart clerk.$"
 # 99 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 
 # 100 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
@@ -201,7 +201,7 @@ ViridianCity_Mart_Text_SayHiToOakForMe::
 # 101 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 	.string "Okay, thanks! Please say hi to\n"
 # 102 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
-	.string "PROF. OAK for me, too.$"
+	.string "Prof. Oak for me, too.$"
 # 103 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 
 # 104 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
@@ -217,6 +217,6 @@ ViridianCity_Mart_Text_GotToBuySomePotions::
 # 109 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 	.string "I've got to buy some POTIONS.\p"
 # 110 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
-	.string "You never know when your POKéMON\n"
+	.string "You never know when your Pokémon\n"
 # 111 "data/maps/ViridianCity_Mart_Frlg/scripts.pory"
 	.string "will need quick healing.$"

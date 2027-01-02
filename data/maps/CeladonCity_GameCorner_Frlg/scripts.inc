@@ -937,7 +937,7 @@ CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
 # 469 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "Welcome!\p"
 # 470 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "You can exchange your COINS for\n"
+	.string "You can exchange your Coins for\n"
 # 471 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "fabulous prizes next door.$"
 # 472 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -945,9 +945,9 @@ CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
 # 473 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_WelcomeBuySomeCoins::
 # 474 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "Welcome to ROCKET GAME CORNER!\p"
+	.string "Welcome to Rocket Game Corner!\p"
 # 475 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "Do you need some game COINS?\n"
+	.string "Do you need some game Coins?\n"
 # 476 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "Would you like to buy some?$"
 # 477 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -965,7 +965,7 @@ CeladonCity_GameCorner_Text_SorryDontHaveCoinCase::
 # 483 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "Oh, I'm sorry.\n"
 # 484 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "You don't have a COIN CASE.$"
+	.string "You don't have a Coin Case.$"
 # 485 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 486 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -973,13 +973,13 @@ CeladonCity_GameCorner_Text_CoinCaseIsFull::
 # 487 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "Whoops!\n"
 # 488 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "Your COIN CASE is full.$"
+	.string "Your Coin Case is full.$"
 # 489 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 490 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_CantAffordCoins::
 # 491 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "You can't afford the COINS.$"
+	.string "You can't afford the Coins.$"
 # 492 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 493 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -987,7 +987,7 @@ CeladonCity_GameCorner_Text_HereAreYourCoins::
 # 494 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "Thank you.\n"
 # 495 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "Here are your COINS!$"
+	.string "Here are your Coins!$"
 # 496 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 497 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -997,7 +997,7 @@ CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace::
 # 499 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "It's rumored that this place is run\n"
 # 500 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "by TEAM ROCKET.$"
+	.string "by Team Rocket.$"
 # 501 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 502 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1017,7 +1017,7 @@ CeladonCity_GameCorner_Text_DoYouWantToPlay::
 # 509 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_Received10CoinsFromMan::
 # 510 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "{PLAYER} received 10 COINS\n"
+	.string "{PLAYER} received 10 Coins\n"
 # 511 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "from the man.$"
 # 512 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1025,7 +1025,7 @@ CeladonCity_GameCorner_Text_Received10CoinsFromMan::
 # 513 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_DontNeedMyCoins::
 # 514 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "You don't need my COINS!$"
+	.string "You don't need my Coins!$"
 # 515 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 516 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1053,11 +1053,11 @@ CeladonCity_GameCorner_Text_GymGuyAdvice::
 # 527 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "champ in the making!\p"
 # 528 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "CELADON GYM's LEADER is ERIKA.\p"
+	.string "Celadon Gym's Leader is Erika.\p"
 # 529 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "She is a user of GRASS-type\n"
+	.string "She is a user of Grass-type\n"
 # 530 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "POKéMON, and at one with nature.\p"
+	.string "Pokémon, and at one with nature.\p"
 # 531 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "She might appear docile because of\n"
 # 532 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1071,9 +1071,9 @@ CeladonCity_GameCorner_Text_GymGuyAdvice::
 # 536 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_RareMonsForCoins::
 # 537 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "They offer rare POKéMON that can\n"
+	.string "They offer rare Pokémon that can\n"
 # 538 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "be exchanged for your COINS.\p"
+	.string "be exchanged for your Coins.\p"
 # 539 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "But, I just can't seem to win!$"
 # 540 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1091,13 +1091,13 @@ CeladonCity_GameCorner_Text_WantSomeCoins::
 # 546 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "What's up?\n"
 # 547 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "Want some COINS?$"
+	.string "Want some Coins?$"
 # 548 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 549 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_Received20CoinsFromNiceGuy::
 # 550 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "{PLAYER} received 20 COINS\n"
+	.string "{PLAYER} received 20 Coins\n"
 # 551 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "from the nice guy.$"
 # 552 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1105,15 +1105,15 @@ CeladonCity_GameCorner_Text_Received20CoinsFromNiceGuy::
 # 553 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_YouHaveLotsOfCoins::
 # 554 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "You have lots of COINS!$"
+	.string "You have lots of Coins!$"
 # 555 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 556 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_NeedMoreCoinsForMonIWant::
 # 557 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "Darn! I need more COINS for the\n"
+	.string "Darn! I need more Coins for the\n"
 # 558 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "POKéMON I want!$"
+	.string "Pokémon I want!$"
 # 559 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 560 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1121,13 +1121,13 @@ CeladonCity_GameCorner_Text_HereAreSomeCoinsShoo::
 # 561 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "Hey, what? You're throwing me off!\n"
 # 562 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "Here are some COINS, so shoo!$"
+	.string "Here are some Coins, so shoo!$"
 # 563 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 564 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_Received20CoinsFromMan::
 # 565 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "{PLAYER} received 20 COINS\n"
+	.string "{PLAYER} received 20 Coins\n"
 # 566 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "from the man.$"
 # 567 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1137,7 +1137,7 @@ CeladonCity_GameCorner_Text_YouveGotPlentyCoins::
 # 569 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "You've got plenty of your own\n"
 # 570 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "COINS!$"
+	.string "Coins!$"
 # 571 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 572 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1165,11 +1165,11 @@ CeladonCity_GameCorner_Text_GruntDefeat::
 # 583 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_GruntPostBattle::
 # 584 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "The TEAM ROCKET HIDEOUT might\n"
+	.string "The Team Rocket Hideout might\n"
 # 585 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "be discovered!\p"
 # 586 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "I better tell BOSS!$"
+	.string "I better tell Boss!$"
 # 587 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 588 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1185,7 +1185,7 @@ CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt::
 # 593 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 CeladonCity_GameCorner_Text_CoinCaseIsRequired::
 # 594 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "A COIN CASE is required…$"
+	.string "A Coin Case is required…$"
 # 595 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 596 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
@@ -1193,7 +1193,7 @@ CeladonCity_GameCorner_Text_DontHaveCoinCase::
 # 597 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 	.string "Oops!\n"
 # 598 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
-	.string "Don't have the COIN CASE!$"
+	.string "Don't have the Coin Case!$"
 # 599 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"
 
 # 600 "data/maps/CeladonCity_GameCorner_Frlg/scripts.pory"

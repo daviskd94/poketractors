@@ -17,6 +17,6 @@ Route7_EventScript_UndergroundPathSign::
 # 9 "data/maps/Route7_Frlg/scripts.pory"
 Route7_Text_UndergroundPathSign::
 # 10 "data/maps/Route7_Frlg/scripts.pory"
-	.string "UNDERGROUND PATH\n"
+	.string "Underground Path\n"
 # 11 "data/maps/Route7_Frlg/scripts.pory"
-	.string "CELADON CITY - LAVENDER TOWN$"
+	.string "Celadon City - Lavender Town$"

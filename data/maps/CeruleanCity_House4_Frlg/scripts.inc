@@ -237,7 +237,7 @@ CeruleanCity_House4_Text_IncredibleNewsHaveBerries::
 # 119 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
 	.string "Thanks for sharing this fantastic\n"
 # 120 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
-	.string "news. Have a bunch of BERRIES!$"
+	.string "news. Have a bunch of Berries!$"
 # 121 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
 
 # 122 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
@@ -283,7 +283,7 @@ CeruleanCity_House4_Text_MagnificentNewsSpreadHaveBerries::
 # 142 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
 	.string "appreciation from me and the news.\p"
 # 143 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
-	.string "I'll give you more BERRIES than\n"
+	.string "I'll give you more Berries than\n"
 # 144 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
 	.string "I usually do.$"
 # 145 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
@@ -303,6 +303,6 @@ CeruleanCity_House4_Text_EnjoyingMyselfWithAllSortsOfNews::
 # 152 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
 CeruleanCity_House4_Text_YourBerryPouchIsFull::
 # 153 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
-	.string "Hm? Your BERRY POUCH is full.\n"
+	.string "Hm? Your Berry Pouch is full.\n"
 # 154 "data/maps/CeruleanCity_House4_Frlg/scripts.pory"
 	.string "My gift remains ungiven, then.$"

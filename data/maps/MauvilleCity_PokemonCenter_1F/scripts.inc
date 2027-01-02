@@ -85,9 +85,9 @@ MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
 # 43 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
 # 44 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"
-	.string "When I accessed the RECORD CORNER,\n"
+	.string "When I accessed the RECORD Corner,\n"
 # 45 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"
-	.string "the data for what's hot in DEWFORD\l"
+	.string "the data for what's hot in Dewford\l"
 # 46 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"
 	.string "got updated.\p"
 # 47 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"
@@ -99,9 +99,9 @@ MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
 # 50 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
 # 51 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"
-	.string "A RECORD CORNER opened upstairs in\n"
+	.string "A RECORD Corner opened upstairs in\n"
 # 52 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"
-	.string "the POKéMON CENTER.\p"
+	.string "the Pokémon Center.\p"
 # 53 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"
 	.string "I don't know what it's about, but it\n"
 # 54 "data/maps/MauvilleCity_PokemonCenter_1F/scripts.pory"

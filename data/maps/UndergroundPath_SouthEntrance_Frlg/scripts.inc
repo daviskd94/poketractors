@@ -19,4 +19,4 @@ UndergroundPath_SouthEntrance_Text_PeopleLoseThingsInTheDarkness::
 # 10 "data/maps/UndergroundPath_SouthEntrance_Frlg/scripts.pory"
 	.string "People often lose things in the\n"
 # 11 "data/maps/UndergroundPath_SouthEntrance_Frlg/scripts.pory"
-	.string "darkness of the UNDERGROUND PATH.$"
+	.string "darkness of the Underground Path.$"

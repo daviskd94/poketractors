@@ -43,7 +43,7 @@ ThreeIsland_BondBridge_Text_NikkiPostBattle::
 # 22 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 	.string "Perhaps that reek is your sweaty\n"
 # 23 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "POKéMON's body odor…$"
+	.string "Pokémon's body odor…$"
 # 24 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 25 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
@@ -59,7 +59,7 @@ ThreeIsland_BondBridge_Text_VioletDefeat::
 # 30 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 	.string "You're raising some wonderful\n"
 # 31 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 32 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 33 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
@@ -67,7 +67,7 @@ ThreeIsland_BondBridge_Text_VioletPostBattle::
 # 34 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 	.string "If you keep going this way, you'll\n"
 # 35 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "eventually reach BERRY FOREST.$"
+	.string "eventually reach Berry Forest.$"
 # 36 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 37 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
@@ -99,7 +99,7 @@ ThreeIsland_BondBridge_Text_AlexisIntro::
 # 50 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 	.string "Yay, yay!\n"
 # 51 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 # 52 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 53 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
@@ -135,7 +135,7 @@ ThreeIsland_BondBridge_Text_TishaDefeat::
 # 68 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_TishaPostBattle::
 # 69 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "A POKéMON bit through my \n"
+	.string "A Pokémon bit through my \n"
 # 70 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 	.string "swimsuit.\p"
 # 71 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
@@ -145,23 +145,23 @@ ThreeIsland_BondBridge_Text_TishaPostBattle::
 # 73 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_JoyIntro::
 # 74 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "JOY: We'll teach you what our\n"
+	.string "Joy: We'll teach you what our\n"
 # 75 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "favorite POKéMON is!$"
+	.string "favorite Pokémon is!$"
 # 76 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 77 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_JoyDefeat::
 # 78 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "JOY: Ohh…\n"
+	.string "Joy: Ohh…\n"
 # 79 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "MEG!$"
+	.string "Meg!$"
 # 80 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 81 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_JoyPostBattle::
 # 82 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "JOY: Wasn't that fun?\n"
+	.string "Joy: Wasn't that fun?\n"
 # 83 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 	.string "I hope we can battle again!$"
 # 84 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
@@ -169,56 +169,56 @@ ThreeIsland_BondBridge_Text_JoyPostBattle::
 # 85 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_JoyNotEnoughMons::
 # 86 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "JOY: I really want to battle with\n"
+	.string "Joy: I really want to battle with\n"
 # 87 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "MEG.\p"
+	.string "Meg.\p"
 # 88 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "One POKéMON isn't enough.$"
+	.string "One Pokémon isn't enough.$"
 # 89 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 90 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_MegIntro::
 # 91 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "MEG: We'll show you our favorite\n"
+	.string "Meg: We'll show you our favorite\n"
 # 92 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 93 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 94 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_MegDefeat::
 # 95 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "MEG: Ohh…\n"
+	.string "Meg: Ohh…\n"
 # 96 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "JOY!$"
+	.string "Joy!$"
 # 97 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 98 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_MegPostBattle::
 # 99 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "MEG: JOY, wasn't that fun?$"
+	.string "Meg: Joy, wasn't that fun?$"
 # 100 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 101 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_MegNotEnoughMons::
 # 102 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "MEG: I want to battle together\n"
+	.string "Meg: I want to battle together\n"
 # 103 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "with JOY.\p"
+	.string "with Joy.\p"
 # 104 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "One POKéMON isn't enough.$"
+	.string "One Pokémon isn't enough.$"
 # 105 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 106 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_BerryForestAhead::
 # 107 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "BERRY FOREST AHEAD$"
+	.string "Berry Forest AHEAD$"
 # 108 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 
 # 109 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 ThreeIsland_BondBridge_Text_BondBridgeSign::
 # 110 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "BOND BRIDGE\n"
+	.string "Bond Bridge\n"
 # 111 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
 	.string "Please be quiet when crossing.\p"
 # 112 "data/maps/ThreeIsland_BondBridge_Frlg/scripts.pory"
-	.string "BERRY FOREST AHEAD$"
+	.string "Berry Forest AHEAD$"

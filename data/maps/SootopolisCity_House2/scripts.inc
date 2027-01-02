@@ -43,7 +43,7 @@ SootopolisCity_House2_EventScript_DontKnowAboutOrbs::
 # 22 "data/maps/SootopolisCity_House2/scripts.pory"
 SootopolisCity_House2_Text_DidYouKnowAboutMtPyreOrbs:
 # 23 "data/maps/SootopolisCity_House2/scripts.pory"
-	.string "MT. PYRE…\p"
+	.string "Mt. Pyre…\p"
 # 24 "data/maps/SootopolisCity_House2/scripts.pory"
 	.string "At its peak are two orbs placed side\n"
 # 25 "data/maps/SootopolisCity_House2/scripts.pory"

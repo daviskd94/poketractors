@@ -85,10 +85,10 @@ CeruleanCity_House3_EventScript_AlreadyTraded::
 # 43 "data/maps/CeruleanCity_House3_Frlg/scripts.pory"
 CeruleanCity_House3_Text_PleaseTradeWithMyHusband::
 # 44 "data/maps/CeruleanCity_House3_Frlg/scripts.pory"
-	.string "My husband likes trading POKéMON.\p"
+	.string "My husband likes trading Pokémon.\p"
 # 45 "data/maps/CeruleanCity_House3_Frlg/scripts.pory"
-	.string "You're collecting POKéMON for your\n"
+	.string "You're collecting Pokémon for your\n"
 # 46 "data/maps/CeruleanCity_House3_Frlg/scripts.pory"
-	.string "POKéDEX, aren't you?\p"
+	.string "Pokédex, aren't you?\p"
 # 47 "data/maps/CeruleanCity_House3_Frlg/scripts.pory"
 	.string "Would you please trade with him?$"

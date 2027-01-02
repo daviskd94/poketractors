@@ -138,6 +138,11 @@ script NorthCampus_Library_ProfessorHanzneestoz {
     lock
     faceplayer
     setspeaker(SP_NAME_HANZNEESTOZ)
+    // Older saves may have received the assignment before these two steps were wired up.
+    if(flag(FLAG_FIELDSTONE_CAVERN_ENTER)) {
+        subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW)
+        subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_LIBRARY)
+    }
     if(flag(FLAG_POST_PROFESSOR_HANZNEESTOZ) == TRUE || var(VAR_NORTH_CAMPUS_STATE) > NORTH_CAMPUS_STATE_CAVERN_REVIEW) {
         checkplayergender()
         if (var(VAR_RESULT) == MALE) {
@@ -197,12 +202,14 @@ script NorthCampus_Library_ProfessorHanzneestoz {
         msgbox(format("Ahh, guten tag, Frau {PLAYER}!\pYou are here for the review, ja?\pVunderbar!\pNow, as you know, I am Professor Hanzneestoz.\pI am specialist in subterranenan studies, expert in fossil research, and part-time enthusiast of yelling “AH-HAH!” vhen I make a discovery!\pZis ist completely normal scientific behavior, ja?\pNow, today's review ist simple.\pYou vill be exploring der little cave to the vest of Main Hall.\pInside, you vill retrieve a rope I have hidden!\pNow, be very, very careful, Frau {PLAYER}, as falling into holes ist NOT on ze syllabus!\pVe had an incident last year zat resulted in a student losing his eyebrows!\pYour mission ist to retrieve ze rope and show me here in ze Library!\pGot it?\nVunderbar!\pNow, off you go!"))
     }
     closemessage
+    // Ready, Set, Throw may already be done; also catch up an older save.
     subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW)
+    subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_LIBRARY)
+    setflag(FLAG_FIELDSTONE_CAVERN_ENTER)
     playse(SE_DEX_SEARCH)
     msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}Subterranean Hunt{COLOR DARK_GRAY} is now active."))
     waitse
     openquestmenu_active
-    setflag(FLAG_FIELDSTONE_CAVERN_ENTER)
     release
     closemessage
     }

@@ -105,7 +105,7 @@ ShoalCave_LowTideLowerRoom_Text_CanOvercomeColdWithFocus:
 # 53 "data/maps/ShoalCave_LowTideLowerRoom/scripts.pory"
 	.string "But with focus, one can overcome!\p"
 # 54 "data/maps/ShoalCave_LowTideLowerRoom/scripts.pory"
-	.string "With this FOCUS BAND, buckle down and\n"
+	.string "With this Focus Band, buckle down and\n"
 # 55 "data/maps/ShoalCave_LowTideLowerRoom/scripts.pory"
 	.string "withstand the cold!$"
 # 56 "data/maps/ShoalCave_LowTideLowerRoom/scripts.pory"

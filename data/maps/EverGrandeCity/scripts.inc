@@ -53,22 +53,22 @@ EverGrandeCity_EventScript_SetVisitedEverGrande::
 # 27 "data/maps/EverGrandeCity/scripts.pory"
 EverGrandeCity_Text_EnteringVictoryRoad:
 # 28 "data/maps/EverGrandeCity/scripts.pory"
-	.string "ENTERING VICTORY ROAD$"
+	.string "ENTERING Victory Road$"
 # 29 "data/maps/EverGrandeCity/scripts.pory"
 
 # 30 "data/maps/EverGrandeCity/scripts.pory"
 EverGrandeCity_Text_EnteringPokemonLeague:
 # 31 "data/maps/EverGrandeCity/scripts.pory"
-	.string "ENTERING POKéMON LEAGUE\n"
+	.string "ENTERING Pokémon League\n"
 # 32 "data/maps/EverGrandeCity/scripts.pory"
-	.string "CENTER GATE$"
+	.string "Center GATE$"
 # 33 "data/maps/EverGrandeCity/scripts.pory"
 
 # 34 "data/maps/EverGrandeCity/scripts.pory"
 EverGrandeCity_Text_CitySign:
 # 35 "data/maps/EverGrandeCity/scripts.pory"
-	.string "EVER GRANDE CITY\p"
+	.string "Ever Grande City\p"
 # 36 "data/maps/EverGrandeCity/scripts.pory"
 	.string "“The paradise of flowers, the sea,\n"
 # 37 "data/maps/EverGrandeCity/scripts.pory"
-	.string "and POKéMON.”$"
+	.string "and Pokémon.”$"

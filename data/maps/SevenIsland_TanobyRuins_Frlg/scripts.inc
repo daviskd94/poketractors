@@ -25,7 +25,7 @@ SevenIsland_TanobyRuins_Text_BrandonDefeat::
 # 13 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 SevenIsland_TanobyRuins_Text_BrandonPostBattle::
 # 14 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
-	.string "The TANOBY RUINS date back at\n"
+	.string "The Tanoby Ruins date back at\n"
 # 15 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 	.string "least 1,500 years.\p"
 # 16 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
@@ -37,7 +37,7 @@ SevenIsland_TanobyRuins_Text_BrandonPostBattle::
 # 19 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 SevenIsland_TanobyRuins_Text_BenjaminIntro::
 # 20 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
-	.string "A mystic POKéMON is said to sleep\n"
+	.string "A mystic Pokémon is said to sleep\n"
 # 21 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 	.string "inside here.$"
 # 22 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
@@ -57,13 +57,13 @@ SevenIsland_TanobyRuins_Text_BenjaminPostBattle::
 # 29 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 	.string "Might they be the resting places\n"
 # 30 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
-	.string "of other mystic POKéMON?$"
+	.string "of other mystic Pokémon?$"
 # 31 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 
 # 32 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 SevenIsland_TanobyRuins_Text_EdnaIntro::
 # 33 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
-	.string "CLIFFORD is teaching me how to\n"
+	.string "Clifford is teaching me how to\n"
 # 34 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 	.string "paint.$"
 # 35 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
@@ -83,7 +83,7 @@ SevenIsland_TanobyRuins_Text_EdnaPostBattle::
 # 42 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 	.string "old building.\p"
 # 43 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
-	.string "So CLIFFORD brought me here.$"
+	.string "So Clifford brought me here.$"
 # 44 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 
 # 45 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
@@ -103,7 +103,7 @@ SevenIsland_TanobyRuins_Text_CliffordDefeat::
 # 52 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 SevenIsland_TanobyRuins_Text_CliffordPostBattle::
 # 53 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
-	.string "Ah, so you are studying POKéMON\n"
+	.string "Ah, so you are studying Pokémon\n"
 # 54 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"
 	.string "on your own…\p"
 # 55 "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.pory"

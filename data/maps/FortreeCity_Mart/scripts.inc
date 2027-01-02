@@ -81,13 +81,13 @@ FortreeCity_Mart_EventScript_Boy::
 # 41 "data/maps/FortreeCity_Mart/scripts.pory"
 FortreeCity_Mart_Text_SuperRepelBetter:
 # 42 "data/maps/FortreeCity_Mart/scripts.pory"
-	.string "SUPER REPEL lasts a long time,\n"
+	.string "Super Repel lasts a long time,\n"
 # 43 "data/maps/FortreeCity_Mart/scripts.pory"
 	.string "and it gets the job done.\p"
 # 44 "data/maps/FortreeCity_Mart/scripts.pory"
 	.string "It's much better than an ordinary\n"
 # 45 "data/maps/FortreeCity_Mart/scripts.pory"
-	.string "REPEL.$"
+	.string "Repel.$"
 # 46 "data/maps/FortreeCity_Mart/scripts.pory"
 
 # 47 "data/maps/FortreeCity_Mart/scripts.pory"
@@ -105,6 +105,6 @@ FortreeCity_Mart_Text_StockUpOnItems:
 # 53 "data/maps/FortreeCity_Mart/scripts.pory"
 FortreeCity_Mart_Text_RareCandyMakesMonGrow:
 # 54 "data/maps/FortreeCity_Mart/scripts.pory"
-	.string "A RARE CANDY makes a POKéMON grow\n"
+	.string "A Rare Candy makes a Pokémon grow\n"
 # 55 "data/maps/FortreeCity_Mart/scripts.pory"
 	.string "immediately by one level.$"

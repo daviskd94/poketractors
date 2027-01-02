@@ -2983,17 +2983,18 @@ static const struct OamData sOamData_LastUsedBall =
     .affineParam = 0,
 };
 
+static const struct SpritePalette sSpritePalette_BattleHint =
+{
+    sAbilityPopUpPalette, TAG_BATTLE_HINT_PAL
+};
+
 static const struct SpriteTemplate sSpriteTemplate_LastUsedBallWindow =
 {
     .tileTag = TAG_LAST_BALL_WINDOW,
-    .paletteTag = TAG_ABILITY_POP_UP,
+    .paletteTag = TAG_BATTLE_HINT_PAL,
     .oam = &sOamData_LastUsedBall,
     .callback = SpriteCB_LastUsedBallWin
 };
-
-// bwBattleUI
-//#define MOVE_INFO_WINDOW_TAG 0xE722
-#define BATTLE_STATUS_HINT_WINDOW_TAG 0xE723
 
 static const struct OamData sOamData_MoveInfoWindow =
 {
@@ -3015,7 +3016,7 @@ static const struct OamData sOamData_MoveInfoWindow =
 static const struct SpriteTemplate sSpriteTemplate_MoveInfoWindow =
 {
     .tileTag = MOVE_INFO_WINDOW_TAG,
-    .paletteTag = TAG_ABILITY_POP_UP,
+    .paletteTag = TAG_BATTLE_HINT_PAL,
     .oam = &sOamData_MoveInfoWindow,
     .callback = SpriteCB_MoveInfoWin
 };
@@ -3034,7 +3035,7 @@ static const struct SpriteSheet sSpriteSheet_BattleStatusWindow =
 static const struct SpriteTemplate sSpriteTemplate_BattleStatusHint =
 {
     .tileTag = BATTLE_STATUS_HINT_WINDOW_TAG,
-    .paletteTag = TAG_ABILITY_POP_UP,
+    .paletteTag = (BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES) ? TAG_BW_WINDOW_PAL : TAG_BATTLE_HINT_PAL,
     .oam = &sOamData_MoveInfoWindow,
     .callback = SpriteCB_BattleStatusHint
 };
@@ -3077,10 +3078,17 @@ static const struct SpriteSheet sSpriteSheet_MoveInfoWindow =
 #define BATTLE_SPRITE_HINT_Y_SINGLE 92
 #define BATTLE_SPRITE_HINT_Y_DOUBLE 102
 
+// BW last-ball window rises into the native hint's position.
+// In singles stack the hint above it; in doubles place it beside it.
+#define BATTLE_SPRITE_HINT_Y_BW_WITH_BALL 58
+#define BATTLE_SPRITE_HINT_Y_BW_DOUBLE 96
+#define BATTLE_SPRITE_HINT_X_BW_DOUBLE_WITH_BALL 48
+
 #define sHide  data[0]
 #define sTimer  data[1]
 #define sMoving data[2]
 #define sBounce data[3] // 0 = Bounce down; 1 = Bounce up
+#define sHintTargetX data[4]
 
 #define sState     data[0]
 #define sSameBall  data[1]
@@ -3111,6 +3119,53 @@ static bool32 ShouldUseDoublesBattleStatusHintPosition(void)
     return CanThrowLastUsedBall();
 }
 
+// A BW window can still be sliding out when the next window is created.
+// Free a palette only after every window that uses it has released its tiles.
+void TryFreeBattleHintPalettes(void)
+{
+    bool32 hasWindows = GetSpriteTileStartByTag(TAG_LAST_BALL_WINDOW) != 0xFFFF
+                     || GetSpriteTileStartByTag(MOVE_INFO_WINDOW_TAG) != 0xFFFF;
+    bool32 hasStatus = GetSpriteTileStartByTag(BATTLE_STATUS_HINT_WINDOW_TAG) != 0xFFFF;
+
+    if (!hasWindows && !hasStatus)
+    {
+        if (BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES)
+            FreeSpritePaletteByTag(TAG_BW_WINDOW_PAL);
+        else
+            FreeSpritePaletteByTag(TAG_BATTLE_HINT_PAL);
+    }
+}
+
+static u32 CreateBattleHintSprite(const struct SpriteSheet *sheet, const struct SpriteTemplate *template, s16 x, s16 y, u32 subpriority)
+{
+    u32 paletteIndex;
+
+    if (template->paletteTag == TAG_BW_WINDOW_PAL)
+        paletteIndex = BattleUI_LoadSpritePalette(BUI_SPRITE_PAL_TEXTBOX_0, TAG_BW_WINDOW_PAL);
+    else
+        paletteIndex = LoadSpritePalette(&sSpritePalette_BattleHint);
+
+    if (paletteIndex == 0xFF)
+        return MAX_SPRITES;
+
+    if (GetSpriteTileStartByTag(sheet->tag) == 0xFFFF)
+        LoadSpriteSheet(sheet);
+
+    if (GetSpriteTileStartByTag(sheet->tag) == 0xFFFF)
+    {
+        TryFreeBattleHintPalettes();
+        return MAX_SPRITES;
+    }
+
+    u32 spriteId = CreateSpriteUnchecked(template, x, y, subpriority);
+    if (spriteId == MAX_SPRITES)
+    {
+        FreeSpriteTilesByTag(sheet->tag);
+        TryFreeBattleHintPalettes();
+    }
+    return spriteId;
+}
+
 void TryAddLastUsedBallItemSprites(void)
 {
     if (B_LAST_USED_BALL == FALSE)
@@ -3132,56 +3187,65 @@ void TryAddLastUsedBallItemSprites(void)
     if (!CanThrowLastUsedBall())
         return;
         
-    // start bwBattleUI
-    if (BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES)
-    {
-        // window
-        if (gBattleStruct->ballSpriteIds[1] == MAX_SPRITES)
-            gBattleStruct->ballSpriteIds[1] = BattleUI_CreateLastBallTriggerSprite();
-
-        gSprites[gBattleStruct->ballSpriteIds[1]].sHide = FALSE;
-        if (gBattleStruct->moveInfoSpriteId != MAX_SPRITES)
-            gSprites[gBattleStruct->moveInfoSpriteId].sHide = TRUE;
-
-        // icon
-        if (gBattleStruct->ballSpriteIds[0] == MAX_SPRITES)
-            gBattleStruct->ballSpriteIds[0] = AddItemIconSprite(102, 102, gBallToDisplay);
-
-        BattleUI_SetLastBallIconAttributes(&gSprites[gBattleStruct->ballSpriteIds[0]]);
-        gLastUsedBallMenuPresent = TRUE;
-        return;
-    }
-    // end bwBattleUI
-
-    // ball
-    if (gBattleStruct->ballSpriteIds[0] == MAX_SPRITES)
-    {
-        gBattleStruct->ballSpriteIds[0] = AddItemIconSprite(102, 102, gBallToDisplay);
-        if (gBattleStruct->ballSpriteIds[0] != MAX_SPRITES)
-        {
-            gSprites[gBattleStruct->ballSpriteIds[0]].x = LAST_USED_BALL_X_0;
-            gSprites[gBattleStruct->ballSpriteIds[0]].y = LAST_USED_BALL_Y;
-            gSprites[gBattleStruct->ballSpriteIds[0]].sHide = FALSE;
-            gLastUsedBallMenuPresent = TRUE;
-            gSprites[gBattleStruct->ballSpriteIds[0]].callback = SpriteCB_LastUsedBall;
-        }
-    }
-
-    // window
-    LoadSpritePalette(&sSpritePalette_AbilityPopUp);
-    if (GetSpriteTileStartByTag(TAG_LAST_BALL_WINDOW) == 0xFFFF)
-        LoadSpriteSheet(&sSpriteSheet_LastUsedBallWindow);
+    bool32 useBwWindows = BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES;
 
     if (gBattleStruct->ballSpriteIds[1] == MAX_SPRITES)
     {
-        gBattleStruct->ballSpriteIds[1] = CreateSprite(&sSpriteTemplate_LastUsedBallWindow,
-                                                       LAST_BALL_WIN_X_0,
-                                                       LAST_USED_WIN_Y, 5);
-        gSprites[gBattleStruct->ballSpriteIds[1]].sHide = FALSE;
-        gSprites[gBattleStruct->moveInfoSpriteId].sHide = TRUE;
-        gLastUsedBallMenuPresent = TRUE;
+        if (useBwWindows)
+            gBattleStruct->ballSpriteIds[1] = BattleUI_CreateLastBallTriggerSprite();
+        else
+            gBattleStruct->ballSpriteIds[1] = CreateBattleHintSprite(&sSpriteSheet_LastUsedBallWindow,
+                &sSpriteTemplate_LastUsedBallWindow, LAST_BALL_WIN_X_0, LAST_USED_WIN_Y, 5);
     }
-    if (B_LAST_USED_BALL_CYCLE == TRUE)
+    if (gBattleStruct->ballSpriteIds[1] == MAX_SPRITES)
+    {
+        if (gBattleStruct->ballSpriteIds[0] != MAX_SPRITES)
+            gSprites[gBattleStruct->ballSpriteIds[0]].sHide = TRUE;
+        gLastUsedBallMenuPresent = FALSE;
+        return;
+    }
+
+    if (gBattleStruct->ballSpriteIds[0] == MAX_SPRITES)
+    {
+        // AddItemIconSprite does not report palette allocation failure.
+        if (IndexOfSpritePaletteTag(102) != 0xFF || IndexOfSpritePaletteTag(TAG_NONE) != 0xFF)
+            gBattleStruct->ballSpriteIds[0] = AddItemIconSprite(102, 102, gBallToDisplay);
+
+        if (gBattleStruct->ballSpriteIds[0] == MAX_SPRITES
+         || GetSpriteTileStartByTag(102) == 0xFFFF
+         || IndexOfSpritePaletteTag(102) == 0xFF)
+        {
+            if (gBattleStruct->ballSpriteIds[0] != MAX_SPRITES)
+                DestroyLastUsedBallGfx(&gSprites[gBattleStruct->ballSpriteIds[0]]);
+            else
+            {
+                FreeSpriteTilesByTag(102);
+                FreeSpritePaletteByTag(102);
+            }
+            DestroyLastUsedBallWinGfx(&gSprites[gBattleStruct->ballSpriteIds[1]]);
+            gLastUsedBallMenuPresent = FALSE;
+            return;
+        }
+    }
+
+    if (useBwWindows)
+    {
+        BattleUI_SetLastBallIconAttributes(&gSprites[gBattleStruct->ballSpriteIds[0]]);
+    }
+    else
+    {
+        gSprites[gBattleStruct->ballSpriteIds[0]].x = LAST_USED_BALL_X_0;
+        gSprites[gBattleStruct->ballSpriteIds[0]].y = LAST_USED_BALL_Y;
+        gSprites[gBattleStruct->ballSpriteIds[0]].sHide = FALSE;
+        gSprites[gBattleStruct->ballSpriteIds[0]].callback = SpriteCB_LastUsedBall;
+    }
+
+    gSprites[gBattleStruct->ballSpriteIds[1]].sHide = FALSE;
+    if (gBattleStruct->moveInfoSpriteId != MAX_SPRITES)
+        gSprites[gBattleStruct->moveInfoSpriteId].sHide = TRUE;
+    gLastUsedBallMenuPresent = TRUE;
+
+    if (!useBwWindows && B_LAST_USED_BALL_CYCLE == TRUE)
         ArrowsChangeColorLastBallCycle(0); //Default the arrows to be invisible
 }
 
@@ -3191,9 +3255,7 @@ void DestroyLastUsedBallWinGfx(struct Sprite *sprite)
 // end bwBattleUI
 {
     FreeSpriteTilesByTag(TAG_LAST_BALL_WINDOW);
-    if (GetSpriteTileStartByTag(MOVE_INFO_WINDOW_TAG) == 0xFFFF
-     && GetSpriteTileStartByTag(BATTLE_STATUS_HINT_WINDOW_TAG) == 0xFFFF)
-        FreeSpritePaletteByTag(TAG_ABILITY_POP_UP);
+    TryFreeBattleHintPalettes();
     DestroySprite(sprite);
     gBattleStruct->ballSpriteIds[1] = MAX_SPRITES;
 }
@@ -3217,31 +3279,23 @@ void TryToAddMoveInfoWindow(void)
     if (B_MOVE_DESCRIPTION_BUTTON == L_BUTTON && gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A)
         return;
 
-    // start bwBattleUI
-    if (BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES)
-    {
-        if (gBattleStruct->moveInfoSpriteId == MAX_SPRITES)
-            gBattleStruct->moveInfoSpriteId = BattleUI_CreateMoveInfoTriggerSprite();
-
-        gSprites[gBattleStruct->moveInfoSpriteId].sHide = FALSE;
-        return;
-    }
-    // end bwBattleUI
-
-    LoadSpritePalette(&sSpritePalette_AbilityPopUp);
-    if (GetSpriteTileStartByTag(MOVE_INFO_WINDOW_TAG) == 0xFFFF)
-        LoadSpriteSheet(&sSpriteSheet_MoveInfoWindow);
-
     if (gBattleStruct->moveInfoSpriteId == MAX_SPRITES)
     {
-        gBattleStruct->moveInfoSpriteId = CreateSprite(&sSpriteTemplate_MoveInfoWindow, LAST_BALL_WIN_X_0, LAST_USED_WIN_Y + 32, 6);
-        gSprites[gBattleStruct->moveInfoSpriteId].sHide = FALSE;
+        if (BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES)
+            gBattleStruct->moveInfoSpriteId = BattleUI_CreateMoveInfoTriggerSprite();
+        else
+            gBattleStruct->moveInfoSpriteId = CreateBattleHintSprite(&sSpriteSheet_MoveInfoWindow,
+                &sSpriteTemplate_MoveInfoWindow, LAST_BALL_WIN_X_0, LAST_USED_WIN_Y + 32, 6);
     }
+
+    if (gBattleStruct->moveInfoSpriteId != MAX_SPRITES)
+        gSprites[gBattleStruct->moveInfoSpriteId].sHide = FALSE;
 }
 
 void TryToHideMoveInfoWindow(void)
 {
-    gSprites[gBattleStruct->moveInfoSpriteId].sHide = TRUE;
+    if (gBattleStruct->moveInfoSpriteId != MAX_SPRITES)
+        gSprites[gBattleStruct->moveInfoSpriteId].sHide = TRUE;
 }
 
 void TryToAddBattleStatusHint(void)
@@ -3252,18 +3306,39 @@ void TryToAddBattleStatusHint(void)
     if (B_BATTLE_INFO_BUTTON == L_BUTTON && gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A)
         return;
 
-    LoadSpritePalette(&sSpritePalette_AbilityPopUp);
-    if (GetSpriteTileStartByTag(BATTLE_STATUS_HINT_WINDOW_TAG) == 0xFFFF)
-        LoadSpriteSheet(&sSpriteSheet_BattleStatusWindow);
+    s16 targetX = BATTLE_SPRITE_HINT_X_F;
+    s16 y = ShouldUseDoublesBattleStatusHintPosition() ? BATTLE_SPRITE_HINT_Y_DOUBLE : BATTLE_SPRITE_HINT_Y_SINGLE;
+
+    if (BW_BATTLE_UI && BW_BATTLE_UI_WINDOW_SPRITES)
+    {
+        bool32 hasBallWindow = gLastUsedBallMenuPresent && gBattleStruct->ballSpriteIds[1] != MAX_SPRITES;
+        if (IsDoubleBattle())
+        {
+            y = BATTLE_SPRITE_HINT_Y_BW_DOUBLE;
+            if (hasBallWindow)
+                targetX = BATTLE_SPRITE_HINT_X_BW_DOUBLE_WITH_BALL;
+        }
+        else
+        {
+            y = hasBallWindow ? BATTLE_SPRITE_HINT_Y_BW_WITH_BALL : BATTLE_SPRITE_HINT_Y_SINGLE;
+        }
+    }
 
     if (gBattleStruct->battleStatusHintSpriteId == MAX_SPRITES)
     {
-        s16 y = ShouldUseDoublesBattleStatusHintPosition() ? BATTLE_SPRITE_HINT_Y_DOUBLE : BATTLE_SPRITE_HINT_Y_SINGLE;
-        gBattleStruct->battleStatusHintSpriteId = CreateSprite(&sSpriteTemplate_BattleStatusHint,
-                                                               BATTLE_SPRITE_HINT_X_0,
-                                                               y,
-                                                               6);
-        gSprites[gBattleStruct->battleStatusHintSpriteId].sHide = FALSE;
+        s16 x = targetX == BATTLE_SPRITE_HINT_X_F ? BATTLE_SPRITE_HINT_X_0 : targetX;
+        gBattleStruct->battleStatusHintSpriteId = CreateBattleHintSprite(&sSpriteSheet_BattleStatusWindow,
+            &sSpriteTemplate_BattleStatusHint, x, y, 6);
+    }
+
+    if (gBattleStruct->battleStatusHintSpriteId != MAX_SPRITES)
+    {
+        struct Sprite *sprite = &gSprites[gBattleStruct->battleStatusHintSpriteId];
+        sprite->y = y;
+        sprite->sHintTargetX = targetX;
+        sprite->sHide = FALSE;
+        if (targetX != BATTLE_SPRITE_HINT_X_F || sprite->x > targetX)
+            sprite->x = targetX;
     }
 }
 
@@ -3273,9 +3348,7 @@ void DestroyMoveInfoWinGfx(struct Sprite *sprite)
 // end bwBattleUI
 {
     FreeSpriteTilesByTag(MOVE_INFO_WINDOW_TAG);
-    if (GetSpriteTileStartByTag(TAG_LAST_BALL_WINDOW) == 0xFFFF
-     && GetSpriteTileStartByTag(BATTLE_STATUS_HINT_WINDOW_TAG) == 0xFFFF)
-        FreeSpritePaletteByTag(TAG_ABILITY_POP_UP);
+    TryFreeBattleHintPalettes();
     DestroySprite(sprite);
     gBattleStruct->moveInfoSpriteId = MAX_SPRITES;
 }
@@ -3283,9 +3356,7 @@ void DestroyMoveInfoWinGfx(struct Sprite *sprite)
 static void DestroyBattleStatusHintGfx(struct Sprite *sprite)
 {
     FreeSpriteTilesByTag(BATTLE_STATUS_HINT_WINDOW_TAG);
-    if (GetSpriteTileStartByTag(TAG_LAST_BALL_WINDOW) == 0xFFFF
-     && GetSpriteTileStartByTag(MOVE_INFO_WINDOW_TAG) == 0xFFFF)
-        FreeSpritePaletteByTag(TAG_ABILITY_POP_UP);
+    TryFreeBattleHintPalettes();
     DestroySprite(sprite);
     gBattleStruct->battleStatusHintSpriteId = MAX_SPRITES;
 }
@@ -3346,6 +3417,14 @@ static void SpriteCB_MoveInfoWin(struct Sprite *sprite)
 
 static void SpriteCB_BattleStatusHint(struct Sprite *sprite)
 {
+    // The doubles layout is beside the ball window. Don't slide across it.
+    if (sprite->sHintTargetX != BATTLE_SPRITE_HINT_X_F)
+    {
+        if (sprite->sHide)
+            DestroyBattleStatusHintGfx(sprite);
+        return;
+    }
+
     if (sprite->sHide)
     {
         if (sprite->x != BATTLE_SPRITE_HINT_X_0)
@@ -3365,9 +3444,6 @@ static void TryHideOrRestoreLastUsedBall(u8 caseId)
 {
     if (B_LAST_USED_BALL == FALSE)
         return;
-    if (gBattleStruct->ballSpriteIds[0] == MAX_SPRITES)
-        return;
-
     switch (caseId)
     {
     case 0: // hide
@@ -3397,10 +3473,8 @@ static void TryHideBattleInfoMenu()
 
 void TryHideLastUsedBallAndBattleInfoMenu(void)
 {
-    if (B_LAST_USED_BALL_BUTTON == L_BUTTON && gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A)
-        return;
-
-    if (B_LAST_USED_BALL == TRUE)
+    if (B_LAST_USED_BALL == TRUE
+     && !(B_LAST_USED_BALL_BUTTON == L_BUTTON && gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A))
         TryHideOrRestoreLastUsedBall(0);
 
     if (B_INFO_ENABLED == TRUE)
@@ -3415,7 +3489,7 @@ void TryRestoreLastUsedBall(void)
     if (B_LAST_USED_BALL_BUTTON == L_BUTTON && gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A)
         return;
 
-    if (gBattleStruct->ballSpriteIds[0] != MAX_SPRITES)
+    if (gBattleStruct->ballSpriteIds[0] != MAX_SPRITES && gBattleStruct->ballSpriteIds[1] != MAX_SPRITES)
         TryHideOrRestoreLastUsedBall(1);
     else
         TryAddLastUsedBallItemSprites();

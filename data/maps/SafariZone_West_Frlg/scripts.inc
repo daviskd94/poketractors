@@ -41,7 +41,7 @@ SafariZone_West_EventScript_AreaSign::
 # 21 "data/maps/SafariZone_West_Frlg/scripts.pory"
 SafariZone_West_Text_RestHouse::
 # 22 "data/maps/SafariZone_West_Frlg/scripts.pory"
-	.string "REST HOUSE$"
+	.string "REST house$"
 # 23 "data/maps/SafariZone_West_Frlg/scripts.pory"
 
 # 24 "data/maps/SafariZone_West_Frlg/scripts.pory"
@@ -49,9 +49,9 @@ SafariZone_West_Text_PleaseFindWardensLostTeeth::
 # 25 "data/maps/SafariZone_West_Frlg/scripts.pory"
 	.string "REQUEST NOTICE\p"
 # 26 "data/maps/SafariZone_West_Frlg/scripts.pory"
-	.string "Please find the SAFARI WARDEN's\n"
+	.string "Please find the Safari WARDEN's\n"
 # 27 "data/maps/SafariZone_West_Frlg/scripts.pory"
-	.string "lost GOLD TEETH.\l"
+	.string "lost Gold Teeth.\l"
 # 28 "data/maps/SafariZone_West_Frlg/scripts.pory"
 	.string "They're around here somewhere.\p"
 # 29 "data/maps/SafariZone_West_Frlg/scripts.pory"
@@ -63,11 +63,11 @@ SafariZone_West_Text_PleaseFindWardensLostTeeth::
 # 32 "data/maps/SafariZone_West_Frlg/scripts.pory"
 SafariZone_West_Text_SearchForSecretHouse::
 # 33 "data/maps/SafariZone_West_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 34 "data/maps/SafariZone_West_Frlg/scripts.pory"
 	.string "Zone Exploration Campaign!\n"
 # 35 "data/maps/SafariZone_West_Frlg/scripts.pory"
-	.string "The Search for the SECRET HOUSE!$"
+	.string "The Search for the SECRET house!$"
 # 36 "data/maps/SafariZone_West_Frlg/scripts.pory"
 
 # 37 "data/maps/SafariZone_West_Frlg/scripts.pory"
@@ -75,4 +75,4 @@ SafariZone_West_Text_AreaSign::
 # 38 "data/maps/SafariZone_West_Frlg/scripts.pory"
 	.string "AREA 3\n"
 # 39 "data/maps/SafariZone_West_Frlg/scripts.pory"
-	.string "EAST: CENTER AREA$"
+	.string "EAST: Center AREA$"

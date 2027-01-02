@@ -33,11 +33,11 @@ SafariZone_West_RestHouse_EventScript_CooltrainerF::
 # 17 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
 SafariZone_West_Text_KogaPatrolsSafariEverySoOften::
 # 18 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
-	.string "The SAFARI ZONE's huge, wouldn't\n"
+	.string "The Safari Zone's huge, wouldn't\n"
 # 19 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
 	.string "you say?\p"
 # 20 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
-	.string "FUCHSIA's GYM LEADER, KOGA, \n"
+	.string "Fuchsia's Gym Leader, Koga, \n"
 # 21 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
 	.string "patrols the grounds every so often.\p"
 # 22 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
@@ -49,7 +49,7 @@ SafariZone_West_Text_KogaPatrolsSafariEverySoOften::
 # 25 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
 SafariZone_West_Text_RocksMakeMonRunButEasierCatch::
 # 26 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
-	.string "Tossing ROCKS at POKéMON might\n"
+	.string "Tossing ROCKS at Pokémon might\n"
 # 27 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
 	.string "make them run, but they'll be\l"
 # 28 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
@@ -59,7 +59,7 @@ SafariZone_West_Text_RocksMakeMonRunButEasierCatch::
 # 30 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
 SafariZone_West_Text_BaitMakesMonStickAround::
 # 31 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
-	.string "Using BAIT will make POKéMON more\n"
+	.string "Using BAIT will make Pokémon more\n"
 # 32 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
 	.string "likely to stick around if they get\l"
 # 33 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
@@ -71,4 +71,4 @@ SafariZone_West_Text_HikedLotsDidntSeeMonIWanted::
 # 36 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
 	.string "I hiked a lot, but I didn't see any\n"
 # 37 "data/maps/SafariZone_West_RestHouse_Frlg/scripts.pory"
-	.string "POKéMON I wanted.$"
+	.string "Pokémon I wanted.$"

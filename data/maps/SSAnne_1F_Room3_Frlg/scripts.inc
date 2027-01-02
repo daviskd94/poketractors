@@ -53,7 +53,7 @@ SSAnne_1F_Room3_Text_CruiseIsElegantAndCozy::
 # 27 "data/maps/SSAnne_1F_Room3_Frlg/scripts.pory"
 SSAnne_1F_Room3_Text_AlwaysTravelWithWigglytuff::
 # 28 "data/maps/SSAnne_1F_Room3_Frlg/scripts.pory"
-	.string "I always travel with WIGGLYTUFF.\n"
+	.string "I always travel with Wigglytuff.\n"
 # 29 "data/maps/SSAnne_1F_Room3_Frlg/scripts.pory"
 	.string "I never leave home without it.$"
 # 30 "data/maps/SSAnne_1F_Room3_Frlg/scripts.pory"
@@ -61,4 +61,4 @@ SSAnne_1F_Room3_Text_AlwaysTravelWithWigglytuff::
 # 31 "data/maps/SSAnne_1F_Room3_Frlg/scripts.pory"
 SSAnne_1F_Room3_Text_Wigglytuff::
 # 32 "data/maps/SSAnne_1F_Room3_Frlg/scripts.pory"
-	.string "WIGGLYTUFF: Puup pupuu!$"
+	.string "Wigglytuff: Puup pupuu!$"

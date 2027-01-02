@@ -269,7 +269,7 @@ Route115_Text_NeverKnowWhenCavePokemonWillAppear:
 # 135 "data/maps/Route115/scripts.pory"
 	.string "on a road.\p"
 # 136 "data/maps/Route115/scripts.pory"
-	.string "You never know when wild POKéMON will\n"
+	.string "You never know when wild Pokémon will\n"
 # 137 "data/maps/Route115/scripts.pory"
 	.string "appear. It's full of suspense.$"
 # 138 "data/maps/Route115/scripts.pory"
@@ -277,14 +277,14 @@ Route115_Text_NeverKnowWhenCavePokemonWillAppear:
 # 139 "data/maps/Route115/scripts.pory"
 Route115_Text_RouteSignRustboro:
 # 140 "data/maps/Route115/scripts.pory"
-	.string "ROUTE 115\n"
+	.string "Route 115\n"
 # 141 "data/maps/Route115/scripts.pory"
-	.string "{DOWN_ARROW} RUSTBORO CITY$"
+	.string "{DOWN_ARROW} Rustboro City$"
 # 142 "data/maps/Route115/scripts.pory"
 
 # 143 "data/maps/Route115/scripts.pory"
 Route115_Text_MeteorFallsSign:
 # 144 "data/maps/Route115/scripts.pory"
-	.string "METEOR FALLS\n"
+	.string "Meteor Falls\n"
 # 145 "data/maps/Route115/scripts.pory"
-	.string "FALLARBOR TOWN THROUGH HERE$"
+	.string "Fallarbor Town THROUGH HERE$"

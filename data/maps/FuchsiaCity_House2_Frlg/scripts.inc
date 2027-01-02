@@ -69,7 +69,7 @@ FuchsiaCity_House2_EventScript_NoRoomForGoodRod::
 # 35 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
 FuchsiaCity_House2_Text_DoYouLikeToFish::
 # 36 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
-	.string "I'm the FISHING GURU's older\n"
+	.string "I'm the Fishing Guru's older\n"
 # 37 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
 	.string "brother.\p"
 # 38 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
@@ -93,9 +93,9 @@ FuchsiaCity_House2_Text_LikeYourStyleTakeThis::
 # 47 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
 FuchsiaCity_House2_Text_ReceivedGoodRod::
 # 48 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
-	.string "{PLAYER} received a GOOD ROD from\n"
+	.string "{PLAYER} received a Good Rod from\n"
 # 49 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
-	.string "the FISHING GURU's brother.$"
+	.string "the Fishing Guru's brother.$"
 # 50 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
 
 # 51 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
@@ -105,13 +105,13 @@ FuchsiaCity_House2_Text_GoodRodCanCatchBetterMons::
 # 53 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
 	.string "It is like the finest poetry.\p"
 # 54 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
-	.string "A crummy OLD ROD could only catch\n"
+	.string "A crummy Old Rod could only catch\n"
 # 55 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
-	.string "MAGIKARP, yes?\p"
+	.string "Magikarp, yes?\p"
 # 56 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
-	.string "But with a GOOD ROD, you can\n"
+	.string "But with a Good Rod, you can\n"
 # 57 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
-	.string "catch much better POKéMON.$"
+	.string "catch much better Pokémon.$"
 # 58 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"
 
 # 59 "data/maps/FuchsiaCity_House2_Frlg/scripts.pory"

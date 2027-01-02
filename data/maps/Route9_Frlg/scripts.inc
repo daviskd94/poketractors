@@ -17,7 +17,7 @@ Route9_EventScript_RouteSign::
 # 9 "data/maps/Route9_Frlg/scripts.pory"
 Route9_Text_AliciaIntro::
 # 10 "data/maps/Route9_Frlg/scripts.pory"
-	.string "You have POKéMON with you!\n"
+	.string "You have Pokémon with you!\n"
 # 11 "data/maps/Route9_Frlg/scripts.pory"
 	.string "You're mine!$"
 # 12 "data/maps/Route9_Frlg/scripts.pory"
@@ -45,7 +45,7 @@ Route9_Text_ChrisIntro::
 # 23 "data/maps/Route9_Frlg/scripts.pory"
 	.string "Who's that walking there with those\n"
 # 24 "data/maps/Route9_Frlg/scripts.pory"
-	.string "good-looking POKéMON?$"
+	.string "good-looking Pokémon?$"
 # 25 "data/maps/Route9_Frlg/scripts.pory"
 
 # 26 "data/maps/Route9_Frlg/scripts.pory"
@@ -63,9 +63,9 @@ Route9_Text_ChrisPostBattle::
 # 32 "data/maps/Route9_Frlg/scripts.pory"
 Route9_Text_DrewIntro::
 # 33 "data/maps/Route9_Frlg/scripts.pory"
-	.string "I'm taking the ROCK TUNNEL to\n"
+	.string "I'm taking the Rock Tunnel to\n"
 # 34 "data/maps/Route9_Frlg/scripts.pory"
-	.string "go to LAVENDER…$"
+	.string "go to Lavender…$"
 # 35 "data/maps/Route9_Frlg/scripts.pory"
 
 # 36 "data/maps/Route9_Frlg/scripts.pory"
@@ -77,7 +77,7 @@ Route9_Text_DrewDefeat::
 # 39 "data/maps/Route9_Frlg/scripts.pory"
 Route9_Text_DrewPostBattle::
 # 40 "data/maps/Route9_Frlg/scripts.pory"
-	.string "Are you off to ROCK TUNNEL, too?$"
+	.string "Are you off to Rock Tunnel, too?$"
 # 41 "data/maps/Route9_Frlg/scripts.pory"
 
 # 42 "data/maps/Route9_Frlg/scripts.pory"
@@ -117,7 +117,7 @@ Route9_Text_JeremyDefeat::
 # 59 "data/maps/Route9_Frlg/scripts.pory"
 	.string "Oh wait.\n"
 # 60 "data/maps/Route9_Frlg/scripts.pory"
-	.string "I'm out of POKéMON!$"
+	.string "I'm out of Pokémon!$"
 # 61 "data/maps/Route9_Frlg/scripts.pory"
 
 # 62 "data/maps/Route9_Frlg/scripts.pory"
@@ -155,7 +155,7 @@ Route9_Text_BrentIntro::
 # 78 "data/maps/Route9_Frlg/scripts.pory"
 	.string "I got up early every day to raise\n"
 # 79 "data/maps/Route9_Frlg/scripts.pory"
-	.string "my POKéMON from cocoons!$"
+	.string "my Pokémon from cocoons!$"
 # 80 "data/maps/Route9_Frlg/scripts.pory"
 
 # 81 "data/maps/Route9_Frlg/scripts.pory"
@@ -201,7 +201,7 @@ Route9_Text_AlanPostBattle::
 # 101 "data/maps/Route9_Frlg/scripts.pory"
 Route9_Text_ConnerIntro::
 # 102 "data/maps/Route9_Frlg/scripts.pory"
-	.string "Go, my super BUG POKéMON!$"
+	.string "Go, my super BUG Pokémon!$"
 # 103 "data/maps/Route9_Frlg/scripts.pory"
 
 # 104 "data/maps/Route9_Frlg/scripts.pory"
@@ -213,7 +213,7 @@ Route9_Text_ConnerDefeat::
 # 107 "data/maps/Route9_Frlg/scripts.pory"
 Route9_Text_ConnerPostBattle::
 # 108 "data/maps/Route9_Frlg/scripts.pory"
-	.string "If you don't like BUG POKéMON,\n"
+	.string "If you don't like BUG Pokémon,\n"
 # 109 "data/maps/Route9_Frlg/scripts.pory"
 	.string "you bug me!$"
 # 110 "data/maps/Route9_Frlg/scripts.pory"
@@ -221,6 +221,6 @@ Route9_Text_ConnerPostBattle::
 # 111 "data/maps/Route9_Frlg/scripts.pory"
 Route9_Text_RouteSign::
 # 112 "data/maps/Route9_Frlg/scripts.pory"
-	.string "ROUTE 9\n"
+	.string "Route 9\n"
 # 113 "data/maps/Route9_Frlg/scripts.pory"
-	.string "CERULEAN CITY - ROCK TUNNEL$"
+	.string "Cerulean City - Rock Tunnel$"

@@ -39,6 +39,6 @@ SSAnne_2F_Room1_Text_SleepingMonLookedLikeThis::
 # 20 "data/maps/SSAnne_2F_Room1_Frlg/scripts.pory"
 	.string "all my travels I've never seen\l"
 # 21 "data/maps/SSAnne_2F_Room1_Frlg/scripts.pory"
-	.string "any POKéMON sleep like this one!\p"
+	.string "any Pokémon sleep like this one!\p"
 # 22 "data/maps/SSAnne_2F_Room1_Frlg/scripts.pory"
 	.string "It was something like this!$"

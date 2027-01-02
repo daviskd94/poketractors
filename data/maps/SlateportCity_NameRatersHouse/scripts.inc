@@ -129,19 +129,19 @@ SlateportCity_NameRatersHouse_EventScript_NewNameDifferent::
 # 65 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 SlateportCity_NameRatersHouse_Text_PleasedToRateMonNickname:
 # 66 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
-	.string "Hi, hi! I'm the NAME RATER!\n"
+	.string "Hi, hi! I'm the name RATER!\n"
 # 67 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 	.string "I'm the fortune-teller of names!\p"
 # 68 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 	.string "I shall be pleased to rate your\n"
 # 69 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
-	.string "POKéMON's nickname.$"
+	.string "Pokémon's nickname.$"
 # 70 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 
 # 71 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 SlateportCity_NameRatersHouse_Text_CritiqueWhichMonNickname:
 # 72 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
-	.string "Which POKéMON's nickname should\n"
+	.string "Which Pokémon's nickname should\n"
 # 73 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 	.string "I critique?$"
 # 74 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
@@ -169,7 +169,7 @@ SlateportCity_NameRatersHouse_Text_WhatShallNewNameBe:
 # 85 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 SlateportCity_NameRatersHouse_Text_MonShallBeKnownAsName:
 # 86 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
-	.string "Done! From now on, this POKéMON\n"
+	.string "Done! From now on, this Pokémon\n"
 # 87 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 	.string "shall be known as {STR_VAR_1}!\p"
 # 88 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
@@ -189,7 +189,7 @@ SlateportCity_NameRatersHouse_Text_DoVisitAgain:
 # 95 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 SlateportCity_NameRatersHouse_Text_NameNoDifferentYetSuperior:
 # 96 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
-	.string "Done! From now on, this POKéMON\n"
+	.string "Done! From now on, this Pokémon\n"
 # 97 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 	.string "shall be known as {STR_VAR_1}!\p"
 # 98 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
@@ -219,4 +219,4 @@ SlateportCity_NameRatersHouse_Text_ThatIsMerelyAnEgg:
 # 110 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
 	.string "Now, now.\n"
 # 111 "data/maps/SlateportCity_NameRatersHouse/scripts.pory"
-	.string "That is merely an EGG!$"
+	.string "That is merely an Egg!$"

@@ -71,7 +71,7 @@ FourIsland_LoreleisHouse_EventScript_Doll::
 # 36 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
 FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
 # 37 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
-	.string "LORELEI: There's something weighing\n"
+	.string "Lorelei: There's something weighing\n"
 # 38 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
 	.string "heavily on my mind.\p"
 # 39 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
@@ -81,7 +81,7 @@ FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
 # 41 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
 	.string "I wouldn't know about it if I were\n"
 # 42 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
-	.string "in the POKéMON LEAGUE.\p"
+	.string "in the Pokémon League.\p"
 # 43 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
 	.string "I wonder if that would make me\n"
 # 44 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
@@ -91,7 +91,7 @@ FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
 # 46 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
 FourIsland_LoreleisHouse_Text_IllReturnToLeagueInShortWhile::
 # 47 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
-	.string "LORELEI: So, you managed to solve\n"
+	.string "Lorelei: So, you managed to solve\n"
 # 48 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
 	.string "all the problems here?\p"
 # 49 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
@@ -103,7 +103,7 @@ FourIsland_LoreleisHouse_Text_IllReturnToLeagueInShortWhile::
 # 52 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
 	.string "Thank you…\p"
 # 53 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
-	.string "I'll return to the POKéMON LEAGUE\n"
+	.string "I'll return to the Pokémon League\n"
 # 54 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
 	.string "in a short while.$"
 # 55 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
@@ -123,4 +123,4 @@ FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
 # 62 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
 # 63 "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.pory"
-	.string "Stuffed POKéMON dolls galore!$"
+	.string "Stuffed Pokémon dolls galore!$"

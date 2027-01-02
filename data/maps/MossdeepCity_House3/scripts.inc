@@ -57,13 +57,13 @@ MossdeepCity_House3_EventScript_DeclineSuperRod::
 # 29 "data/maps/MossdeepCity_House3/scripts.pory"
 MossdeepCity_House3_Text_YouWantSuperRod:
 # 30 "data/maps/MossdeepCity_House3/scripts.pory"
-	.string "Hey there, TRAINER!\n"
+	.string "Hey there, Trainer!\n"
 # 31 "data/maps/MossdeepCity_House3/scripts.pory"
-	.string "A SUPER ROD really is super!\p"
+	.string "A Super Rod really is super!\p"
 # 32 "data/maps/MossdeepCity_House3/scripts.pory"
 	.string "Say all you want, but this baby can\n"
 # 33 "data/maps/MossdeepCity_House3/scripts.pory"
-	.string "catch POKéMON off the seafloor!\p"
+	.string "catch Pokémon off the seafloor!\p"
 # 34 "data/maps/MossdeepCity_House3/scripts.pory"
 	.string "What do you think?\n"
 # 35 "data/maps/MossdeepCity_House3/scripts.pory"
@@ -75,7 +75,7 @@ MossdeepCity_House3_Text_SuperRodIsSuper:
 # 38 "data/maps/MossdeepCity_House3/scripts.pory"
 	.string "You bet, you bet!\n"
 # 39 "data/maps/MossdeepCity_House3/scripts.pory"
-	.string "After all, a SUPER ROD is really super!$"
+	.string "After all, a Super Rod is really super!$"
 # 40 "data/maps/MossdeepCity_House3/scripts.pory"
 
 # 41 "data/maps/MossdeepCity_House3/scripts.pory"
@@ -83,7 +83,7 @@ MossdeepCity_House3_Text_TryDroppingRodInWater:
 # 42 "data/maps/MossdeepCity_House3/scripts.pory"
 	.string "If there's any water, try dropping in\n"
 # 43 "data/maps/MossdeepCity_House3/scripts.pory"
-	.string "your ROD and see what bites!$"
+	.string "your Rod and see what bites!$"
 # 44 "data/maps/MossdeepCity_House3/scripts.pory"
 
 # 45 "data/maps/MossdeepCity_House3/scripts.pory"
@@ -97,6 +97,6 @@ MossdeepCity_House3_Text_DontYouLikeToFish:
 # 49 "data/maps/MossdeepCity_House3/scripts.pory"
 MossdeepCity_House3_Text_GoAfterSeafloorPokemon:
 # 50 "data/maps/MossdeepCity_House3/scripts.pory"
-	.string "Go after the seafloor POKéMON with\n"
+	.string "Go after the seafloor Pokémon with\n"
 # 51 "data/maps/MossdeepCity_House3/scripts.pory"
-	.string "your SUPER ROD.$"
+	.string "your Super Rod.$"

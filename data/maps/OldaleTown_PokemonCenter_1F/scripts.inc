@@ -83,7 +83,7 @@ OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC:
 # 42 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
 	.string "That PC in the corner there is\n"
 # 43 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
-	.string "for any POKéMON TRAINER to use.\p"
+	.string "for any Pokémon Trainer to use.\p"
 # 44 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
 	.string "Naturally, that means you're welcome\n"
 # 45 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
@@ -93,7 +93,7 @@ OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC:
 # 47 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
 OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat:
 # 48 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
-	.string "POKéMON CENTERS are great!\p"
+	.string "Pokémon Centers are great!\p"
 # 49 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
 	.string "You can use their services as much\n"
 # 50 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
@@ -105,7 +105,7 @@ OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat:
 # 53 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
 OldaleTown_PokemonCenter_1F_Text_WirelessClubNotAvailable:
 # 54 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
-	.string "The POKéMON WIRELESS CLUB on\n"
+	.string "The Pokémon Wireless Club on\n"
 # 55 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
 	.string "the second floor was built recently.\p"
 # 56 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
@@ -117,8 +117,8 @@ OldaleTown_PokemonCenter_1F_Text_WirelessClubNotAvailable:
 # 59 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
 OldaleTown_PokemonCenter_1F_Text_TradedInWirelessClub:
 # 60 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
-	.string "The POKéMON WIRELESS CLUB on\n"
+	.string "The Pokémon Wireless Club on\n"
 # 61 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
 	.string "the second floor was built recently.\p"
 # 62 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
-	.string "I traded POKéMON right away.$"
+	.string "I traded Pokémon right away.$"

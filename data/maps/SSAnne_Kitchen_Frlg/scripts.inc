@@ -115,7 +115,7 @@ SSAnne_Kitchen_Text_BusyOutOfTheWay::
 # 58 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
 SSAnne_Kitchen_Text_SawOddBerryInTrash::
 # 59 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
-	.string "I saw an odd BERRY in the trash.\n"
+	.string "I saw an odd Berry in the trash.\n"
 # 60 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
 	.string "I wonder what that was?$"
 # 61 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
@@ -141,13 +141,13 @@ SSAnne_Kitchen_Text_PeelSpudsEveryDay::
 # 71 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
 SSAnne_Kitchen_Text_HearAboutSnorlaxItsAGlutton::
 # 72 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
-	.string "Did you hear about SNORLAX?\n"
+	.string "Did you hear about Snorlax?\n"
 # 73 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
 	.string "It's a glutton.\p"
 # 74 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
-	.string "No other POKéMON eats and sleeps\n"
+	.string "No other Pokémon eats and sleeps\n"
 # 75 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
-	.string "the way SNORLAX can and does!$"
+	.string "the way Snorlax can and does!$"
 # 76 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"
 
 # 77 "data/maps/SSAnne_Kitchen_Frlg/scripts.pory"

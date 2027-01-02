@@ -47,7 +47,7 @@ SSAnne_B1F_Room1_Text_PhillipPostBattle::
 # 24 "data/maps/SSAnne_B1F_Room1_Frlg/scripts.pory"
 	.string "When we're out at sea, jellyfish\n"
 # 25 "data/maps/SSAnne_B1F_Room1_Frlg/scripts.pory"
-	.string "POKéMON sometimes drift by.$"
+	.string "Pokémon sometimes drift by.$"
 # 26 "data/maps/SSAnne_B1F_Room1_Frlg/scripts.pory"
 
 # 27 "data/maps/SSAnne_B1F_Room1_Frlg/scripts.pory"
@@ -59,7 +59,7 @@ SSAnne_B1F_Room1_Text_BarnyIntro::
 # 30 "data/maps/SSAnne_B1F_Room1_Frlg/scripts.pory"
 	.string "or mountains, but stop and chat.\p"
 # 31 "data/maps/SSAnne_B1F_Room1_Frlg/scripts.pory"
-	.string "All my POKéMON are from the sea.$"
+	.string "All my Pokémon are from the sea.$"
 # 32 "data/maps/SSAnne_B1F_Room1_Frlg/scripts.pory"
 
 # 33 "data/maps/SSAnne_B1F_Room1_Frlg/scripts.pory"

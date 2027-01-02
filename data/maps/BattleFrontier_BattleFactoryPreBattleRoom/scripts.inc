@@ -911,13 +911,13 @@ BattleFrontier_BattleFactoryPreBattleRoom_Movement_AttendantReturnToPlayer:
 # 456 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_HoldMonsChooseFromSelection:
 # 457 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "First, we will hold your POKéMON for\n"
+	.string "First, we will hold your Pokémon for\n"
 # 458 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "safekeeping.\p"
 # 459 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "You may then choose from our\n"
 # 460 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "selection of POKéMON.$"
+	.string "selection of Pokémon.$"
 # 461 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 462 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
@@ -925,7 +925,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_LetUsRestoreMons:
 # 463 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "Thank you for competing!\n"
 # 464 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "Let us restore your POKéMON!$"
+	.string "Let us restore your Pokémon!$"
 # 465 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 466 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
@@ -1003,151 +1003,151 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_InvestigatedUpcomingOpponent:
 # 502 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInNormalType:
 # 503 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 504 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the NORMAL type.$"
+	.string "in the handling of the Normal type.$"
 # 505 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 506 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFireType:
 # 507 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 508 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the FIRE type.$"
+	.string "in the handling of the Fire type.$"
 # 509 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 510 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInWaterType:
 # 511 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 512 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the WATER type.$"
+	.string "in the handling of the Water type.$"
 # 513 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 514 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInElectricType:
 # 515 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 516 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the ELECTRIC type.$"
+	.string "in the handling of the Electric type.$"
 # 517 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 518 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGrassType:
 # 519 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 520 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the GRASS type.$"
+	.string "in the handling of the Grass type.$"
 # 521 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 522 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInIceType:
 # 523 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 524 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the ICE type.$"
+	.string "in the handling of the Ice type.$"
 # 525 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 526 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFightingType:
 # 527 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 528 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the FIGHTING type.$"
+	.string "in the handling of the Fighting type.$"
 # 529 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 530 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPoisonType:
 # 531 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 532 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the POISON type.$"
+	.string "in the handling of the Poison type.$"
 # 533 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 534 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGroundType:
 # 535 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 536 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the GROUND type.$"
+	.string "in the handling of the Ground type.$"
 # 537 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 538 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType:
 # 539 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 540 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the FLYING type.$"
+	.string "in the handling of the Flying type.$"
 # 541 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 542 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType:
 # 543 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 544 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the PSYCHIC type.$"
+	.string "in the handling of the Psychic type.$"
 # 545 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 546 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType:
 # 547 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 548 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the BUG type.$"
+	.string "in the handling of the Bug type.$"
 # 549 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 550 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInRockType:
 # 551 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 552 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the ROCK type.$"
+	.string "in the handling of the Rock type.$"
 # 553 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 554 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType:
 # 555 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 556 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the GHOST type.$"
+	.string "in the handling of the Ghost type.$"
 # 557 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 558 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDragonType:
 # 559 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 560 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the DRAGON type.$"
+	.string "in the handling of the Dragon type.$"
 # 561 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 562 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDarkType:
 # 563 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 564 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the DARK type.$"
+	.string "in the handling of the Dark type.$"
 # 565 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 566 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFairyType:
 # 567 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 568 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the FAIRY type.$"
+	.string "in the handling of the Fairy type.$"
 # 569 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 570 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInSteelType:
 # 571 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER is apparently skilled\n"
+	.string "The Trainer is apparently skilled\n"
 # 572 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "in the handling of the STEEL type.$"
+	.string "in the handling of the Steel type.$"
 # 573 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 574 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerHasNoClearFavorite:
 # 575 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The TRAINER appears to have no clear\n"
+	.string "The Trainer appears to have no clear\n"
 # 576 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "favorites when it comes to type.$"
 # 577 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
@@ -1229,7 +1229,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_LikeToSwapMon:
 # 615 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "Before starting the battle, would you\n"
 # 616 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "like to swap a POKéMON?$"
+	.string "like to swap a Pokémon?$"
 # 617 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 618 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
@@ -1237,7 +1237,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_YourSwapIsComplete:
 # 619 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "Thank you!\n"
 # 620 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "Your POKéMON swap is complete.$"
+	.string "Your Pokémon swap is complete.$"
 # 621 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 622 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
@@ -1259,7 +1259,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_RecordLatestBattle:
 # 630 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "Would you like to record your latest\n"
 # 631 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "battle on your FRONTIER PASS?$"
+	.string "battle on your Frontier Pass?$"
 # 632 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 
 # 633 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
@@ -1287,7 +1287,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow:
 # 644 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "I have a message from this facility's\n"
 # 645 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "boss, the FACTORY HEAD.\p"
+	.string "boss, the Factory Head.\p"
 # 646 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "He says, “We're going to do it!\n"
 # 647 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
@@ -1297,7 +1297,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow:
 # 649 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead:
 # 650 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "The FACTORY HEAD is demanding you.\n"
+	.string "The Factory Head is demanding you.\n"
 # 651 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "Are you prepared to face him?$"
 # 652 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
@@ -1307,4 +1307,4 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead:
 # 654 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
 	.string "I'm terribly sorry, but I can't tell you\n"
 # 655 "data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.pory"
-	.string "anything about the FACTORY HEAD.$"
+	.string "anything about the Factory Head.$"

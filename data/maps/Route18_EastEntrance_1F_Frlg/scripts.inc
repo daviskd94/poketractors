@@ -225,15 +225,15 @@ Route18_EastEntrance_1F_Movement_WalkRight::
 # 113 "data/maps/Route18_EastEntrance_1F_Frlg/scripts.pory"
 Route18_EastEntrance_1F_Text_NeedBicycleForCyclingRoad::
 # 114 "data/maps/Route18_EastEntrance_1F_Frlg/scripts.pory"
-	.string "You need a BICYCLE to go out on\n"
+	.string "You need a Bicycle to go out on\n"
 # 115 "data/maps/Route18_EastEntrance_1F_Frlg/scripts.pory"
-	.string "CYCLING ROAD!$"
+	.string "Cycling Road!$"
 # 116 "data/maps/Route18_EastEntrance_1F_Frlg/scripts.pory"
 
 # 117 "data/maps/Route18_EastEntrance_1F_Frlg/scripts.pory"
 Route18_EastEntrance_1F_Text_CyclingRoadAllUphillFromHere::
 # 118 "data/maps/Route18_EastEntrance_1F_Frlg/scripts.pory"
-	.string "CYCLING ROAD is all uphill from\n"
+	.string "Cycling Road is all uphill from\n"
 # 119 "data/maps/Route18_EastEntrance_1F_Frlg/scripts.pory"
 	.string "here.$"
 # 120 "data/maps/Route18_EastEntrance_1F_Frlg/scripts.pory"

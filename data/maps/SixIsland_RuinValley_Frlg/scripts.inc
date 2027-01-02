@@ -177,7 +177,7 @@ SixIsland_RuinValley_Text_FosterPostBattle::
 # 89 "data/maps/SixIsland_RuinValley_Frlg/scripts.pory"
 	.string "There are several ruins on the\n"
 # 90 "data/maps/SixIsland_RuinValley_Frlg/scripts.pory"
-	.string "SEVII ISLANDS.\p"
+	.string "Sevii Islands.\p"
 # 91 "data/maps/SixIsland_RuinValley_Frlg/scripts.pory"
 	.string "The majority of them date back\n"
 # 92 "data/maps/SixIsland_RuinValley_Frlg/scripts.pory"

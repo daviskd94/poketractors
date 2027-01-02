@@ -345,23 +345,23 @@ Route121_Text_OkayMoveOutToMtPyre:
 # 173 "data/maps/Route121/scripts.pory"
 	.string "Okay!\n"
 # 174 "data/maps/Route121/scripts.pory"
-	.string "We're to move out to MT. PYRE!$"
+	.string "We're to move out to Mt. Pyre!$"
 # 175 "data/maps/Route121/scripts.pory"
 
 # 176 "data/maps/Route121/scripts.pory"
 Route121_Text_AheadLoomsMtPyre:
 # 177 "data/maps/Route121/scripts.pory"
-	.string "Ahead looms MT. PYRE…\p"
+	.string "Ahead looms Mt. Pyre…\p"
 # 178 "data/maps/Route121/scripts.pory"
 	.string "It is a natural monument to the spirits \n"
 # 179 "data/maps/Route121/scripts.pory"
-	.string "of departed POKéMON…$"
+	.string "of departed Pokémon…$"
 # 180 "data/maps/Route121/scripts.pory"
 
 # 181 "data/maps/Route121/scripts.pory"
 Route121_Text_MtPyrePierSign:
 # 182 "data/maps/Route121/scripts.pory"
-	.string "MT. PYRE PIER\p"
+	.string "Mt. Pyre PIER\p"
 # 183 "data/maps/Route121/scripts.pory"
 	.string "…The sign is old and worn out.\n"
 # 184 "data/maps/Route121/scripts.pory"
@@ -371,6 +371,6 @@ Route121_Text_MtPyrePierSign:
 # 186 "data/maps/Route121/scripts.pory"
 Route121_Text_SafariZoneSign:
 # 187 "data/maps/Route121/scripts.pory"
-	.string "“Filled with rare POKéMON!”\n"
+	.string "“Filled with rare Pokémon!”\n"
 # 188 "data/maps/Route121/scripts.pory"
-	.string "SAFARI ZONE$"
+	.string "Safari Zone$"

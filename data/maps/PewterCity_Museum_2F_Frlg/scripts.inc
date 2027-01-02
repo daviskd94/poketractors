@@ -79,9 +79,9 @@ Text_SeismicTossTeach::
 # 40 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 	.string "The only thing you should toss…\p"
 # 41 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
-	.string "Well, how about SEISMIC TOSS?\n"
+	.string "Well, how about Seismic Toss?\n"
 # 42 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
-	.string "Should I teach that to a POKéMON?$"
+	.string "Should I teach that to a Pokémon?$"
 # 43 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 
 # 44 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
@@ -95,9 +95,9 @@ Text_SeismicTossDeclined::
 # 48 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 Text_SeismicTossWhichMon::
 # 49 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
-	.string "Which POKéMON wants to learn\n"
+	.string "Which Pokémon wants to learn\n"
 # 50 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
-	.string "SEISMIC TOSS?$"
+	.string "Seismic Toss?$"
 # 51 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 
 # 52 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
@@ -111,7 +111,7 @@ Text_SeismicTossTaught::
 # 56 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone::
 # 57 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
-	.string "MOON STONE, huh?\p"
+	.string "Moon Stone, huh?\p"
 # 58 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 	.string "What's so special about it?\n"
 # 59 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
@@ -143,7 +143,7 @@ PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth::
 # 72 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu::
 # 73 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
-	.string "I want a PIKACHU!\n"
+	.string "I want a Pikachu!\n"
 # 74 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 	.string "It's so cute!\p"
 # 75 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
@@ -153,7 +153,7 @@ PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu::
 # 77 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 PewterCity_Museum_1F_Text_PikachuSoonIPromise::
 # 78 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
-	.string "Yeah, a PIKACHU soon, I promise!$"
+	.string "Yeah, a Pikachu soon, I promise!$"
 # 79 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 
 # 80 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
@@ -165,6 +165,6 @@ PewterCity_Museum_1F_Text_SpaceShuttle::
 # 83 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
 PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon::
 # 84 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
-	.string "A meteorite that fell on MT. MOON.\n"
+	.string "A meteorite that fell on Mt. Moon.\n"
 # 85 "data/maps/PewterCity_Museum_2F_Frlg/scripts.pory"
-	.string "It is thought to be a MOON STONE.$"
+	.string "It is thought to be a Moon Stone.$"

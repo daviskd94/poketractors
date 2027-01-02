@@ -111,7 +111,7 @@ Route110_SeasideCyclingRoadNorthEntrance_EventScript_ClearCyclingRoad::
 # 56 "data/maps/Route110_SeasideCyclingRoadNorthEntrance/scripts.pory"
 Route110_SeasideCyclingRoadNorthEntrance_Text_GoAllOutOnCyclingRoad:
 # 57 "data/maps/Route110_SeasideCyclingRoadNorthEntrance/scripts.pory"
-	.string "On CYCLING ROAD, you can go all out\n"
+	.string "On Cycling Road, you can go all out\n"
 # 58 "data/maps/Route110_SeasideCyclingRoadNorthEntrance/scripts.pory"
 	.string "and cycle as fast as you'd like.\p"
 # 59 "data/maps/Route110_SeasideCyclingRoadNorthEntrance/scripts.pory"
@@ -127,4 +127,4 @@ Route110_SeasideCyclingRoadNorthEntrance_Text_TooDangerousToWalk:
 # 64 "data/maps/Route110_SeasideCyclingRoadNorthEntrance/scripts.pory"
 	.string "ROAD. It's too dangerous.\p"
 # 65 "data/maps/Route110_SeasideCyclingRoadNorthEntrance/scripts.pory"
-	.string "Please come back with a BIKE.$"
+	.string "Please come back with a Bike.$"

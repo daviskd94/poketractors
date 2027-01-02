@@ -17,6 +17,6 @@ Route5_EventScript_UndergroundPathSign::
 # 9 "data/maps/Route5_Frlg/scripts.pory"
 Route5_Text_UndergroundPathSign::
 # 10 "data/maps/Route5_Frlg/scripts.pory"
-	.string "UNDERGROUND PATH\n"
+	.string "Underground Path\n"
 # 11 "data/maps/Route5_Frlg/scripts.pory"
-	.string "CERULEAN CITY - VERMILION CITY$"
+	.string "Cerulean City - Vermilion City$"

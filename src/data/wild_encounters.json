@@ -36587,7 +36587,7 @@
               {
                 "min_level": 7,
                 "max_level": 7,
-                "species": "SPECIES_WATTREL"
+                "species": "SPECIES_PIDGEY"
               },
               {
                 "min_level": 7,
@@ -36597,7 +36597,7 @@
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_WATTREL"
+                "species": "SPECIES_PIDGEY"
               },
               {
                 "min_level": 8,
@@ -36607,7 +36607,7 @@
               {
                 "min_level": 9,
                 "max_level": 9,
-                "species": "SPECIES_WATTREL"
+                "species": "SPECIES_PIDGEY"
               },
               {
                 "min_level": 9,
@@ -36617,32 +36617,32 @@
               {
                 "min_level": 7,
                 "max_level": 7,
-                "species": "SPECIES_VULPIX"
+                "species": "SPECIES_WURMPLE"
               },
               {
                 "min_level": 7,
                 "max_level": 7,
-                "species": "SPECIES_WOOPER"
+                "species": "SPECIES_LOTAD"
               },
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_VULPIX"
+                "species": "SPECIES_WURMPLE"
               },
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_WOOPER"
+                "species": "SPECIES_LOTAD"
               },
               {
                 "min_level": 9,
                 "max_level": 9,
-                "species": "SPECIES_VULPIX"
+                "species": "SPECIES_WURMPLE"
               },
               {
                 "min_level": 9,
                 "max_level": 9,
-                "species": "SPECIES_WOOPER"
+                "species": "SPECIES_LOTAD"
               }
             ]
           }
@@ -36712,6 +36712,75 @@
                 "min_level": 6,
                 "max_level": 8,
                 "species": "SPECIES_MEOWTH"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_FIELDSTONE_CAVERN",
+          "base_label": "gFieldstone_Cavern",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_ZUBAT"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_ZUBAT"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_ARON"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_ROGGENROLA"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_SANDSHREW"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_TEDDIURSA"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_SANDSHREW"
+              },
+              {
+                "min_level": 6,
+                "max_level": 8,
+                "species": "SPECIES_TEDDIURSA"
+              },
+              {
+                "min_level": 6,
+                "max_level": 10,
+                "species": "SPECIES_LARVITAR"
               }
             ]
           }

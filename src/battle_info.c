@@ -1382,10 +1382,10 @@ static void BattleInfoInit(void)
     LoadSpritePalette(&sSpritePalette_BattleInfoHpBar);
     LoadSpritePalette(&sSpritePalette_BattleInfoHpBarEndcap);
     LoadSpriteSheet(&sSpriteSheet_BattleInfoUpdateIcon);
-    LoadCompressedSpriteSheet(&gSpriteSheet_MoveTypes);
-    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gMoveTypes_Pal,      .tag = gSpriteTemplate_MoveTypes.paletteTag }, 13);
-    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gMoveTypes_Pal + 16, .tag = B_INFO_MOVE_TYPES_PAL_TAG_1 }, 14);
-    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gMoveTypes_Pal + 32, .tag = B_INFO_MOVE_TYPES_PAL_TAG_2 }, 15);
+    LoadCompressedSpriteSheet(&gSpriteSheet_SummaryStyleMoveTypes);
+    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gSummaryStyleMoveTypesPalette,      .tag = gSpriteTemplate_MoveTypes.paletteTag }, 13);
+    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gSummaryStyleMoveTypesPalette + 16, .tag = B_INFO_MOVE_TYPES_PAL_TAG_1 }, 14);
+    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gSummaryStyleMoveTypesPalette + 32, .tag = B_INFO_MOVE_TYPES_PAL_TAG_2 }, 15);
     LoadSpriteSheet(&sSpriteSheet_BattleInfoDetailEffectsScrollbar);
     LoadSpriteSheet(&sSpriteSheet_BattleInfoCursor);
     LoadIndicatorSpritesGfx();

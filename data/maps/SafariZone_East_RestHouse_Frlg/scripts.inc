@@ -41,7 +41,7 @@ SafariZone_East_Text_HowManyDidYouCatch::
 # 21 "data/maps/SafariZone_East_RestHouse_Frlg/scripts.pory"
 SafariZone_East_Text_CaughtChanseyAllWorthwhile::
 # 22 "data/maps/SafariZone_East_RestHouse_Frlg/scripts.pory"
-	.string "I caught a CHANSEY!\p"
+	.string "I caught a Chansey!\p"
 # 23 "data/maps/SafariZone_East_RestHouse_Frlg/scripts.pory"
 	.string "That makes this all worthwhile.$"
 # 24 "data/maps/SafariZone_East_RestHouse_Frlg/scripts.pory"

@@ -86,7 +86,7 @@
 #define SUB_QUEST_30        29
 
 // Subquest indexes within QUEST_ORIENTATION, in story order.
-// Global subquest IDs SUB_QUEST_1 through SUB_QUEST_7 are reserved for these.
+// Global subquest IDs SUB_QUEST_1 through SUB_QUEST_8 are reserved for these.
 #define ORIENTATION_SUB_SENIOR_YEAR       0
 #define ORIENTATION_SUB_BATTLING_101      1
 #define ORIENTATION_SUB_READY_SET_THROW   2

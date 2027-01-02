@@ -17,7 +17,7 @@ Route15_EventScript_RouteSign::
 # 9 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_KindraIntro::
 # 10 "data/maps/Route15_Frlg/scripts.pory"
-	.string "I just got some POKéMON in trades.\n"
+	.string "I just got some Pokémon in trades.\n"
 # 11 "data/maps/Route15_Frlg/scripts.pory"
 	.string "Can I try them out on you?$"
 # 12 "data/maps/Route15_Frlg/scripts.pory"
@@ -33,9 +33,9 @@ Route15_Text_KindraPostBattle::
 # 17 "data/maps/Route15_Frlg/scripts.pory"
 	.string "You can't change the nickname of\n"
 # 18 "data/maps/Route15_Frlg/scripts.pory"
-	.string "any POKéMON you get in a trade.\p"
+	.string "any Pokémon you get in a trade.\p"
 # 19 "data/maps/Route15_Frlg/scripts.pory"
-	.string "Only the Original TRAINER can get\n"
+	.string "Only the Original Trainer can get\n"
 # 20 "data/maps/Route15_Frlg/scripts.pory"
 	.string "the nickname changed.$"
 # 21 "data/maps/Route15_Frlg/scripts.pory"
@@ -69,7 +69,7 @@ Route15_Text_EdwinIntro::
 # 35 "data/maps/Route15_Frlg/scripts.pory"
 	.string "When I whistle, I can summon bird\n"
 # 36 "data/maps/Route15_Frlg/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 37 "data/maps/Route15_Frlg/scripts.pory"
 
 # 38 "data/maps/Route15_Frlg/scripts.pory"
@@ -109,9 +109,9 @@ Route15_Text_ChesterPostBattle::
 # 55 "data/maps/Route15_Frlg/scripts.pory"
 	.string "this, but…\p"
 # 56 "data/maps/Route15_Frlg/scripts.pory"
-	.string "Moves like EARTHQUAKE and FISSURE\n"
+	.string "Moves like Earthquake and Fissure\n"
 # 57 "data/maps/Route15_Frlg/scripts.pory"
-	.string "have no effect on bird POKéMON.$"
+	.string "have no effect on bird Pokémon.$"
 # 58 "data/maps/Route15_Frlg/scripts.pory"
 
 # 59 "data/maps/Route15_Frlg/scripts.pory"
@@ -119,7 +119,7 @@ Route15_Text_GraceIntro::
 # 60 "data/maps/Route15_Frlg/scripts.pory"
 	.string "Oh, you're a little cutie!\n"
 # 61 "data/maps/Route15_Frlg/scripts.pory"
-	.string "So like a darling POKéMON!$"
+	.string "So like a darling Pokémon!$"
 # 62 "data/maps/Route15_Frlg/scripts.pory"
 
 # 63 "data/maps/Route15_Frlg/scripts.pory"
@@ -141,7 +141,7 @@ Route15_Text_GracePostBattle::
 # 71 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_OliviaIntro::
 # 72 "data/maps/Route15_Frlg/scripts.pory"
-	.string "I raise POKéMON for protection\n"
+	.string "I raise Pokémon for protection\n"
 # 73 "data/maps/Route15_Frlg/scripts.pory"
 	.string "because I live alone.$"
 # 74 "data/maps/Route15_Frlg/scripts.pory"
@@ -149,7 +149,7 @@ Route15_Text_OliviaIntro::
 # 75 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_OliviaDefeat::
 # 76 "data/maps/Route15_Frlg/scripts.pory"
-	.string "POKéMON isn't about winning or\n"
+	.string "Pokémon isn't about winning or\n"
 # 77 "data/maps/Route15_Frlg/scripts.pory"
 	.string "losing for me.$"
 # 78 "data/maps/Route15_Frlg/scripts.pory"
@@ -157,7 +157,7 @@ Route15_Text_OliviaDefeat::
 # 79 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_OliviaPostBattle::
 # 80 "data/maps/Route15_Frlg/scripts.pory"
-	.string "I love having my POKéMON greet me\n"
+	.string "I love having my Pokémon greet me\n"
 # 81 "data/maps/Route15_Frlg/scripts.pory"
 	.string "when I get home.\p"
 # 82 "data/maps/Route15_Frlg/scripts.pory"
@@ -215,7 +215,7 @@ Route15_Text_CeliaIntro::
 # 108 "data/maps/Route15_Frlg/scripts.pory"
 	.string "What's cool and happening?\n"
 # 109 "data/maps/Route15_Frlg/scripts.pory"
-	.string "Trading POKéMON!$"
+	.string "Trading Pokémon!$"
 # 110 "data/maps/Route15_Frlg/scripts.pory"
 
 # 111 "data/maps/Route15_Frlg/scripts.pory"
@@ -227,7 +227,7 @@ Route15_Text_CeliaDefeat::
 # 114 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_CeliaPostBattle::
 # 115 "data/maps/Route15_Frlg/scripts.pory"
-	.string "I trade POKéMON with my friends\n"
+	.string "I trade Pokémon with my friends\n"
 # 116 "data/maps/Route15_Frlg/scripts.pory"
 	.string "all the time.$"
 # 117 "data/maps/Route15_Frlg/scripts.pory"
@@ -235,7 +235,7 @@ Route15_Text_CeliaPostBattle::
 # 118 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_YazminIntro::
 # 119 "data/maps/Route15_Frlg/scripts.pory"
-	.string "Want to play with my POKéMON?$"
+	.string "Want to play with my Pokémon?$"
 # 120 "data/maps/Route15_Frlg/scripts.pory"
 
 # 121 "data/maps/Route15_Frlg/scripts.pory"
@@ -253,15 +253,15 @@ Route15_Text_YazminPostBattle::
 # 127 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_RouteSign::
 # 128 "data/maps/Route15_Frlg/scripts.pory"
-	.string "ROUTE 15\n"
+	.string "Route 15\n"
 # 129 "data/maps/Route15_Frlg/scripts.pory"
-	.string "West to FUCHSIA CITY$"
+	.string "West to Fuchsia City$"
 # 130 "data/maps/Route15_Frlg/scripts.pory"
 
 # 131 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_MyaIntro::
 # 132 "data/maps/Route15_Frlg/scripts.pory"
-	.string "MYA: You're perfect.\n"
+	.string "Mya: You're perfect.\n"
 # 133 "data/maps/Route15_Frlg/scripts.pory"
 	.string "Help me train my little brother?$"
 # 134 "data/maps/Route15_Frlg/scripts.pory"
@@ -269,7 +269,7 @@ Route15_Text_MyaIntro::
 # 135 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_MyaDefeat::
 # 136 "data/maps/Route15_Frlg/scripts.pory"
-	.string "MYA: RON, you have to focus!\n"
+	.string "Mya: Ron, you have to focus!\n"
 # 137 "data/maps/Route15_Frlg/scripts.pory"
 	.string "Concentrate on what you're doing!$"
 # 138 "data/maps/Route15_Frlg/scripts.pory"
@@ -277,7 +277,7 @@ Route15_Text_MyaDefeat::
 # 139 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_MyaPostBattle::
 # 140 "data/maps/Route15_Frlg/scripts.pory"
-	.string "MYA: Okay, we'll turn it up.\n"
+	.string "Mya: Okay, we'll turn it up.\n"
 # 141 "data/maps/Route15_Frlg/scripts.pory"
 	.string "I'll add to our training menu!$"
 # 142 "data/maps/Route15_Frlg/scripts.pory"
@@ -285,15 +285,15 @@ Route15_Text_MyaPostBattle::
 # 143 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_MyaNotEnoughMons::
 # 144 "data/maps/Route15_Frlg/scripts.pory"
-	.string "MYA: Do you want to challenge us?\n"
+	.string "Mya: Do you want to challenge us?\n"
 # 145 "data/maps/Route15_Frlg/scripts.pory"
-	.string "You'll need two POKéMON, though.$"
+	.string "You'll need two Pokémon, though.$"
 # 146 "data/maps/Route15_Frlg/scripts.pory"
 
 # 147 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_RonIntro::
 # 148 "data/maps/Route15_Frlg/scripts.pory"
-	.string "RON: My sister gets scary when we\n"
+	.string "Ron: My sister gets scary when we\n"
 # 149 "data/maps/Route15_Frlg/scripts.pory"
 	.string "lose.$"
 # 150 "data/maps/Route15_Frlg/scripts.pory"
@@ -301,7 +301,7 @@ Route15_Text_RonIntro::
 # 151 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_RonDefeat::
 # 152 "data/maps/Route15_Frlg/scripts.pory"
-	.string "RON: Oh, no, no…\n"
+	.string "Ron: Oh, no, no…\n"
 # 153 "data/maps/Route15_Frlg/scripts.pory"
 	.string "Sis, I'm sorry!$"
 # 154 "data/maps/Route15_Frlg/scripts.pory"
@@ -309,7 +309,7 @@ Route15_Text_RonDefeat::
 # 155 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_RonPostBattle::
 # 156 "data/maps/Route15_Frlg/scripts.pory"
-	.string "RON: Oh, bleah…\n"
+	.string "Ron: Oh, bleah…\n"
 # 157 "data/maps/Route15_Frlg/scripts.pory"
 	.string "I wish I had a nice sister…$"
 # 158 "data/maps/Route15_Frlg/scripts.pory"
@@ -317,8 +317,8 @@ Route15_Text_RonPostBattle::
 # 159 "data/maps/Route15_Frlg/scripts.pory"
 Route15_Text_RonNotEnoughMons::
 # 160 "data/maps/Route15_Frlg/scripts.pory"
-	.string "RON: Did you want to battle with\n"
+	.string "Ron: Did you want to battle with\n"
 # 161 "data/maps/Route15_Frlg/scripts.pory"
 	.string "my sister and me?\p"
 # 162 "data/maps/Route15_Frlg/scripts.pory"
-	.string "You need two POKéMON, then.$"
+	.string "You need two Pokémon, then.$"

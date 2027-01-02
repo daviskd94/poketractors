@@ -19,7 +19,7 @@ SixIsland_OutcastIsland_EventScript_Rocket::
 # 10 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_RocketIntro::
 # 11 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "There're no rare POKéMON around\n"
+	.string "There're no rare Pokémon around\n"
 # 12 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "these parts! Not a one!\p"
 # 13 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -39,7 +39,7 @@ SixIsland_OutcastIsland_Text_RocketPostBattle::
 # 20 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "So listen, you haven't seen any\n"
 # 21 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "rare POKéMON, have you?$"
+	.string "rare Pokémon, have you?$"
 # 22 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 
 # 23 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -93,7 +93,7 @@ SixIsland_OutcastIsland_Text_MymoPostBattle::
 # 47 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_NicoleIntro::
 # 48 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "It's not so easy sending POKéMON\n"
+	.string "It's not so easy sending Pokémon\n"
 # 49 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "out while swimming, you know?$"
 # 50 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -121,7 +121,7 @@ SixIsland_OutcastIsland_Text_NicolePostBattle::
 # 61 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_AvaIntro::
 # 62 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "AVA: Let's have a two-on-two\n"
+	.string "Ava: Let's have a two-on-two\n"
 # 63 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "marine battle!$"
 # 64 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -129,7 +129,7 @@ SixIsland_OutcastIsland_Text_AvaIntro::
 # 65 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_AvaDefeat::
 # 66 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "AVA: Oh, you're amazing!\n"
+	.string "Ava: Oh, you're amazing!\n"
 # 67 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "Even better, you're on your own!$"
 # 68 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -137,7 +137,7 @@ SixIsland_OutcastIsland_Text_AvaDefeat::
 # 69 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_AvaPostBattle::
 # 70 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "AVA: You know, I do prefer the\n"
+	.string "Ava: You know, I do prefer the\n"
 # 71 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "sea over any pool.$"
 # 72 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -145,11 +145,11 @@ SixIsland_OutcastIsland_Text_AvaPostBattle::
 # 73 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_AvaNotEnoughMons::
 # 74 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "AVA: You're challenging us to\n"
+	.string "Ava: You're challenging us to\n"
 # 75 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "a battle?\p"
 # 76 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "You'll need at least two POKéMON\n"
+	.string "You'll need at least two Pokémon\n"
 # 77 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "if you want to do that.$"
 # 78 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -157,7 +157,7 @@ SixIsland_OutcastIsland_Text_AvaNotEnoughMons::
 # 79 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_GebIntro::
 # 80 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "GEB: Big Sister, help!\n"
+	.string "Geb: Big Sister, help!\n"
 # 81 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "Please battle with me!$"
 # 82 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -165,7 +165,7 @@ SixIsland_OutcastIsland_Text_GebIntro::
 # 83 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_GebDefeat::
 # 84 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "GEB: Wow, Big Sister, this person's\n"
+	.string "Geb: Wow, Big Sister, this person's\n"
 # 85 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "really good!$"
 # 86 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -173,7 +173,7 @@ SixIsland_OutcastIsland_Text_GebDefeat::
 # 87 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_GebPostBattle::
 # 88 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "GEB: I'm hanging onto my sister\n"
+	.string "Geb: I'm hanging onto my sister\n"
 # 89 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "because I can't touch the bottom.$"
 # 90 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
@@ -181,8 +181,8 @@ SixIsland_OutcastIsland_Text_GebPostBattle::
 # 91 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 SixIsland_OutcastIsland_Text_GebNotEnoughMons::
 # 92 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "GEB: Please battle against me and\n"
+	.string "Geb: Please battle against me and\n"
 # 93 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
 	.string "my sister!\p"
 # 94 "data/maps/SixIsland_OutcastIsland_Frlg/scripts.pory"
-	.string "…Oh, you don't have two POKéMON?$"
+	.string "…Oh, you don't have two Pokémon?$"

@@ -347,9 +347,9 @@ Route123_EventScript_RematchFernando::
 # 174 "data/maps/Route123/scripts.pory"
 Route123_Text_LoveGrassMonsHaveAny:
 # 175 "data/maps/Route123/scripts.pory"
-	.string "I love GRASS-type POKéMON!\p"
+	.string "I love Grass-type Pokémon!\p"
 # 176 "data/maps/Route123/scripts.pory"
-	.string "Do you have any GRASS-type POKéMON?$"
+	.string "Do you have any Grass-type Pokémon?$"
 # 177 "data/maps/Route123/scripts.pory"
 
 # 178 "data/maps/Route123/scripts.pory"
@@ -357,7 +357,7 @@ Route123_Text_YouLikeGrassMonsTooHaveThis:
 # 179 "data/maps/Route123/scripts.pory"
 	.string "Oh?\p"
 # 180 "data/maps/Route123/scripts.pory"
-	.string "You like GRASS-type POKéMON, too,\n"
+	.string "You like Grass-type Pokémon, too,\n"
 # 181 "data/maps/Route123/scripts.pory"
 	.string "don't you?\p"
 # 182 "data/maps/Route123/scripts.pory"
@@ -369,23 +369,23 @@ Route123_Text_YouLikeGrassMonsTooHaveThis:
 # 185 "data/maps/Route123/scripts.pory"
 Route123_Text_CheckTreesWithMyGrassMon:
 # 186 "data/maps/Route123/scripts.pory"
-	.string "I check trees with my GRASS-type\n"
+	.string "I check trees with my Grass-type\n"
 # 187 "data/maps/Route123/scripts.pory"
-	.string "POKéMON. I'm like a tree doctor.$"
+	.string "Pokémon. I'm like a tree doctor.$"
 # 188 "data/maps/Route123/scripts.pory"
 
 # 189 "data/maps/Route123/scripts.pory"
 Route123_Text_RouteSign:
 # 190 "data/maps/Route123/scripts.pory"
-	.string "{RIGHT_ARROW} ROUTE 123\n"
+	.string "{RIGHT_ARROW} Route 123\n"
 # 191 "data/maps/Route123/scripts.pory"
-	.string "{LEFT_ARROW} ROUTE 118$"
+	.string "{LEFT_ARROW} Route 118$"
 # 192 "data/maps/Route123/scripts.pory"
 
 # 193 "data/maps/Route123/scripts.pory"
 Route123_Text_RouteSignMtPyre:
 # 194 "data/maps/Route123/scripts.pory"
-	.string "{UP_ARROW} MT. PYRE\n"
+	.string "{UP_ARROW} Mt. Pyre\n"
 # 195 "data/maps/Route123/scripts.pory"
 	.string "“Forbidden to the faint of heart.”$"
 # 196 "data/maps/Route123/scripts.pory"
@@ -393,4 +393,4 @@ Route123_Text_RouteSignMtPyre:
 # 197 "data/maps/Route123/scripts.pory"
 Route123_Text_BerryMastersHouse:
 # 198 "data/maps/Route123/scripts.pory"
-	.string "BERRY MASTER'S HOUSE$"
+	.string "Berry Master's House$"

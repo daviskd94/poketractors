@@ -1277,7 +1277,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreToFullHealth:
 # 639 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "You must be commended for your luck…\p"
 # 640 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "Your POKéMON shall be restored\n"
+	.string "Your Pokémon shall be restored\n"
 # 641 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "to full health…$"
 # 642 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1297,7 +1297,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon:
 # 649 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "I'm in somewhat-good spirits now.\p"
 # 650 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "I will restore one of your POKéMON\n"
+	.string "I will restore one of your Pokémon\n"
 # 651 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "to full health.$"
 # 652 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1323,7 +1323,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons:
 # 662 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "Would you care for a battle?\n"
 # 663 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "I'll restore your POKéMON if you win.$"
+	.string "I'll restore your Pokémon if you win.$"
 # 664 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 665 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1355,7 +1355,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised:
 # 678 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "As promised, I shall restore your\n"
 # 679 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "POKéMON to full health.$"
+	.string "Pokémon to full health.$"
 # 680 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 681 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1381,7 +1381,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop:
 # 691 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "Now, now!\n"
 # 692 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "KIRLIA, stop that!$"
+	.string "Kirlia, stop that!$"
 # 693 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 694 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1389,43 +1389,43 @@ BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop:
 # 695 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "Now, now!\n"
 # 696 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "DUSCLOPS, stop that!$"
+	.string "Dusclops, stop that!$"
 # 697 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 698 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedToxic:
 # 699 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "KIRLIA used TOXIC!$"
+	.string "Kirlia used Toxic!$"
 # 700 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 701 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedHypnosis:
 # 702 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "KIRLIA used HYPNOSIS!$"
+	.string "Kirlia used Hypnosis!$"
 # 703 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 704 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedThunderWave:
 # 705 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "KIRLIA used THUNDER WAVE!$"
+	.string "Kirlia used Thunder Wave!$"
 # 706 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 707 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp:
 # 708 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "KIRLIA used WILL-O-WISP!$"
+	.string "Kirlia used Will-O-Wisp!$"
 # 709 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 710 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp:
 # 711 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "DUSCLOPS used WILL-O-WISP!$"
+	.string "Dusclops used Will-O-Wisp!$"
 # 712 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 713 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam:
 # 714 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "DUSCLOPS used ICE BEAM!$"
+	.string "Dusclops used Ice Beam!$"
 # 715 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 716 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1441,7 +1441,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForKirlia:
 # 721 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "I must apologize to you…\p"
 # 722 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "My KIRLIA has a TIMID nature…$"
+	.string "My Kirlia has a TIMID nature…$"
 # 723 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 724 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1449,7 +1449,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops:
 # 725 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "I must apologize to you…\p"
 # 726 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "My DUSCLOPS has a TIMID nature…$"
+	.string "My Dusclops has a TIMID nature…$"
 # 727 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 728 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1459,7 +1459,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled:
 # 730 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "startled by another person…\p"
 # 731 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "Are you and your POKéMON all right?$"
+	.string "Are you and your Pokémon all right?$"
 # 732 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 733 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1467,7 +1467,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine:
 # 734 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "I do apologize for what happened…\n"
 # 735 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "I do hope your POKéMON are fine.$"
+	.string "I do hope your Pokémon are fine.$"
 # 736 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 737 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1485,7 +1485,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_BattleSomewhatToughTrainer:
 # 743 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "Here, we will have you battle\n"
 # 744 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "a somewhat-tough TRAINER…$"
+	.string "a somewhat-tough Trainer…$"
 # 745 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 746 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1493,7 +1493,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_RestoreToFullHealth:
 # 747 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "How wonderful…\p"
 # 748 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "To honor your victory, your POKéMON\n"
+	.string "To honor your victory, your Pokémon\n"
 # 749 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "shall be restored to full health…$"
 # 750 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1509,11 +1509,11 @@ BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge2:
 # 755 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen:
 # 756 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "I am LUCY…\n"
+	.string "I am Lucy…\n"
 # 757 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "I am the law here…\l"
 # 758 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "For I am the PIKE QUEEN…\p"
+	.string "For I am the Pike Queen…\p"
 # 759 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "You already know it, but to advance,\n"
 # 760 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1535,9 +1535,9 @@ BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck:
 # 768 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass:
 # 769 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "LUCY: … … … … … …\n"
+	.string "Lucy: … … … … … …\n"
 # 770 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "Show me your FRONTIER PASS…$"
+	.string "Show me your Frontier Pass…$"
 # 771 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 772 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1545,7 +1545,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol:
 # 773 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "The Luck Symbol was embossed on\n"
 # 774 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "the FRONTIER PASS!$"
+	.string "the Frontier Pass!$"
 # 775 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 776 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1559,7 +1559,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_AllThereIsDisappear:
 # 780 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain:
 # 781 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "LUCY: …You again…\p"
+	.string "Lucy: …You again…\p"
 # 782 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "… … … … … …\p"
 # 783 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1587,9 +1587,9 @@ BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn:
 # 794 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass:
 # 795 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "LUCY: … … … … … …\p"
+	.string "Lucy: … … … … … …\p"
 # 796 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "…FRONTIER PASS…$"
+	.string "…Frontier Pass…$"
 # 797 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 798 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1619,7 +1619,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal:
 # 810 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "If only you hadn't chosen this room,\n"
 # 811 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "your POKéMON could have been healed…$"
+	.string "your Pokémon could have been healed…$"
 # 812 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 813 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1629,7 +1629,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne:
 # 815 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "Since you have chosen this room, I will\n"
 # 816 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "restore one POKéMON to full health…$"
+	.string "restore one Pokémon to full health…$"
 # 817 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 818 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1639,7 +1639,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo:
 # 820 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "Since you have chosen this room, I will\n"
 # 821 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "restore two POKéMON to full health…$"
+	.string "restore two Pokémon to full health…$"
 # 822 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 823 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1655,7 +1655,7 @@ BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons:
 # 828 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "Since you have chosen this room,\n"
 # 829 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "all your POKéMON will be restored…$"
+	.string "all your Pokémon will be restored…$"
 # 830 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 
 # 831 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
@@ -1671,6 +1671,6 @@ BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons:
 # 836 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "I'm in good spirits now.\p"
 # 837 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
-	.string "I will restore two of your POKéMON\n"
+	.string "I will restore two of your Pokémon\n"
 # 838 "data/maps/BattleFrontier_BattlePikeRoomNormal/scripts.pory"
 	.string "to full health!$"

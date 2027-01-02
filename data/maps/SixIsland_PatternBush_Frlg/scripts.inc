@@ -163,13 +163,13 @@ SixIsland_PatternBush_Text_BethanyIntro::
 # 82 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "I'm curious, how do you raise your\n"
 # 83 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "POKéMON?$"
+	.string "Pokémon?$"
 # 84 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 
 # 85 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 SixIsland_PatternBush_Text_BethanyDefeat::
 # 86 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "You raise your POKéMON with a\n"
+	.string "You raise your Pokémon with a\n"
 # 87 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "whole lot of love!$"
 # 88 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -181,7 +181,7 @@ SixIsland_PatternBush_Text_BethanyPostBattle::
 # 91 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "you full of love, you should raise\l"
 # 92 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "your POKéMON.$"
+	.string "your Pokémon.$"
 # 93 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 
 # 94 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -189,7 +189,7 @@ SixIsland_PatternBush_Text_AllisonIntro::
 # 95 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "I'm working to preserve the natural\n"
 # 96 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "ecology of POKéMON here.$"
+	.string "ecology of Pokémon here.$"
 # 97 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 
 # 98 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -205,17 +205,17 @@ SixIsland_PatternBush_Text_AllisonPostBattle::
 # 103 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "I'm not saying that you shouldn't\n"
 # 104 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "catch POKéMON.\p"
+	.string "catch Pokémon.\p"
 # 105 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "I just want people to raise their\n"
 # 106 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "POKéMON responsibly.$"
+	.string "Pokémon responsibly.$"
 # 107 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 
 # 108 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 SixIsland_PatternBush_Text_GarretIntro::
 # 109 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "I caught a BUG POKéMON that lives\n"
+	.string "I caught a BUG Pokémon that lives\n"
 # 110 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "only around here!$"
 # 111 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -225,7 +225,7 @@ SixIsland_PatternBush_Text_GarretDefeat::
 # 113 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "Heheh…\n"
 # 114 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "Isn't my POKéMON awesome?$"
+	.string "Isn't my Pokémon awesome?$"
 # 115 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 
 # 116 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -233,7 +233,7 @@ SixIsland_PatternBush_Text_GarretPostBattle::
 # 117 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "There's a girl near the BUSH who\n"
 # 118 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "measures HERACROSS for TRAINERS.$"
+	.string "measures Heracross for Trainers.$"
 # 119 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 
 # 120 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -241,7 +241,7 @@ SixIsland_PatternBush_Text_JonahIntro::
 # 121 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "You know, it just doesn't feel right\n"
 # 122 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "if I don't use BUG POKéMON.$"
+	.string "if I don't use BUG Pokémon.$"
 # 123 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 
 # 124 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -249,7 +249,7 @@ SixIsland_PatternBush_Text_JonahDefeat::
 # 125 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "It's okay, losing is a fun part of\n"
 # 126 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "POKéMON's appeal, too.$"
+	.string "Pokémon's appeal, too.$"
 # 127 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 
 # 128 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -269,7 +269,7 @@ SixIsland_PatternBush_Text_VanceIntro::
 # 135 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "Yeah, yeah, yeah!\n"
 # 136 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "Look at all the BUG POKéMON!$"
+	.string "Look at all the BUG Pokémon!$"
 # 137 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 
 # 138 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -371,7 +371,7 @@ SixIsland_PatternBush_Text_DaliaPostBattle::
 # 186 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 SixIsland_PatternBush_Text_JoanaIntro::
 # 187 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "I love BUG POKéMON.\n"
+	.string "I love BUG Pokémon.\n"
 # 188 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "That's why I'm here all the time.\p"
 # 189 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
@@ -391,7 +391,7 @@ SixIsland_PatternBush_Text_JoanaPostBattle::
 # 196 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "I'm going to keep on collecting\n"
 # 197 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
-	.string "BUG POKéMON.\p"
+	.string "BUG Pokémon.\p"
 # 198 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"
 	.string "Am I the only girl like that?$"
 # 199 "data/maps/SixIsland_PatternBush_Frlg/scripts.pory"

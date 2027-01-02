@@ -29,7 +29,7 @@ RocketHideout_B3F_EventScript_Grunt2::
 # 15 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
 RocketHideout_B3F_Text_Grunt1Intro::
 # 16 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
-	.string "Stop meddling in TEAM ROCKET's\n"
+	.string "Stop meddling in Team Rocket's\n"
 # 17 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
 	.string "affairs or else!$"
 # 18 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
@@ -45,9 +45,9 @@ RocketHideout_B3F_Text_Grunt1Defeat::
 # 23 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
 RocketHideout_B3F_Text_Grunt1PostBattle::
 # 24 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
-	.string "SILPH SCOPE?\n"
+	.string "Silph Scope?\n"
 # 25 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
-	.string "Oh, that machine the BOSS stole.\p"
+	.string "Oh, that machine the Boss stole.\p"
 # 26 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
 	.string "It's here somewhere.$"
 # 27 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
@@ -75,4 +75,4 @@ RocketHideout_B3F_Text_Grunt2PostBattle::
 # 38 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
 	.string "But you can't run the elevator\n"
 # 39 "data/maps/RocketHideout_B3F_Frlg/scripts.pory"
-	.string "without the LIFT KEY.$"
+	.string "without the Lift Key.$"

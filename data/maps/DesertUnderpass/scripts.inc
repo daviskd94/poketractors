@@ -65,7 +65,7 @@ DesertUnderpass_EventScript_GiveRootFossil::
 # 33 "data/maps/DesertUnderpass/scripts.pory"
 DesertUnderpass_Text_FoundRootFossil::
 # 34 "data/maps/DesertUnderpass/scripts.pory"
-	.string "{PLAYER} found the ROOT FOSSIL.$"
+	.string "{PLAYER} found the Root Fossil.$"
 # 35 "data/maps/DesertUnderpass/scripts.pory"
 
 # 36 "data/maps/DesertUnderpass/scripts.pory"
@@ -73,4 +73,4 @@ DesertUnderpass_Text_FoundRootFossil::
 # 37 "data/maps/DesertUnderpass/scripts.pory"
 DesertUnderpass_Text_FoundClawFossil::
 # 38 "data/maps/DesertUnderpass/scripts.pory"
-	.string "{PLAYER} found the CLAW FOSSIL.$"
+	.string "{PLAYER} found the Claw Fossil.$"

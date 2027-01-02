@@ -119,7 +119,7 @@ BattleFrontier_Mart_Text_ProteinMakeNiceGift:
 # 60 "data/maps/BattleFrontier_Mart/scripts.pory"
 BattleFrontier_Mart_Text_FacilitiesDontAllowItems:
 # 61 "data/maps/BattleFrontier_Mart/scripts.pory"
-	.string "A lot of the BATTLE FRONTIER's\n"
+	.string "A lot of the Battle Frontier's\n"
 # 62 "data/maps/BattleFrontier_Mart/scripts.pory"
 	.string "facilities don't allow the use of items\l"
 # 63 "data/maps/BattleFrontier_Mart/scripts.pory"

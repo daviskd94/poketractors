@@ -71,7 +71,7 @@ FuchsiaCity_Mart_Text_DontTheyHaveSafariZonePennants::
 # 36 "data/maps/FuchsiaCity_Mart_Frlg/scripts.pory"
 	.string "Don't they have any pennants\n"
 # 37 "data/maps/FuchsiaCity_Mart_Frlg/scripts.pory"
-	.string "promoting the SAFARI ZONE?\p"
+	.string "promoting the Safari Zone?\p"
 # 38 "data/maps/FuchsiaCity_Mart_Frlg/scripts.pory"
 	.string "How about some paper lanterns?\n"
 # 39 "data/maps/FuchsiaCity_Mart_Frlg/scripts.pory"
@@ -81,6 +81,6 @@ FuchsiaCity_Mart_Text_DontTheyHaveSafariZonePennants::
 # 41 "data/maps/FuchsiaCity_Mart_Frlg/scripts.pory"
 FuchsiaCity_Mart_Text_DidYouTryXSpeed::
 # 42 "data/maps/FuchsiaCity_Mart_Frlg/scripts.pory"
-	.string "Did you try X SPEED?\n"
+	.string "Did you try X Speed?\n"
 # 43 "data/maps/FuchsiaCity_Mart_Frlg/scripts.pory"
-	.string "It speeds up a POKéMON in battle.$"
+	.string "It speeds up a Pokémon in battle.$"

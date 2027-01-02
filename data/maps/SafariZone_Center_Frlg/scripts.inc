@@ -43,15 +43,15 @@ SafariZone_Center_EventScript_AreaSign::
 # 22 "data/maps/SafariZone_Center_Frlg/scripts.pory"
 SafariZone_Center_Text_RestHouse::
 # 23 "data/maps/SafariZone_Center_Frlg/scripts.pory"
-	.string "REST HOUSE$"
+	.string "REST house$"
 # 24 "data/maps/SafariZone_Center_Frlg/scripts.pory"
 
 # 25 "data/maps/SafariZone_Center_Frlg/scripts.pory"
 SafariZone_Center_Text_PressStartToCheckTime::
 # 26 "data/maps/SafariZone_Center_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 27 "data/maps/SafariZone_Center_Frlg/scripts.pory"
-	.string "Press START to check\n"
+	.string "Press Start to check\n"
 # 28 "data/maps/SafariZone_Center_Frlg/scripts.pory"
 	.string "remaining time.$"
 # 29 "data/maps/SafariZone_Center_Frlg/scripts.pory"
@@ -59,4 +59,4 @@ SafariZone_Center_Text_PressStartToCheckTime::
 # 30 "data/maps/SafariZone_Center_Frlg/scripts.pory"
 SafariZone_Center_Text_CenterArea::
 # 31 "data/maps/SafariZone_Center_Frlg/scripts.pory"
-	.string "CENTER AREA$"
+	.string "Center AREA$"

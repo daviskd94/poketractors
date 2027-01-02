@@ -119,7 +119,7 @@ Route12_EventScript_FishingSign::
 # 60 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_MonSprawledOutInSlumber::
 # 61 "data/maps/Route12_Frlg/scripts.pory"
-	.string "A POKéMON is sprawled out in\n"
+	.string "A Pokémon is sprawled out in\n"
 # 62 "data/maps/Route12_Frlg/scripts.pory"
 	.string "a deep and comfortable slumber.$"
 # 63 "data/maps/Route12_Frlg/scripts.pory"
@@ -127,7 +127,7 @@ Route12_Text_MonSprawledOutInSlumber::
 # 64 "data/maps/Route12_Frlg/scripts.pory"
 Text_SnorlaxWokeUp::
 # 65 "data/maps/Route12_Frlg/scripts.pory"
-	.string "SNORLAX woke up!\p"
+	.string "Snorlax woke up!\p"
 # 66 "data/maps/Route12_Frlg/scripts.pory"
 	.string "It attacked in a grumpy rage!$"
 # 67 "data/maps/Route12_Frlg/scripts.pory"
@@ -135,7 +135,7 @@ Text_SnorlaxWokeUp::
 # 68 "data/maps/Route12_Frlg/scripts.pory"
 Text_SnorlaxReturnedToMountains::
 # 69 "data/maps/Route12_Frlg/scripts.pory"
-	.string "SNORLAX calmed down.\n"
+	.string "Snorlax calmed down.\n"
 # 70 "data/maps/Route12_Frlg/scripts.pory"
 	.string "It gave a huge yawn…\l"
 # 71 "data/maps/Route12_Frlg/scripts.pory"
@@ -145,13 +145,13 @@ Text_SnorlaxReturnedToMountains::
 # 73 "data/maps/Route12_Frlg/scripts.pory"
 Text_WantToUsePokeFlute::
 # 74 "data/maps/Route12_Frlg/scripts.pory"
-	.string "Want to use the POKé FLUTE?$"
+	.string "Want to use the Poké Flute?$"
 # 75 "data/maps/Route12_Frlg/scripts.pory"
 
 # 76 "data/maps/Route12_Frlg/scripts.pory"
 Text_PlayedPokeFlute::
 # 77 "data/maps/Route12_Frlg/scripts.pory"
-	.string "{PLAYER} played the POKé FLUTE.$"
+	.string "{PLAYER} played the Poké Flute.$"
 # 78 "data/maps/Route12_Frlg/scripts.pory"
 
 # 79 "data/maps/Route12_Frlg/scripts.pory"
@@ -195,15 +195,15 @@ Route12_Text_ChipDefeat::
 # 98 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_ChipPostBattle::
 # 99 "data/maps/Route12_Frlg/scripts.pory"
-	.string "With a better ROD, I could catch\n"
+	.string "With a better Rod, I could catch\n"
 # 100 "data/maps/Route12_Frlg/scripts.pory"
-	.string "better POKéMON…$"
+	.string "better Pokémon…$"
 # 101 "data/maps/Route12_Frlg/scripts.pory"
 
 # 102 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_JustinIntro::
 # 103 "data/maps/Route12_Frlg/scripts.pory"
-	.string "I'm searching for a MOON STONE.\n"
+	.string "I'm searching for a Moon Stone.\n"
 # 104 "data/maps/Route12_Frlg/scripts.pory"
 	.string "Have you found one?$"
 # 105 "data/maps/Route12_Frlg/scripts.pory"
@@ -217,9 +217,9 @@ Route12_Text_JustinDefeat::
 # 109 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_JustinPostBattle::
 # 110 "data/maps/Route12_Frlg/scripts.pory"
-	.string "I could have made my POKéMON\n"
+	.string "I could have made my Pokémon\n"
 # 111 "data/maps/Route12_Frlg/scripts.pory"
-	.string "evolve with a MOON STONE.\p"
+	.string "evolve with a Moon Stone.\p"
 # 112 "data/maps/Route12_Frlg/scripts.pory"
 	.string "I would have won then, I bet.$"
 # 113 "data/maps/Route12_Frlg/scripts.pory"
@@ -229,7 +229,7 @@ Route12_Text_LucaIntro::
 # 115 "data/maps/Route12_Frlg/scripts.pory"
 	.string "Electricity is my specialty.\p"
 # 116 "data/maps/Route12_Frlg/scripts.pory"
-	.string "I don't know a thing about POKéMON\n"
+	.string "I don't know a thing about Pokémon\n"
 # 117 "data/maps/Route12_Frlg/scripts.pory"
 	.string "of the sea, though.$"
 # 118 "data/maps/Route12_Frlg/scripts.pory"
@@ -245,13 +245,13 @@ Route12_Text_LucaPostBattle::
 # 123 "data/maps/Route12_Frlg/scripts.pory"
 	.string "Water conducts electricity, so you\n"
 # 124 "data/maps/Route12_Frlg/scripts.pory"
-	.string "should zap sea POKéMON.$"
+	.string "should zap sea Pokémon.$"
 # 125 "data/maps/Route12_Frlg/scripts.pory"
 
 # 126 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_HankIntro::
 # 127 "data/maps/Route12_Frlg/scripts.pory"
-	.string "The FISHING FOOL versus POKéMON\n"
+	.string "The FISHING FOOL versus Pokémon\n"
 # 128 "data/maps/Route12_Frlg/scripts.pory"
 	.string "KID!$"
 # 129 "data/maps/Route12_Frlg/scripts.pory"
@@ -269,7 +269,7 @@ Route12_Text_HankPostBattle::
 # 135 "data/maps/Route12_Frlg/scripts.pory"
 	.string "what you like.\p"
 # 136 "data/maps/Route12_Frlg/scripts.pory"
-	.string "Well, you beat me at POKéMON,\n"
+	.string "Well, you beat me at Pokémon,\n"
 # 137 "data/maps/Route12_Frlg/scripts.pory"
 	.string "but you can't top me at fishing.$"
 # 138 "data/maps/Route12_Frlg/scripts.pory"
@@ -317,7 +317,7 @@ Route12_Text_AndrewDefeat::
 # 159 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_AndrewPostBattle::
 # 160 "data/maps/Route12_Frlg/scripts.pory"
-	.string "What, MAGIKARP?\p"
+	.string "What, Magikarp?\p"
 # 161 "data/maps/Route12_Frlg/scripts.pory"
 	.string "I catch them all the time, sure.\n"
 # 162 "data/maps/Route12_Frlg/scripts.pory"
@@ -327,9 +327,9 @@ Route12_Text_AndrewPostBattle::
 # 164 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_RouteSign::
 # 165 "data/maps/Route12_Frlg/scripts.pory"
-	.string "ROUTE 12 \n"
+	.string "Route 12 \n"
 # 166 "data/maps/Route12_Frlg/scripts.pory"
-	.string "North to LAVENDER$"
+	.string "North to Lavender$"
 # 167 "data/maps/Route12_Frlg/scripts.pory"
 
 # 168 "data/maps/Route12_Frlg/scripts.pory"
@@ -341,15 +341,15 @@ Route12_Text_SportfishingArea::
 # 171 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_JesIntro::
 # 172 "data/maps/Route12_Frlg/scripts.pory"
-	.string "JES: If I win, I'm going to\n"
+	.string "Jes: If I win, I'm going to\n"
 # 173 "data/maps/Route12_Frlg/scripts.pory"
-	.string "propose to GIA.$"
+	.string "propose to Gia.$"
 # 174 "data/maps/Route12_Frlg/scripts.pory"
 
 # 175 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_JesDefeat::
 # 176 "data/maps/Route12_Frlg/scripts.pory"
-	.string "JES: Oh, please, why couldn't you\n"
+	.string "Jes: Oh, please, why couldn't you\n"
 # 177 "data/maps/Route12_Frlg/scripts.pory"
 	.string "let us win?$"
 # 178 "data/maps/Route12_Frlg/scripts.pory"
@@ -357,7 +357,7 @@ Route12_Text_JesDefeat::
 # 179 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_JesPostBattle::
 # 180 "data/maps/Route12_Frlg/scripts.pory"
-	.string "JES: Oh, GIA, forgive me,\n"
+	.string "Jes: Oh, Gia, forgive me,\n"
 # 181 "data/maps/Route12_Frlg/scripts.pory"
 	.string "my love!$"
 # 182 "data/maps/Route12_Frlg/scripts.pory"
@@ -365,19 +365,19 @@ Route12_Text_JesPostBattle::
 # 183 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_JesNotEnoughMons::
 # 184 "data/maps/Route12_Frlg/scripts.pory"
-	.string "JES: GIA and I, we'll be\n"
+	.string "Jes: Gia and I, we'll be\n"
 # 185 "data/maps/Route12_Frlg/scripts.pory"
 	.string "together forever.\p"
 # 186 "data/maps/Route12_Frlg/scripts.pory"
 	.string "We won't battle unless you have\n"
 # 187 "data/maps/Route12_Frlg/scripts.pory"
-	.string "two POKéMON of your own.$"
+	.string "two Pokémon of your own.$"
 # 188 "data/maps/Route12_Frlg/scripts.pory"
 
 # 189 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_GiaIntro::
 # 190 "data/maps/Route12_Frlg/scripts.pory"
-	.string "GIA: Hey, JES…\p"
+	.string "Gia: Hey, Jes…\p"
 # 191 "data/maps/Route12_Frlg/scripts.pory"
 	.string "If we win, I'll marry you!$"
 # 192 "data/maps/Route12_Frlg/scripts.pory"
@@ -385,13 +385,13 @@ Route12_Text_GiaIntro::
 # 193 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_GiaDefeat::
 # 194 "data/maps/Route12_Frlg/scripts.pory"
-	.string "GIA: Oh, but why?$"
+	.string "Gia: Oh, but why?$"
 # 195 "data/maps/Route12_Frlg/scripts.pory"
 
 # 196 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_GiaPostBattle::
 # 197 "data/maps/Route12_Frlg/scripts.pory"
-	.string "GIA: JES, you silly!\n"
+	.string "Gia: Jes, you silly!\n"
 # 198 "data/maps/Route12_Frlg/scripts.pory"
 	.string "You ruined this!$"
 # 199 "data/maps/Route12_Frlg/scripts.pory"
@@ -399,8 +399,8 @@ Route12_Text_GiaPostBattle::
 # 200 "data/maps/Route12_Frlg/scripts.pory"
 Route12_Text_GiaNotEnoughMons::
 # 201 "data/maps/Route12_Frlg/scripts.pory"
-	.string "GIA: I can't bear to battle\n"
+	.string "Gia: I can't bear to battle\n"
 # 202 "data/maps/Route12_Frlg/scripts.pory"
-	.string "without my JES!\p"
+	.string "without my Jes!\p"
 # 203 "data/maps/Route12_Frlg/scripts.pory"
-	.string "Don't you have one more POKéMON?$"
+	.string "Don't you have one more Pokémon?$"

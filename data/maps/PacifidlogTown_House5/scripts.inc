@@ -45,7 +45,7 @@ PacifidlogTown_House5_EventScript_Gentleman::
 # 23 "data/maps/PacifidlogTown_House5/scripts.pory"
 PacifidlogTown_House5_Text_CantSeeMirageIslandToday:
 # 24 "data/maps/PacifidlogTown_House5/scripts.pory"
-	.string "I can't see MIRAGE ISLAND today…$"
+	.string "I can't see Mirage Island today…$"
 # 25 "data/maps/PacifidlogTown_House5/scripts.pory"
 
 # 26 "data/maps/PacifidlogTown_House5/scripts.pory"
@@ -53,13 +53,13 @@ PacifidlogTown_House5_Text_CanSeeMirageIslandToday:
 # 27 "data/maps/PacifidlogTown_House5/scripts.pory"
 	.string "Oh! Oh my!\n"
 # 28 "data/maps/PacifidlogTown_House5/scripts.pory"
-	.string "I can see MIRAGE ISLAND today!$"
+	.string "I can see Mirage Island today!$"
 # 29 "data/maps/PacifidlogTown_House5/scripts.pory"
 
 # 30 "data/maps/PacifidlogTown_House5/scripts.pory"
 PacifidlogTown_House5_Text_MirageIslandAppearDependingOnWeather:
 # 31 "data/maps/PacifidlogTown_House5/scripts.pory"
-	.string "MIRAGE ISLAND…\p"
+	.string "Mirage Island…\p"
 # 32 "data/maps/PacifidlogTown_House5/scripts.pory"
 	.string "It must become visible and invisible\n"
 # 33 "data/maps/PacifidlogTown_House5/scripts.pory"

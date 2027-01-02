@@ -584,144 +584,154 @@ NorthCampus_EnterWildArea::
 # 301 "data/maps/NorthCampus/scripts.pory"
 	callnative UpdateFollowingPokemon
 # 302 "data/maps/NorthCampus/scripts.pory"
+	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW
+# 303 "data/maps/NorthCampus/scripts.pory"
+	playse SE_DEX_SEARCH
+# 304 "data/maps/NorthCampus/scripts.pory"
+	msgbox NorthCampus_EnterWildArea_Text_34
+# 305 "data/maps/NorthCampus/scripts.pory"
+	waitse
+# 306 "data/maps/NorthCampus/scripts.pory"
+	openquestmenu_active
+# 307 "data/maps/NorthCampus/scripts.pory"
 	releaseall
 	end
 
 
 NorthCampus_TractorStatue::
-# 307 "data/maps/NorthCampus/scripts.pory"
+# 312 "data/maps/NorthCampus/scripts.pory"
 	msgbox NorthCampus_TractorStatue_Text_0, MSGBOX_SIGN
-# 308 "data/maps/NorthCampus/scripts.pory"
+# 313 "data/maps/NorthCampus/scripts.pory"
 	closemessage
 	return
 
 
 NorthCampus_Cave_Guard::
-# 311 "data/maps/NorthCampus/scripts.pory"
+# 316 "data/maps/NorthCampus/scripts.pory"
 	lock
-# 312 "data/maps/NorthCampus/scripts.pory"
+# 317 "data/maps/NorthCampus/scripts.pory"
 	faceplayer
-# 313 "data/maps/NorthCampus/scripts.pory"
+# 318 "data/maps/NorthCampus/scripts.pory"
 	msgbox NorthCampus_Cave_Guard_Text_0
-# 314 "data/maps/NorthCampus/scripts.pory"
+# 319 "data/maps/NorthCampus/scripts.pory"
 	closemessage
-# 315 "data/maps/NorthCampus/scripts.pory"
+# 320 "data/maps/NorthCampus/scripts.pory"
 	release
 	end
 
 
 NorthCampus_NPC1::
-# 319 "data/maps/NorthCampus/scripts.pory"
+# 324 "data/maps/NorthCampus/scripts.pory"
 	lock
-# 320 "data/maps/NorthCampus/scripts.pory"
+# 325 "data/maps/NorthCampus/scripts.pory"
 	faceplayer
-# 321 "data/maps/NorthCampus/scripts.pory"
+# 326 "data/maps/NorthCampus/scripts.pory"
 	msgbox NorthCampus_NPC1_Text_0
-# 322 "data/maps/NorthCampus/scripts.pory"
+# 327 "data/maps/NorthCampus/scripts.pory"
 	closemessage
-# 323 "data/maps/NorthCampus/scripts.pory"
+# 328 "data/maps/NorthCampus/scripts.pory"
 	release
 	end
 
 
 NorthCampus_NPC2::
-# 328 "data/maps/NorthCampus/scripts.pory"
+# 333 "data/maps/NorthCampus/scripts.pory"
 	lock
-# 329 "data/maps/NorthCampus/scripts.pory"
+# 334 "data/maps/NorthCampus/scripts.pory"
 	faceplayer
-# 330 "data/maps/NorthCampus/scripts.pory"
+# 335 "data/maps/NorthCampus/scripts.pory"
 	msgbox NorthCampus_NPC2_Text_0
-# 331 "data/maps/NorthCampus/scripts.pory"
+# 336 "data/maps/NorthCampus/scripts.pory"
 	closemessage
-# 332 "data/maps/NorthCampus/scripts.pory"
+# 337 "data/maps/NorthCampus/scripts.pory"
 	release
 	end
 
 
 NorthCampus_NPC3::
-# 337 "data/maps/NorthCampus/scripts.pory"
+# 342 "data/maps/NorthCampus/scripts.pory"
 	lock
-# 338 "data/maps/NorthCampus/scripts.pory"
+# 343 "data/maps/NorthCampus/scripts.pory"
 	faceplayer
-# 339 "data/maps/NorthCampus/scripts.pory"
+# 344 "data/maps/NorthCampus/scripts.pory"
 	msgbox NorthCampus_NPC3_Text_0
-# 340 "data/maps/NorthCampus/scripts.pory"
+# 345 "data/maps/NorthCampus/scripts.pory"
 	closemessage
-# 341 "data/maps/NorthCampus/scripts.pory"
+# 346 "data/maps/NorthCampus/scripts.pory"
 	release
 	end
 
 
 NorthCampus_NPC4::
-# 346 "data/maps/NorthCampus/scripts.pory"
+# 351 "data/maps/NorthCampus/scripts.pory"
 	lock
-# 347 "data/maps/NorthCampus/scripts.pory"
+# 352 "data/maps/NorthCampus/scripts.pory"
 	faceplayer
-# 348 "data/maps/NorthCampus/scripts.pory"
+# 353 "data/maps/NorthCampus/scripts.pory"
 	msgbox NorthCampus_NPC4_Text_0
-# 349 "data/maps/NorthCampus/scripts.pory"
+# 354 "data/maps/NorthCampus/scripts.pory"
 	closemessage
-# 350 "data/maps/NorthCampus/scripts.pory"
+# 355 "data/maps/NorthCampus/scripts.pory"
 	release
 	end
 
 
 NorthCampus_NPC5::
-# 355 "data/maps/NorthCampus/scripts.pory"
+# 360 "data/maps/NorthCampus/scripts.pory"
 	lock
-# 356 "data/maps/NorthCampus/scripts.pory"
+# 361 "data/maps/NorthCampus/scripts.pory"
 	faceplayer
-# 357 "data/maps/NorthCampus/scripts.pory"
+# 362 "data/maps/NorthCampus/scripts.pory"
 	msgbox NorthCampus_NPC5_Text_0
-# 358 "data/maps/NorthCampus/scripts.pory"
+# 363 "data/maps/NorthCampus/scripts.pory"
 	closemessage
-# 359 "data/maps/NorthCampus/scripts.pory"
+# 364 "data/maps/NorthCampus/scripts.pory"
 	release
 	end
 
 
 NorthCampus_NPC6::
-# 364 "data/maps/NorthCampus/scripts.pory"
+# 369 "data/maps/NorthCampus/scripts.pory"
 	lock
-# 365 "data/maps/NorthCampus/scripts.pory"
+# 370 "data/maps/NorthCampus/scripts.pory"
 	faceplayer
-# 366 "data/maps/NorthCampus/scripts.pory"
+# 371 "data/maps/NorthCampus/scripts.pory"
 	msgbox NorthCampus_NPC6_Text_0
-# 367 "data/maps/NorthCampus/scripts.pory"
+# 372 "data/maps/NorthCampus/scripts.pory"
 	closemessage
-# 368 "data/maps/NorthCampus/scripts.pory"
+# 373 "data/maps/NorthCampus/scripts.pory"
 	release
 	end
 
 
 NorthCampus_MahindraLibrarySign::
-# 373 "data/maps/NorthCampus/scripts.pory"
-	msgbox NorthCampus_MahindraLibrarySign_Text_0, MSGBOX_SIGN
-# 374 "data/maps/NorthCampus/scripts.pory"
-	closemessage
-	return
-
-
-NorthCampus_PokemonResearchLabSign::
 # 378 "data/maps/NorthCampus/scripts.pory"
-	msgbox NorthCampus_PokemonResearchLabSign_Text_0, MSGBOX_SIGN
+	msgbox NorthCampus_MahindraLibrarySign_Text_0, MSGBOX_SIGN
 # 379 "data/maps/NorthCampus/scripts.pory"
 	closemessage
 	return
 
 
-NorthCampus_FossilResearchLabSign::
+NorthCampus_PokemonResearchLabSign::
 # 383 "data/maps/NorthCampus/scripts.pory"
-	msgbox NorthCampus_FossilResearchLabSign_Text_0, MSGBOX_SIGN
+	msgbox NorthCampus_PokemonResearchLabSign_Text_0, MSGBOX_SIGN
 # 384 "data/maps/NorthCampus/scripts.pory"
 	closemessage
 	return
 
 
-NorthCampus_PokeballResearchLab::
+NorthCampus_FossilResearchLabSign::
 # 388 "data/maps/NorthCampus/scripts.pory"
-	msgbox NorthCampus_PokeballResearchLab_Text_0, MSGBOX_SIGN
+	msgbox NorthCampus_FossilResearchLabSign_Text_0, MSGBOX_SIGN
 # 389 "data/maps/NorthCampus/scripts.pory"
+	closemessage
+	return
+
+
+NorthCampus_PokeballResearchLab::
+# 393 "data/maps/NorthCampus/scripts.pory"
+	msgbox NorthCampus_PokeballResearchLab_Text_0, MSGBOX_SIGN
+# 394 "data/maps/NorthCampus/scripts.pory"
 	closemessage
 	return
 
@@ -1181,29 +1191,34 @@ NorthCampus_EnterWildArea_Text_33:
 	.string "I'll meet up with you later, {PLAYER}.\p"
 	.string "I've got Pokémon to catch!$"
 
+NorthCampus_EnterWildArea_Text_34:
+# 304 "data/maps/NorthCampus/scripts.pory"
+	.string "{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p"
+	.string "{COLOR BLUE}To the Library!{COLOR DARK_GRAY} is now active.$"
+
 NorthCampus_TractorStatue_Text_0:
-# 307 "data/maps/NorthCampus/scripts.pory"
+# 312 "data/maps/NorthCampus/scripts.pory"
 	.string "Tractor University\n“Your Tractor in Your Field”$"
 
 NorthCampus_Cave_Guard_Text_0:
-# 313 "data/maps/NorthCampus/scripts.pory"
+# 318 "data/maps/NorthCampus/scripts.pory"
 	.string "{COLOR GREEN}Fieldstone Cavern{COLOR DARK_GRAY} is currently off\n"
 	.string "limits during orientation.\p"
 	.string "Please come back later.$"
 
 NorthCampus_NPC1_Text_0:
-# 321 "data/maps/NorthCampus/scripts.pory"
+# 326 "data/maps/NorthCampus/scripts.pory"
 	.string "I love Dunsparce!\n"
 	.string "Though, I wish it had an evolution…$"
 
 NorthCampus_NPC2_Text_0:
-# 330 "data/maps/NorthCampus/scripts.pory"
+# 335 "data/maps/NorthCampus/scripts.pory"
 	.string "My dad carved the tractor statue.\p"
 	.string "What an incredible display of both\n"
 	.string "architecture and agriculture!$"
 
 NorthCampus_NPC3_Text_0:
-# 339 "data/maps/NorthCampus/scripts.pory"
+# 344 "data/maps/NorthCampus/scripts.pory"
 	.string "Hey, {PLAYER}.\n"
 	.string "Rotcart came through not that long\l"
 	.string "ago.\p"
@@ -1211,14 +1226,14 @@ NorthCampus_NPC3_Text_0:
 	.string "intolerable asshole this year?$"
 
 NorthCampus_NPC4_Text_0:
-# 348 "data/maps/NorthCampus/scripts.pory"
+# 353 "data/maps/NorthCampus/scripts.pory"
 	.string "Your Eevee is soooo cute!\p"
 	.string "Have you decided which evolution\n"
 	.string "you'll choose?\p"
 	.string "My favorite Eeveelution is Espeon!$"
 
 NorthCampus_NPC5_Text_0:
-# 357 "data/maps/NorthCampus/scripts.pory"
+# 362 "data/maps/NorthCampus/scripts.pory"
 	.string "I read that {COLOR GREEN}Main Hall{COLOR DARK_GRAY} was built almost a\n"
 	.string "century ago!\p"
 	.string "It's amazing that it's still standing\n"
@@ -1227,24 +1242,24 @@ NorthCampus_NPC5_Text_0:
 	.string "years!$"
 
 NorthCampus_NPC6_Text_0:
-# 366 "data/maps/NorthCampus/scripts.pory"
+# 371 "data/maps/NorthCampus/scripts.pory"
 	.string "Watch out for the Wattrel that hangs\n"
 	.string "out by the statue.\p"
 	.string "They've gotten bold.\n"
 	.string "Like, “steal your lunch” bold.$"
 
 NorthCampus_MahindraLibrarySign_Text_0:
-# 373 "data/maps/NorthCampus/scripts.pory"
+# 378 "data/maps/NorthCampus/scripts.pory"
 	.string "Mahindra Library$"
 
 NorthCampus_PokemonResearchLabSign_Text_0:
-# 378 "data/maps/NorthCampus/scripts.pory"
+# 383 "data/maps/NorthCampus/scripts.pory"
 	.string "John Deere Pokémon Research Lab$"
 
 NorthCampus_FossilResearchLabSign_Text_0:
-# 383 "data/maps/NorthCampus/scripts.pory"
+# 388 "data/maps/NorthCampus/scripts.pory"
 	.string "Ford Fossil Research Lab$"
 
 NorthCampus_PokeballResearchLab_Text_0:
-# 388 "data/maps/NorthCampus/scripts.pory"
+# 393 "data/maps/NorthCampus/scripts.pory"
 	.string "Kubota Poké Ball Research Lab$"

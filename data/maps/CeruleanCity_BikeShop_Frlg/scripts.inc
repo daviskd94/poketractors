@@ -153,9 +153,9 @@ CeruleanCity_BikeShop_Text_WelcomeToBikeShop::
 # 77 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 	.string "Hi!\n"
 # 78 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
-	.string "Welcome to our BIKE SHOP.\p"
+	.string "Welcome to our Bike Shop.\p"
 # 79 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
-	.string "Have we got just the BIKE for\n"
+	.string "Have we got just the Bike for\n"
 # 80 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 	.string "you!$"
 # 81 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
@@ -185,7 +185,7 @@ CeruleanCity_BikeShop_Text_ExchangedVoucherForBicycle::
 # 93 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 	.string "{PLAYER} exchanged the\n"
 # 94 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
-	.string "BIKE VOUCHER for a BICYCLE.$"
+	.string "Bike Voucher for a Bicycle.$"
 # 95 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 
 # 96 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
@@ -199,7 +199,7 @@ CeruleanCity_BikeShop_Text_ThankYouComeAgain::
 # 100 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle::
 # 101 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
-	.string "How do you like your new BICYCLE?\n"
+	.string "How do you like your new Bicycle?\n"
 # 102 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 	.string "Do you like how it rides?\p"
 # 103 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
@@ -213,7 +213,7 @@ CeruleanCity_BikeShop_Text_MakeRoomForBicycle::
 # 107 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 	.string "You better make room for your\n"
 # 108 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
-	.string "BICYCLE!$"
+	.string "Bicycle!$"
 # 109 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 
 # 110 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
@@ -241,7 +241,7 @@ CeruleanCity_BikeShop_Text_WowYourBikeIsCool::
 # 121 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 	.string "Wow.\n"
 # 122 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
-	.string "Your BIKE is really cool!$"
+	.string "Your Bike is really cool!$"
 # 123 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 
 # 124 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
@@ -259,4 +259,4 @@ CeruleanCity_BikeShop_Text_GermanFoldableBicyleFinallyOnMarket::
 # 130 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
 CeruleanCity_BikeShop_Text_ShinyNewBicycle::
 # 131 "data/maps/CeruleanCity_BikeShop_Frlg/scripts.pory"
-	.string "A shiny new BICYCLE!$"
+	.string "A shiny new Bicycle!$"

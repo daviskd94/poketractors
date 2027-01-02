@@ -113,7 +113,7 @@ PokemonMansion_B1F_Text_MewtwoIsFarTooPowerful::
 # 57 "data/maps/PokemonMansion_B1F_Frlg/scripts.pory"
 	.string "Diary: Sept. 1\n"
 # 58 "data/maps/PokemonMansion_B1F_Frlg/scripts.pory"
-	.string "MEWTWO is far too powerful.\p"
+	.string "Mewtwo is far too powerful.\p"
 # 59 "data/maps/PokemonMansion_B1F_Frlg/scripts.pory"
 	.string "We have failed to curb its vicious\n"
 # 60 "data/maps/PokemonMansion_B1F_Frlg/scripts.pory"

@@ -287,7 +287,7 @@ FiveIsland_ResortGorgeous_House_EventScript_Butler::
 # 144 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_House_Text_PleaseHearMyWish::
 # 145 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "SELPHY: Oh?\n"
+	.string "Selphy: Oh?\n"
 # 146 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "Do I know you from somewhere?\p"
 # 147 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
@@ -301,7 +301,7 @@ FiveIsland_ResortGorgeous_House_Text_PleaseHearMyWish::
 # 151 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_House_Text_WishToSeeMonPlease::
 # 152 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "I wish to see a POKéMON.\n"
+	.string "I wish to see a Pokémon.\n"
 # 153 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "A darling {STR_VAR_1}.\p"
 # 154 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
@@ -313,7 +313,7 @@ FiveIsland_ResortGorgeous_House_Text_WishToSeeMonPlease::
 # 157 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_House_Text_OhImTiredOfWaiting::
 # 158 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "SELPHY: Oh, I'm tired of this.\n"
+	.string "Selphy: Oh, I'm tired of this.\n"
 # 159 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "I'm tired of waiting for you.\p"
 # 160 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
@@ -325,7 +325,7 @@ FiveIsland_ResortGorgeous_House_Text_OhImTiredOfWaiting::
 # 163 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_House_Text_MonYouCaughtForMeThankYou::
 # 164 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "SELPHY: Oh, hello, there.\p"
+	.string "Selphy: Oh, hello, there.\p"
 # 165 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "Oh, my gracious. That must be the\n"
 # 166 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
@@ -347,7 +347,7 @@ FiveIsland_ResortGorgeous_House_Text_MonYouCaughtForMeThankYou::
 # 174 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "Oh, fine. I understand now.\p"
 # 175 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "SEBASTIAN!\n"
+	.string "Sebastian!\n"
 # 176 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "I need you here this instant!$"
 # 177 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
@@ -361,7 +361,7 @@ FiveIsland_ResortGorgeous_House_Text_ButlerYesMyLady::
 # 181 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_House_Text_SelphyGiveTokenOfAppreciation::
 # 182 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "SELPHY: See to it that this person\n"
+	.string "Selphy: See to it that this person\n"
 # 183 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "is given a token of appreciation.$"
 # 184 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
@@ -379,7 +379,7 @@ FiveIsland_ResortGorgeous_House_Text_ButlerPleaseAcceptThisAsHerThanks::
 # 190 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "Butler: I sincerely thank you for\n"
 # 191 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "pleasing Lady SELPHY.\p"
+	.string "pleasing Lady Selphy.\p"
 # 192 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "Please accept this as her thanks…$"
 # 193 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
@@ -387,7 +387,7 @@ FiveIsland_ResortGorgeous_House_Text_ButlerPleaseAcceptThisAsHerThanks::
 # 194 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_House_Text_ButlerBagAppearsToBeFull::
 # 195 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "Butler: Your BAG appears to be\n"
+	.string "Butler: Your Bag appears to be\n"
 # 196 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "unfortunately full.$"
 # 197 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
@@ -403,7 +403,7 @@ FiveIsland_ResortGorgeous_House_Text_OhHowDisappointing::
 # 202 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_House_Text_SelphyWishYouBestOfLuck::
 # 203 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "SELPHY: I wish you the best of\n"
+	.string "Selphy: I wish you the best of\n"
 # 204 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "luck.$"
 # 205 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
@@ -411,10 +411,10 @@ FiveIsland_ResortGorgeous_House_Text_SelphyWishYouBestOfLuck::
 # 206 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun::
 # 207 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "Butler: The smile of Lady SELPHY\n"
+	.string "Butler: The smile of Lady Selphy\n"
 # 208 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "has the brilliance of the sun.\p"
 # 209 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
 	.string "Please, I beg you to bring joy\n"
 # 210 "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.pory"
-	.string "to Lady SELPHY.$"
+	.string "to Lady Selphy.$"

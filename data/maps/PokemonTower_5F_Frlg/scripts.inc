@@ -183,6 +183,6 @@ PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed::
 # 92 "data/maps/PokemonTower_5F_Frlg/scripts.pory"
 	.string "zone.\p"
 # 93 "data/maps/PokemonTower_5F_Frlg/scripts.pory"
-	.string "{PLAYER}'s POKéMON were fully\n"
+	.string "{PLAYER}'s Pokémon were fully\n"
 # 94 "data/maps/PokemonTower_5F_Frlg/scripts.pory"
 	.string "healed.$"

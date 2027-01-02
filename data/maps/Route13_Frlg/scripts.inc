@@ -33,7 +33,7 @@ Route13_EventScript_RouteSign::
 # 17 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_SebastianIntro::
 # 18 "data/maps/Route13_Frlg/scripts.pory"
-	.string "My bird POKéMON want to battle\n"
+	.string "My bird Pokémon want to battle\n"
 # 19 "data/maps/Route13_Frlg/scripts.pory"
 	.string "with you!$"
 # 20 "data/maps/Route13_Frlg/scripts.pory"
@@ -41,7 +41,7 @@ Route13_Text_SebastianIntro::
 # 21 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_SebastianDefeat::
 # 22 "data/maps/Route13_Frlg/scripts.pory"
-	.string "My PIDGEY and PIDGEOTTO combo\n"
+	.string "My Pidgey and Pidgeotto combo\n"
 # 23 "data/maps/Route13_Frlg/scripts.pory"
 	.string "lost?$"
 # 24 "data/maps/Route13_Frlg/scripts.pory"
@@ -49,7 +49,7 @@ Route13_Text_SebastianDefeat::
 # 25 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_SebastianPostBattle::
 # 26 "data/maps/Route13_Frlg/scripts.pory"
-	.string "My POKéMON look happy even though\n"
+	.string "My Pokémon look happy even though\n"
 # 27 "data/maps/Route13_Frlg/scripts.pory"
 	.string "they lost.$"
 # 28 "data/maps/Route13_Frlg/scripts.pory"
@@ -71,7 +71,7 @@ Route13_Text_SusieDefeat::
 # 36 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_SusiePostBattle::
 # 37 "data/maps/Route13_Frlg/scripts.pory"
-	.string "I want to become a good TRAINER.\n"
+	.string "I want to become a good Trainer.\n"
 # 38 "data/maps/Route13_Frlg/scripts.pory"
 	.string "I'll train hard, just watch.$"
 # 39 "data/maps/Route13_Frlg/scripts.pory"
@@ -81,7 +81,7 @@ Route13_Text_ValerieIntro::
 # 41 "data/maps/Route13_Frlg/scripts.pory"
 	.string "Wow!\n"
 # 42 "data/maps/Route13_Frlg/scripts.pory"
-	.string "Your BADGES are too cool!$"
+	.string "Your Badges are too cool!$"
 # 43 "data/maps/Route13_Frlg/scripts.pory"
 
 # 44 "data/maps/Route13_Frlg/scripts.pory"
@@ -93,15 +93,15 @@ Route13_Text_ValerieDefeat::
 # 47 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_ValeriePostBattle::
 # 48 "data/maps/Route13_Frlg/scripts.pory"
-	.string "You got those BADGES from GYM\n"
+	.string "You got those Badges from Gym\n"
 # 49 "data/maps/Route13_Frlg/scripts.pory"
-	.string "LEADERS. I know!$"
+	.string "Leaders. I know!$"
 # 50 "data/maps/Route13_Frlg/scripts.pory"
 
 # 51 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_GwenIntro::
 # 52 "data/maps/Route13_Frlg/scripts.pory"
-	.string "My cute POKéMON wish to make your\n"
+	.string "My cute Pokémon wish to make your\n"
 # 53 "data/maps/Route13_Frlg/scripts.pory"
 	.string "acquaintance.$"
 # 54 "data/maps/Route13_Frlg/scripts.pory"
@@ -117,7 +117,7 @@ Route13_Text_GwenDefeat::
 # 59 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_GwenPostBattle::
 # 60 "data/maps/Route13_Frlg/scripts.pory"
-	.string "You have to make POKéMON battle\n"
+	.string "You have to make Pokémon battle\n"
 # 61 "data/maps/Route13_Frlg/scripts.pory"
 	.string "to toughen them up.$"
 # 62 "data/maps/Route13_Frlg/scripts.pory"
@@ -125,7 +125,7 @@ Route13_Text_GwenPostBattle::
 # 63 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_AlmaIntro::
 # 64 "data/maps/Route13_Frlg/scripts.pory"
-	.string "I found CARBOS in a cave once\n"
+	.string "I found Carbos in a cave once\n"
 # 65 "data/maps/Route13_Frlg/scripts.pory"
 	.string "while I was spelunking.$"
 # 66 "data/maps/Route13_Frlg/scripts.pory"
@@ -141,9 +141,9 @@ Route13_Text_AlmaDefeat::
 # 71 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_AlmaPostBattle::
 # 72 "data/maps/Route13_Frlg/scripts.pory"
-	.string "CARBOS boosted the SPEED of my\n"
+	.string "Carbos boosted the Speed of my\n"
 # 73 "data/maps/Route13_Frlg/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 74 "data/maps/Route13_Frlg/scripts.pory"
 
 # 75 "data/maps/Route13_Frlg/scripts.pory"
@@ -187,7 +187,7 @@ Route13_Text_LolaPostBattle::
 # 94 "data/maps/Route13_Frlg/scripts.pory"
 	.string "I wonder which is stronger, male or\n"
 # 95 "data/maps/Route13_Frlg/scripts.pory"
-	.string "female POKéMON?$"
+	.string "female Pokémon?$"
 # 96 "data/maps/Route13_Frlg/scripts.pory"
 
 # 97 "data/maps/Route13_Frlg/scripts.pory"
@@ -195,7 +195,7 @@ Route13_Text_SheilaIntro::
 # 98 "data/maps/Route13_Frlg/scripts.pory"
 	.string "Do you want to battle some\n"
 # 99 "data/maps/Route13_Frlg/scripts.pory"
-	.string "POKéMON with me?$"
+	.string "Pokémon with me?$"
 # 100 "data/maps/Route13_Frlg/scripts.pory"
 
 # 101 "data/maps/Route13_Frlg/scripts.pory"
@@ -209,7 +209,7 @@ Route13_Text_SheilaPostBattle::
 # 105 "data/maps/Route13_Frlg/scripts.pory"
 	.string "I don't know anything about\n"
 # 106 "data/maps/Route13_Frlg/scripts.pory"
-	.string "POKéMON actually.\p"
+	.string "Pokémon actually.\p"
 # 107 "data/maps/Route13_Frlg/scripts.pory"
 	.string "The ones I use… I picked them\n"
 # 108 "data/maps/Route13_Frlg/scripts.pory"
@@ -239,7 +239,7 @@ Route13_Text_JaredPostBattle::
 # 120 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_RobertIntro::
 # 121 "data/maps/Route13_Frlg/scripts.pory"
-	.string "I always go with bird POKéMON.\n"
+	.string "I always go with bird Pokémon.\n"
 # 122 "data/maps/Route13_Frlg/scripts.pory"
 	.string "I've dedicated myself to them.$"
 # 123 "data/maps/Route13_Frlg/scripts.pory"
@@ -253,15 +253,15 @@ Route13_Text_RobertDefeat::
 # 127 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_RobertPostBattle::
 # 128 "data/maps/Route13_Frlg/scripts.pory"
-	.string "I wish I could fly like PIDGEY and\n"
+	.string "I wish I could fly like Pidgey and\n"
 # 129 "data/maps/Route13_Frlg/scripts.pory"
-	.string "PIDGEOTTO…$"
+	.string "Pidgeotto…$"
 # 130 "data/maps/Route13_Frlg/scripts.pory"
 
 # 131 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_LookToLeftOfThatPost::
 # 132 "data/maps/Route13_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 133 "data/maps/Route13_Frlg/scripts.pory"
 	.string "Look, look!\n"
 # 134 "data/maps/Route13_Frlg/scripts.pory"
@@ -271,16 +271,16 @@ Route13_Text_LookToLeftOfThatPost::
 # 136 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_SelectToSwitchItems::
 # 137 "data/maps/Route13_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 138 "data/maps/Route13_Frlg/scripts.pory"
-	.string "Use SELECT to switch items in the\n"
+	.string "Use Select to switch items in the\n"
 # 139 "data/maps/Route13_Frlg/scripts.pory"
-	.string "ITEMS window.$"
+	.string "Items window.$"
 # 140 "data/maps/Route13_Frlg/scripts.pory"
 
 # 141 "data/maps/Route13_Frlg/scripts.pory"
 Route13_Text_RouteSign::
 # 142 "data/maps/Route13_Frlg/scripts.pory"
-	.string "ROUTE 13\n"
+	.string "Route 13\n"
 # 143 "data/maps/Route13_Frlg/scripts.pory"
 	.string "North to SILENCE BRIDGE$"

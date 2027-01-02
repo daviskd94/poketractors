@@ -1,0 +1,149 @@
+diff --git a/include/pokemon_summary_screen.h b/include/pokemon_summary_screen.h
+index 26782d3..685867a 100644
+--- a/include/pokemon_summary_screen.h
++++ b/include/pokemon_summary_screen.h
+@@ -9,6 +9,10 @@ extern u8 gLastViewedMonIndex;
+ 
+ extern const struct SpriteTemplate gSpriteTemplate_MoveTypes;
+ extern const struct CompressedSpriteSheet gSpriteSheet_MoveTypes;
++
++// Same tile layout as gSpriteSheet_MoveTypes, using the active summary style.
++extern const struct CompressedSpriteSheet gSpriteSheet_SummaryStyleMoveTypes;
++extern const u16 *const gSummaryStyleMoveTypesPalette;
+ extern const struct CompressedSpriteSheet gSpriteSheet_CategoryIcons;
+ extern const struct SpritePalette gSpritePal_CategoryIcons;
+ extern const struct SpriteTemplate gSpriteTemplate_CategoryIcons;
+diff --git a/src/battle_info.c b/src/battle_info.c
+index 9b13c65..accbeaa 100644
+--- a/src/battle_info.c
++++ b/src/battle_info.c
+@@ -1382,10 +1382,10 @@ static void BattleInfoInit(void)
+     LoadSpritePalette(&sSpritePalette_BattleInfoHpBar);
+     LoadSpritePalette(&sSpritePalette_BattleInfoHpBarEndcap);
+     LoadSpriteSheet(&sSpriteSheet_BattleInfoUpdateIcon);
+-    LoadCompressedSpriteSheet(&gSpriteSheet_MoveTypes);
+-    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gMoveTypes_Pal,      .tag = gSpriteTemplate_MoveTypes.paletteTag }, 13);
+-    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gMoveTypes_Pal + 16, .tag = B_INFO_MOVE_TYPES_PAL_TAG_1 }, 14);
+-    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gMoveTypes_Pal + 32, .tag = B_INFO_MOVE_TYPES_PAL_TAG_2 }, 15);
++    LoadCompressedSpriteSheet(&gSpriteSheet_SummaryStyleMoveTypes);
++    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gSummaryStyleMoveTypesPalette,      .tag = gSpriteTemplate_MoveTypes.paletteTag }, 13);
++    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gSummaryStyleMoveTypesPalette + 16, .tag = B_INFO_MOVE_TYPES_PAL_TAG_1 }, 14);
++    LoadSpritePaletteInSlot(&(struct SpritePalette){ .data = gSummaryStyleMoveTypesPalette + 32, .tag = B_INFO_MOVE_TYPES_PAL_TAG_2 }, 15);
+     LoadSpriteSheet(&sSpriteSheet_BattleInfoDetailEffectsScrollbar);
+     LoadSpriteSheet(&sSpriteSheet_BattleInfoCursor);
+     LoadIndicatorSpritesGfx();
+diff --git a/src/pokedex_plus_hgss.c b/src/pokedex_plus_hgss.c
+index d947058..e324e12 100644
+--- a/src/pokedex_plus_hgss.c
++++ b/src/pokedex_plus_hgss.c
+@@ -1730,9 +1730,9 @@ static void CreateTypeIconSprites(void)
+ {
+     u8 i;
+ 
+-    LoadCompressedSpriteSheet(&gSpriteSheet_MoveTypes);
++    LoadCompressedSpriteSheet(&gSpriteSheet_SummaryStyleMoveTypes);
+     u32 paletteNum = gTypesInfo[TYPE_NORMAL].palette + TYPE_INFO_PALETTE_NUM_OFFSET;
+-    LoadPalette(gMoveTypes_Pal, OBJ_PLTT_ID(paletteNum), 3 * PLTT_SIZE_4BPP);
++    LoadPalette(gSummaryStyleMoveTypesPalette, OBJ_PLTT_ID(paletteNum), 3 * PLTT_SIZE_4BPP);
+     for (i = 0; i < 2; i++)
+     {
+         if (sPokedexView->typeIconSpriteIds[i] == 0xFF)
+diff --git a/src/pokemon_summary_screen.c b/src/pokemon_summary_screen.c
+index 0fe05b1..745b652 100644
+--- a/src/pokemon_summary_screen.c
++++ b/src/pokemon_summary_screen.c
+@@ -982,6 +982,34 @@ const struct CompressedSpriteSheet gSpriteSheet_MoveTypes =
+     .size = (NUMBER_OF_MON_TYPES + CONTEST_CATEGORIES_COUNT) * 0x100,
+     .tag = TAG_MOVE_TYPES
+ };
++// Shared by the SwSh summary, HGSS Pokédex and Battle Status. Keep the
++// original expansion sheet/palette available to other menus.
++#if SWSH_SUMMARY_SCREEN == TRUE && SWSH_SUMMARY_SWSH_TYPE_ICONS == TRUE
++static const u32 sSwshMoveTypes_Gfx[] = INCGFX_U32("graphics/summary_screen/swsh/move_types.png", ".4bpp.smol");
++#if SWSH_SUMMARY_SWSH_TYPE_ICONS_SV_PAL == TRUE
++static const u16 sSwshMoveTypes_Pal[] = INCGFX_U16("graphics/summary_screen/swsh/tera_types.png", ".gbapal");
++#else
++static const u16 sSwshMoveTypes_Pal[] = INCGFX_U16("graphics/summary_screen/swsh/move_types.png", ".gbapal");
++#endif
++#endif
++
++const struct CompressedSpriteSheet gSpriteSheet_SummaryStyleMoveTypes =
++{
++#if SWSH_SUMMARY_SCREEN == TRUE && SWSH_SUMMARY_SWSH_TYPE_ICONS == TRUE
++    .data = sSwshMoveTypes_Gfx,
++#else
++    .data = gMoveTypes_Gfx,
++#endif
++    .size = (NUMBER_OF_MON_TYPES + CONTEST_CATEGORIES_COUNT) * 0x100,
++    .tag = TAG_MOVE_TYPES,
++};
++
++#if SWSH_SUMMARY_SCREEN == TRUE && SWSH_SUMMARY_SWSH_TYPE_ICONS == TRUE
++const u16 *const gSummaryStyleMoveTypesPalette = sSwshMoveTypes_Pal;
++#else
++const u16 *const gSummaryStyleMoveTypesPalette = gMoveTypes_Pal;
++#endif
++
+ const struct SpriteTemplate gSpriteTemplate_MoveTypes =
+ {
+     .tileTag = TAG_MOVE_TYPES,
+diff --git a/src/swsh_summary_screen.c b/src/swsh_summary_screen.c
+index fcdb201..ce0d762 100644
+--- a/src/swsh_summary_screen.c
++++ b/src/swsh_summary_screen.c
+@@ -624,15 +624,6 @@ static const u16 sGenderIcons_Pal[]                 = INCGFX_U16("graphics/summa
+ static const u16 sDynamaxLevels_Pal[]               = INCGFX_U16("graphics/summary_screen/swsh/dynamax_levels.png", ".gbapal");
+ static const u16 sMoveSlot_Pals[]                   = INCGFX_U16("graphics/summary_screen/swsh/move_slot.png", ".gbapal");
+ static const u16 sMonShadow_Pal[]                   = INCGFX_U16("graphics/summary_screen/swsh/shadow.pal", ".gbapal");
+-#if SWSH_SUMMARY_SWSH_TYPE_ICONS == TRUE
+-    static const u32 sMoveTypes_Gfx[] = INCGFX_U32("graphics/summary_screen/swsh/move_types.png", ".4bpp.smol");
+-    #if SWSH_SUMMARY_SWSH_TYPE_ICONS_SV_PAL == TRUE
+-        static const u16 sMoveTypes_Pal[] = INCGFX_U16("graphics/summary_screen/swsh/tera_types.png", ".gbapal");
+-    #else
+-        static const u16 sMoveTypes_Pal[] = INCGFX_U16("graphics/summary_screen/swsh/move_types.png", ".gbapal");
+-    #endif
+-#endif
+-
+ 
+ static const struct BgTemplate sBgTemplates[] =
+ {
+@@ -1163,17 +1154,6 @@ static const union AnimCmd *const sSpriteAnimTable_MoveTypes[NUMBER_OF_MON_TYPES
+     [NUMBER_OF_MON_TYPES + CONTEST_CATEGORY_TOUGH] = sSpriteAnim_CategoryTough,
+ };
+ 
+-static const struct CompressedSpriteSheet sSpriteSheet_MoveTypes =
+-{
+-#if SWSH_SUMMARY_SWSH_TYPE_ICONS == TRUE
+-    .data = sMoveTypes_Gfx,
+-#else
+-    .data = gMoveTypes_Gfx,
+-#endif
+-    .size = (NUMBER_OF_MON_TYPES + CONTEST_CATEGORIES_COUNT) * 0x100,
+-    .tag = TAG_MOVE_TYPES
+-};
+-
+ static const struct SpriteTemplate sSpriteTemplate_MoveTypes =
+ {
+     .tileTag = TAG_MOVE_TYPES,
+@@ -2248,7 +2228,7 @@ static bool8 DecompressGraphics(void)
+         sMonSummaryScreen->switchCounter++;
+         break;
+     case 8:
+-        LoadCompressedSpriteSheet(&sSpriteSheet_MoveTypes);
++        LoadCompressedSpriteSheet(&gSpriteSheet_SummaryStyleMoveTypes);
+         sMonSummaryScreen->switchCounter++;
+         break;
+     case 9:
+@@ -2293,11 +2273,7 @@ static bool8 DecompressGraphics(void)
+         sMonSummaryScreen->switchCounter++;
+         break;
+     case 19:
+-    #if SWSH_SUMMARY_SWSH_TYPE_ICONS == TRUE
+-        LoadPalette(sMoveTypes_Pal, OBJ_PLTT_ID(13), 3 * PLTT_SIZE_4BPP);
+-    #else
+-        LoadPalette(gMoveTypes_Pal, OBJ_PLTT_ID(13), 3 * PLTT_SIZE_4BPP);
+-    #endif
++        LoadPalette(gSummaryStyleMoveTypesPalette, OBJ_PLTT_ID(13), 3 * PLTT_SIZE_4BPP);
+         sMonSummaryScreen->switchCounter++;
+         break;
+     case 20:

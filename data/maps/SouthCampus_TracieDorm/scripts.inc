@@ -151,7 +151,7 @@ TracieDorm_Enter_Text_3:
 TracieDorm_Enter_Text_4:
 # 28 "data/maps/SouthCampus_TracieDorm/scripts.pory"
 	.string "You know how I forget things\n"
-	.string "all the time?\n"
+	.string "all the time?\p"
 	.string "This helps me keep track of everything!\p"
 	.string "Just press {START_BUTTON} and select {COLOR BLUE}Quest Log {COLOR DARK_GRAY}\n"
 	.string "to view your requests!\p"

@@ -20,9 +20,13 @@ void BattleIntroSlide3(u8);
 static void BattleIntroSlideLink(u8);
 static void BattleIntroSlidePartner(u8);
 static void BattleIntroNoSlide(u8);
+static void BattleIntroSlide1Step(u8);
+static void BattleIntroSlide2Step(u8);
+static void BattleIntroSlide3Step(u8);
 
 #define tState data[0]
 #define tEnvironment data[1]
+#define tSpeedAccumulator data[7]
 
 void HandleIntroSlide(u8 environment)
 {
@@ -55,6 +59,7 @@ void HandleIntroSlide(u8 environment)
     gTasks[taskId].data[4] = 0;
     gTasks[taskId].data[5] = 0;
     gTasks[taskId].data[6] = 0;
+    gTasks[taskId].tSpeedAccumulator = 0;
 }
 
 static void BattleIntroSlideEnd(u8 taskId)
@@ -119,7 +124,61 @@ static void BattleIntroNoSlide(u8 taskId)
     }
 }
 
+bool32 IsFastBattleIntroSlideEnabled(void)
+{
+    return B_FAST_INTRO_SLIDE
+        && !B_FAST_INTRO_NO_SLIDE
+        && !gTestRunnerHeadless
+        && !HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK
+                            | BATTLE_TYPE_INGAME_PARTNER | BATTLE_TYPE_MULTI);
+}
+
+// Alternate one and two logical ticks per frame, keeping the original
+// motion, packed window registers, exact counters and blend steps intact.
+// Preserve frame boundaries between intro phases and never tick a dead task.
+static void RunBattleIntroSlide(u8 taskId, TaskFunc step)
+{
+    if (!IsFastBattleIntroSlideEnabled())
+    {
+        step(taskId);
+        return;
+    }
+
+    s16 state = gTasks[taskId].tState;
+    step(taskId);
+
+    if (!gTasks[taskId].isActive)
+        return;
+
+    if (gTasks[taskId].tState != state)
+    {
+        gTasks[taskId].tSpeedAccumulator = 0;
+        return;
+    }
+
+    if (++gTasks[taskId].tSpeedAccumulator == 2)
+    {
+        gTasks[taskId].tSpeedAccumulator = 0;
+        step(taskId);
+    }
+}
+
 void BattleIntroSlide1(u8 taskId)
+{
+    RunBattleIntroSlide(taskId, BattleIntroSlide1Step);
+}
+
+void BattleIntroSlide2(u8 taskId)
+{
+    RunBattleIntroSlide(taskId, BattleIntroSlide2Step);
+}
+
+void BattleIntroSlide3(u8 taskId)
+{
+    RunBattleIntroSlide(taskId, BattleIntroSlide3Step);
+}
+
+static void BattleIntroSlide1Step(u8 taskId)
 {
     int i;
     if (B_FAST_INTRO_NO_SLIDE || gTestRunnerHeadless)
@@ -206,7 +265,7 @@ void BattleIntroSlide1(u8 taskId)
     }
 }
 
-void BattleIntroSlide2(u8 taskId)
+static void BattleIntroSlide2Step(u8 taskId)
 {
     int i;
     if (B_FAST_INTRO_NO_SLIDE || gTestRunnerHeadless)
@@ -321,7 +380,7 @@ void BattleIntroSlide2(u8 taskId)
         SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(gTasks[taskId].data[4], 0));
 }
 
-void BattleIntroSlide3(u8 taskId)
+static void BattleIntroSlide3Step(u8 taskId)
 {
     int i;
     if (B_FAST_INTRO_NO_SLIDE || gTestRunnerHeadless)

@@ -93,7 +93,7 @@ SSAnne_Deck_Text_EdmondDefeat::
 # 47 "data/maps/SSAnne_Deck_Frlg/scripts.pory"
 SSAnne_Deck_Text_EdmondPostBattle::
 # 48 "data/maps/SSAnne_Deck_Frlg/scripts.pory"
-	.string "How many kinds of POKéMON do you\n"
+	.string "How many kinds of Pokémon do you\n"
 # 49 "data/maps/SSAnne_Deck_Frlg/scripts.pory"
 	.string "think there are in this big world?$"
 # 50 "data/maps/SSAnne_Deck_Frlg/scripts.pory"
@@ -117,4 +117,4 @@ SSAnne_Deck_Text_TrevorPostBattle::
 # 59 "data/maps/SSAnne_Deck_Frlg/scripts.pory"
 	.string "My pa said there are 100 kinds of\n"
 # 60 "data/maps/SSAnne_Deck_Frlg/scripts.pory"
-	.string "POKéMON. I think there are more.$"
+	.string "Pokémon. I think there are more.$"

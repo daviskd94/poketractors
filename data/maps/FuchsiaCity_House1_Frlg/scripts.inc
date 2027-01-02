@@ -41,7 +41,7 @@ FuchsiaCity_House1_EventScript_LittleBoy::
 # 21 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
 FuchsiaCity_House1_Text_WardenIsOldHasFalseTeeth::
 # 22 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
-	.string "The SAFARI ZONE's WARDEN is old, \n"
+	.string "The Safari Zone's WARDEN is old, \n"
 # 23 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
 	.string "but he's still very much active.\p"
 # 24 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
@@ -53,7 +53,7 @@ FuchsiaCity_House1_Text_BillIsMyGrandson::
 # 27 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
 	.string "Hmm?\n"
 # 28 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
-	.string "You've met BILL?\p"
+	.string "You've met Bill?\p"
 # 29 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
 	.string "He's my grandson!\p"
 # 30 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
@@ -65,7 +65,7 @@ FuchsiaCity_House1_Text_BillIsMyGrandson::
 # 33 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
 FuchsiaCity_House1_Text_BillFilesHisOwnMonData::
 # 34 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
-	.string "BILL files his own POKéMON data on\n"
+	.string "Bill files his own Pokémon data on\n"
 # 35 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"
 	.string "his PC.\p"
 # 36 "data/maps/FuchsiaCity_House1_Frlg/scripts.pory"

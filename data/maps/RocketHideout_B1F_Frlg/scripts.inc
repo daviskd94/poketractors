@@ -149,13 +149,13 @@ RocketHideout_B1F_Text_Grunt1PostBattle::
 # 75 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
 	.string "Blast it… You're dissing TEAM\n"
 # 76 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
-	.string "ROCKET, aren't you?$"
+	.string "Rocket, aren't you?$"
 # 77 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
 
 # 78 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
 RocketHideout_B1F_Text_Grunt2Intro::
 # 79 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
-	.string "You broke into TEAM ROCKET's\n"
+	.string "You broke into Team Rocket's\n"
 # 80 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
 	.string "operation? What nerve!$"
 # 81 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
@@ -189,7 +189,7 @@ RocketHideout_B1F_Text_Grunt3Defeat::
 # 95 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
 RocketHideout_B1F_Text_Grunt3PostBattle::
 # 96 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
-	.string "SILPH SCOPE? Humph!\n"
+	.string "Silph Scope? Humph!\n"
 # 97 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
 	.string "I don't know where it is.$"
 # 98 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
@@ -211,7 +211,7 @@ RocketHideout_B1F_Text_Grunt4PostBattle::
 # 106 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
 	.string "Okay, I'll talk…\n"
 # 107 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
-	.string "Take the elevator to see my BOSS.$"
+	.string "Take the elevator to see my Boss.$"
 # 108 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"
 
 # 109 "data/maps/RocketHideout_B1F_Frlg/scripts.pory"

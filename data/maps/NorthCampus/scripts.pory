@@ -299,6 +299,11 @@ script NorthCampus_EnterWildArea {
     releaseobject(LOCALID_PROFESSOR_ASPEN)
     fadedefaultbgm
     callnative(UpdateFollowingPokemon)
+    subquestmenu(QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW)
+    playse(SE_DEX_SEARCH)
+    msgbox(format("{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p{COLOR BLUE}To the Library!{COLOR DARK_GRAY} is now active."))
+    waitse
+    openquestmenu_active
     releaseall
     end
 }

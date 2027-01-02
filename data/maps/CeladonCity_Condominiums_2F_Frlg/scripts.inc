@@ -17,4 +17,4 @@ CeladonCity_Condominiums_2F_EventScript_MeetingRoomSign::
 # 9 "data/maps/CeladonCity_Condominiums_2F_Frlg/scripts.pory"
 CeladonCity_Condominiums_2F_Text_GameFreakMeetingRoom::
 # 10 "data/maps/CeladonCity_Condominiums_2F_Frlg/scripts.pory"
-	.string "GAME FREAK Meeting Room$"
+	.string "Game Freak Meeting Room$"

@@ -261,9 +261,9 @@ SaffronCity_Text_WhatDoYouWantGetLost::
 # 131 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_BossTakeTownForTeamRocket::
 # 132 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "BOSS said he'll take this town\n"
+	.string "Boss said he'll take this town\n"
 # 133 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "in the name of TEAM ROCKET!$"
+	.string "in the name of Team Rocket!$"
 # 134 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 135 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -277,7 +277,7 @@ SaffronCity_Text_DontGetDefiantOrIllHurtYou::
 # 139 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_SaffronBelongsToTeamRocket::
 # 140 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "SAFFRON belongs to TEAM ROCKET!$"
+	.string "Saffron belongs to Team Rocket!$"
 # 141 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 142 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -299,9 +299,9 @@ SaffronCity_Text_WatchWhereYoureWalking::
 # 150 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_WeCanExploitMonsAroundWorld::
 # 151 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "With SILPH under control, we can\n"
+	.string "With Silph under control, we can\n"
 # 152 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "exploit POKéMON around the world!\p"
+	.string "exploit Pokémon around the world!\p"
 # 153 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "We'll get stinking rich, yeahah!$"
 # 154 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -309,7 +309,7 @@ SaffronCity_Text_WeCanExploitMonsAroundWorld::
 # 155 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_YouBeatTeamRocket::
 # 156 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "You beat TEAM ROCKET all alone?\n"
+	.string "You beat Team Rocket all alone?\n"
 # 157 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "That's amazing!$"
 # 158 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -317,7 +317,7 @@ SaffronCity_Text_YouBeatTeamRocket::
 # 159 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_SafeToGoOutAgain::
 # 160 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "Yeah! TEAM ROCKET is gone!\n"
+	.string "Yeah! Team Rocket is gone!\n"
 # 161 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "It's safe to go out again!$"
 # 162 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -331,15 +331,15 @@ SaffronCity_Text_PeopleComingBackToSaffron::
 # 166 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "They should be flocking back to\n"
 # 167 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "SAFFRON now.$"
+	.string "Saffron now.$"
 # 168 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 169 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_FlewHereOnPidgeot::
 # 170 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "I flew here on my PIDGEOT when\n"
+	.string "I flew here on my Pidgeot when\n"
 # 171 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "I read about SILPH.\p"
+	.string "I read about Silph.\p"
 # 172 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "It's already over?\n"
 # 173 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -349,15 +349,15 @@ SaffronCity_Text_FlewHereOnPidgeot::
 # 175 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_Pidgeot::
 # 176 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "PIDGEOT: Bi bibii!$"
+	.string "Pidgeot: Bi bibii!$"
 # 177 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 178 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_SawRocketBossEscaping::
 # 179 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "I saw the ROCKET BOSS escaping\n"
+	.string "I saw the Rocket Boss escaping\n"
 # 180 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "SILPH's building.$"
+	.string "Silph's building.$"
 # 181 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 182 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -381,7 +381,7 @@ SaffronCity_Text_HesTakingASnooze::
 # 191 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_CitySign::
 # 192 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "SAFFRON CITY\n"
+	.string "Saffron City\n"
 # 193 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "Shining, Golden Land of Commerce$"
 # 194 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -389,25 +389,25 @@ SaffronCity_Text_CitySign::
 # 195 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_FightingDojo::
 # 196 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "FIGHTING DOJO$"
+	.string "Fighting Dojo$"
 # 197 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 198 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_GymSign::
 # 199 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "SAFFRON CITY POKéMON GYM\n"
+	.string "Saffron City Pokémon Gym\n"
 # 200 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "LEADER: SABRINA\l"
+	.string "Leader: Sabrina\l"
 # 201 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "The Master of PSYCHIC POKéMON!$"
+	.string "The Master of PSYCHIC Pokémon!$"
 # 202 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 203 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_FullHealCuresStatus::
 # 204 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 205 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "FULL HEAL cures all ailments like\n"
+	.string "Full Heal cures all ailments like\n"
 # 206 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "burns, paralysis, poisoning,\l"
 # 207 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -421,33 +421,33 @@ SaffronCity_Text_FullHealCuresStatus::
 # 211 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_GreatBallImprovedCatchRate::
 # 212 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 213 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "The new GREAT BALL offers improved\n"
+	.string "The new Great Ball offers improved\n"
 # 214 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "catching rates.\p"
 # 215 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "Try it on those hard-to-catch\n"
 # 216 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 217 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 218 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_SilphCoSign::
 # 219 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "SILPH CO. OFFICE BUILDING$"
+	.string "Silph Co. Office BUILDING$"
 # 220 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 221 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_MrPsychicsHouse::
 # 222 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "MR. PSYCHIC'S HOUSE$"
+	.string "Mr. PSYCHIC'S house$"
 # 223 "data/maps/SaffronCity_Frlg/scripts.pory"
 
 # 224 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_SilphsLatestProduct::
 # 225 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "SILPH's latest product!\n"
+	.string "Silph's latest product!\n"
 # 226 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "Release to be determined…$"
 # 227 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -455,9 +455,9 @@ SaffronCity_Text_SilphsLatestProduct::
 # 228 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_TrainerFanClubSign::
 # 229 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "POKéMON TRAINER FAN CLUB\p"
+	.string "Pokémon Trainer Fan Club\p"
 # 230 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "Many TRAINERS have scribbled their\n"
+	.string "Many Trainers have scribbled their\n"
 # 231 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "names on this sign.$"
 # 232 "data/maps/SaffronCity_Frlg/scripts.pory"
@@ -465,16 +465,16 @@ SaffronCity_Text_TrainerFanClubSign::
 # 233 "data/maps/SaffronCity_Frlg/scripts.pory"
 SaffronCity_Text_HowCanClubNotRecognizeLance::
 # 234 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "This FAN CLUB…\n"
+	.string "This Fan Club…\n"
 # 235 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "No one here has a clue!\p"
 # 236 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "How could they not recognize\n"
 # 237 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "the brilliance that is LANCE?\p"
+	.string "the brilliance that is Lance?\p"
 # 238 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "He stands for justice!\n"
 # 239 "data/maps/SaffronCity_Frlg/scripts.pory"
 	.string "He's cool, and yet passionate!\l"
 # 240 "data/maps/SaffronCity_Frlg/scripts.pory"
-	.string "He's the greatest, LANCE!$"
+	.string "He's the greatest, Lance!$"

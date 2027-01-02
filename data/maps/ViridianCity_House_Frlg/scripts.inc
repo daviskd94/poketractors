@@ -65,7 +65,7 @@ ViridianCity_House_Text_NicknamingIsFun::
 # 33 "data/maps/ViridianCity_House_Frlg/scripts.pory"
 ViridianCity_House_Text_MyDaddyLovesMonsToo::
 # 34 "data/maps/ViridianCity_House_Frlg/scripts.pory"
-	.string "My daddy loves POKéMON, too.$"
+	.string "My daddy loves Pokémon, too.$"
 # 35 "data/maps/ViridianCity_House_Frlg/scripts.pory"
 
 # 36 "data/maps/ViridianCity_House_Frlg/scripts.pory"
@@ -77,6 +77,6 @@ ViridianCity_House_Text_Speary::
 # 39 "data/maps/ViridianCity_House_Frlg/scripts.pory"
 ViridianCity_House_Text_SpearowNameSpeary::
 # 40 "data/maps/ViridianCity_House_Frlg/scripts.pory"
-	.string "SPEAROW\n"
+	.string "Spearow\n"
 # 41 "data/maps/ViridianCity_House_Frlg/scripts.pory"
 	.string "Name: SPEARY$"

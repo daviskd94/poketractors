@@ -95,6 +95,12 @@ enum
 #define TAG_TERA_INDICATOR_PAL          0xD77A
 
 #define MOVE_INFO_WINDOW_TAG 0xE722 // bwBattleUI
+#define BATTLE_STATUS_HINT_WINDOW_TAG 0xE723
+
+// Tile and palette tags use separate namespaces. Keep native hints, BW
+// window triggers, and ability pop-ups on independently owned palettes.
+#define TAG_BATTLE_HINT_PAL BATTLE_STATUS_HINT_WINDOW_TAG
+#define TAG_BW_WINDOW_PAL TAG_LAST_BALL_WINDOW
 
 // start bwBattleUI
 enum
@@ -163,6 +169,7 @@ void CreateItemPopUp(enum BattlerId battlerId);
 void FreeAbilityPopUpGfx(void);
 // start bwBattleUI
 bool32 IsAnyAbilityPopUpActive(void);
+void TryFreeBattleHintPalettes(void);
 void DestroyMoveInfoWinGfx(struct Sprite *sprite);
 void DestroyLastUsedBallWinGfx(struct Sprite *sprite);
 void DestroyLastUsedBallGfx(struct Sprite *sprite);

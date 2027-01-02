@@ -137,7 +137,7 @@ EverGrandeCity_SidneysRoom_Text_IntroSpeech:
 # 69 "data/maps/EverGrandeCity_SidneysRoom/scripts.pory"
 	.string "Welcome, challenger!\n"
 # 70 "data/maps/EverGrandeCity_SidneysRoom/scripts.pory"
-	.string "I'm SIDNEY of the ELITE FOUR.\p"
+	.string "I'm Sidney of the Elite Four.\p"
 # 71 "data/maps/EverGrandeCity_SidneysRoom/scripts.pory"
 	.string "I like that look you're giving me.\n"
 # 72 "data/maps/EverGrandeCity_SidneysRoom/scripts.pory"
@@ -149,7 +149,7 @@ EverGrandeCity_SidneysRoom_Text_IntroSpeech:
 # 75 "data/maps/EverGrandeCity_SidneysRoom/scripts.pory"
 	.string "a battle that can only be staged\l"
 # 76 "data/maps/EverGrandeCity_SidneysRoom/scripts.pory"
-	.string "here in the POKéMON LEAGUE!$"
+	.string "here in the Pokémon League!$"
 # 77 "data/maps/EverGrandeCity_SidneysRoom/scripts.pory"
 
 # 78 "data/maps/EverGrandeCity_SidneysRoom/scripts.pory"

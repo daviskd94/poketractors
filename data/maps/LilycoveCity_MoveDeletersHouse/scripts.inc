@@ -141,9 +141,9 @@ LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove:
 # 71 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
 	.string "Uh…\n"
 # 72 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
-	.string "Oh, yes, I'm the MOVE DELETER.\p"
+	.string "Oh, yes, I'm the Move Deleter.\p"
 # 73 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
-	.string "I can make POKéMON forget their moves.\p"
+	.string "I can make Pokémon forget their moves.\p"
 # 74 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
 	.string "Would you like me to do that?$"
 # 75 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
@@ -151,7 +151,7 @@ LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove:
 # 76 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
 LilycoveCity_MoveDeletersHouse_Text_WhichMonShouldForget:
 # 77 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
-	.string "Which POKéMON should forget a move?$"
+	.string "Which Pokémon should forget a move?$"
 # 78 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
 
 # 79 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
@@ -199,7 +199,7 @@ LilycoveCity_MoveDeletersHouse_Text_EggCantForgetMoves:
 # 100 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
 	.string "What?\n"
 # 101 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
-	.string "No EGG should know any moves.$"
+	.string "No Egg should know any moves.$"
 # 102 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"
 
 # 103 "data/maps/LilycoveCity_MoveDeletersHouse/scripts.pory"

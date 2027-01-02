@@ -75,7 +75,7 @@ SootopolisCity_House6_Text_FirstGuestInWhileTakeDoll:
 # 38 "data/maps/SootopolisCity_House6/scripts.pory"
 	.string "You've brightened up my day, so I'll\n"
 # 39 "data/maps/SootopolisCity_House6/scripts.pory"
-	.string "give you a big WAILMER DOLL.$"
+	.string "give you a big Wailmer Doll.$"
 # 40 "data/maps/SootopolisCity_House6/scripts.pory"
 
 # 41 "data/maps/SootopolisCity_House6/scripts.pory"
@@ -97,10 +97,10 @@ SootopolisCity_House6_Text_DontWantThisDoll:
 # 49 "data/maps/SootopolisCity_House6/scripts.pory"
 	.string "Are you sure?\n"
 # 50 "data/maps/SootopolisCity_House6/scripts.pory"
-	.string "You don't want this DOLL?$"
+	.string "You don't want this Doll?$"
 # 51 "data/maps/SootopolisCity_House6/scripts.pory"
 
 # 52 "data/maps/SootopolisCity_House6/scripts.pory"
 SootopolisCity_House6_Text_LovePlushDolls:
 # 53 "data/maps/SootopolisCity_House6/scripts.pory"
-	.string "I love plush DOLLS!$"
+	.string "I love plush Dolls!$"

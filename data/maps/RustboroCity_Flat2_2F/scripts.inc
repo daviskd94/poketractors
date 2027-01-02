@@ -49,7 +49,7 @@ RustboroCity_Flat2_2F_EventScript_GavePremierBall::
 # 25 "data/maps/RustboroCity_Flat2_2F/scripts.pory"
 RustboroCity_Flat2_2F_Text_DevonWasTinyInOldDays:
 # 26 "data/maps/RustboroCity_Flat2_2F/scripts.pory"
-	.string "Way back in the old days, DEVON was just\n"
+	.string "Way back in the old days, Devon was just\n"
 # 27 "data/maps/RustboroCity_Flat2_2F/scripts.pory"
 	.string "a teeny, tiny company.$"
 # 28 "data/maps/RustboroCity_Flat2_2F/scripts.pory"
@@ -71,4 +71,4 @@ RustboroCity_Flat2_2F_Text_GoingToWorkAtDevonToo:
 # 36 "data/maps/RustboroCity_Flat2_2F/scripts.pory"
 	.string "When I grow up, I'm going to work for\n"
 # 37 "data/maps/RustboroCity_Flat2_2F/scripts.pory"
-	.string "DEVON, too.$"
+	.string "Devon, too.$"

@@ -67,8 +67,8 @@ DewfordTown_PokemonCenter_1F_Text_StoneCavern:
 # 34 "data/maps/DewfordTown_PokemonCenter_1F/scripts.pory"
 DewfordTown_PokemonCenter_1F_Text_FaintedMonCanUseHM:
 # 35 "data/maps/DewfordTown_PokemonCenter_1F/scripts.pory"
-	.string "Even if a POKéMON faints and can't\n"
+	.string "Even if a Pokémon faints and can't\n"
 # 36 "data/maps/DewfordTown_PokemonCenter_1F/scripts.pory"
 	.string "battle, it can still use a move learned\l"
 # 37 "data/maps/DewfordTown_PokemonCenter_1F/scripts.pory"
-	.string "from a HIDDEN MACHINE (HM).$"
+	.string "from a Hidden Machine (HM).$"

@@ -55,7 +55,7 @@ LavenderTown_House1_EventScript_Cubone::
 # 28 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
 LavenderTown_House1_Text_Cubone::
 # 29 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
-	.string "CUBONE: Kyarugoo!$"
+	.string "Cubone: Kyarugoo!$"
 # 30 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
 
 # 31 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
@@ -65,17 +65,17 @@ LavenderTown_House1_Text_RocketsKilledCubonesMother::
 # 33 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
 	.string "They deserve no mercy!\p"
 # 34 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
-	.string "That poor CUBONE's mother…\p"
+	.string "That poor Cubone's mother…\p"
 # 35 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
 	.string "It was killed trying to escape from\n"
 # 36 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
-	.string "TEAM ROCKET.$"
+	.string "Team Rocket.$"
 # 37 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
 
 # 38 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
 LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
 # 39 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
-	.string "The ghost of POKéMON TOWER is\n"
+	.string "The ghost of Pokémon Tower is\n"
 # 40 "data/maps/LavenderTown_House1_Frlg/scripts.pory"
 	.string "gone!\p"
 # 41 "data/maps/LavenderTown_House1_Frlg/scripts.pory"

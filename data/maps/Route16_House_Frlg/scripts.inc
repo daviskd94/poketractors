@@ -111,4 +111,4 @@ Route16_House_Text_DontHaveAnyRoomForThis::
 # 56 "data/maps/Route16_House_Frlg/scripts.pory"
 Route16_House_Text_Fearow::
 # 57 "data/maps/Route16_House_Frlg/scripts.pory"
-	.string "FEAROW: Kyueen!$"
+	.string "Fearow: Kyueen!$"

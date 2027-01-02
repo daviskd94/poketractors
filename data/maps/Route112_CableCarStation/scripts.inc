@@ -173,7 +173,7 @@ Route112_CableCarStation_Movement_ExitCableCar:
 # 87 "data/maps/Route112_CableCarStation/scripts.pory"
 Route112_CableCarStation_Text_CableCarReadyGetOn:
 # 88 "data/maps/Route112_CableCarStation/scripts.pory"
-	.string "The CABLE CAR is ready to go up.\n"
+	.string "The Cable Car is ready to go up.\n"
 # 89 "data/maps/Route112_CableCarStation/scripts.pory"
 	.string "Would you like to be on it?$"
 # 90 "data/maps/Route112_CableCarStation/scripts.pory"

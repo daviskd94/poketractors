@@ -169,7 +169,7 @@ SevenIsland_SevaultCanyon_House_Text_ChanseyDanceJoinIn::
 # 85 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
 	.string "Dance, dance!\n"
 # 86 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
-	.string "CHANSEY Dance!\p"
+	.string "Chansey Dance!\p"
 # 87 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
 	.string "You join in, too!\n"
 # 88 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
@@ -191,7 +191,7 @@ SevenIsland_SevaultCanyon_House_Text_ComeOnDance::
 # 96 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
 SevenIsland_SevaultCanyon_House_Text_DancedChanseyDance::
 # 97 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
-	.string "{PLAYER} danced the CHANSEY Dance!$"
+	.string "{PLAYER} danced the Chansey Dance!$"
 # 98 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
 
 # 99 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
@@ -207,4 +207,4 @@ SevenIsland_SevaultCanyon_House_Text_YoureAllChipperNow::
 # 104 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
 SevenIsland_SevaultCanyon_House_Text_Chansey::
 # 105 "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.pory"
-	.string "CHANSEY: Chansi! Chansi!$"
+	.string "Chansey: Chansi! Chansi!$"

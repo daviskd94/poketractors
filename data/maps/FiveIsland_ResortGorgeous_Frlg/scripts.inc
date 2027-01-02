@@ -135,7 +135,7 @@ FiveIsland_ResortGorgeous_Text_CelinaDefeat::
 # 68 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_Text_CelinaPostBattle::
 # 69 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
-	.string "GILLIAN?\n"
+	.string "Gillian?\n"
 # 70 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
 	.string "Please tilt your head slightly…\l"
 # 71 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
@@ -197,7 +197,7 @@ FiveIsland_ResortGorgeous_Text_GillianIntro::
 # 99 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
 	.string "I'm thinking of having a pool\n"
 # 100 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
-	.string "made specially for POKéMON.$"
+	.string "made specially for Pokémon.$"
 # 101 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
 
 # 102 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
@@ -265,7 +265,7 @@ FiveIsland_ResortGorgeous_Text_TobyPostBattle::
 # 133 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
 # 134 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
-	.string "SELPHY: Thank you.\p"
+	.string "Selphy: Thank you.\p"
 # 135 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
 	.string "You may go now.$"
 # 136 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
@@ -273,4 +273,4 @@ FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
 # 137 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
 FiveIsland_ResortGorgeous_Text_SelphysHouse::
 # 138 "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.pory"
-	.string "SELPHY'S HOUSE$"
+	.string "Selphy's house$"

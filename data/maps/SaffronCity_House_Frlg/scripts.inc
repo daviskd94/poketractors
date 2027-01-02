@@ -65,25 +65,25 @@ SaffronCity_House_Text_DontLookAtMyLetter::
 # 33 "data/maps/SaffronCity_House_Frlg/scripts.pory"
 SaffronCity_House_Text_Pidgey::
 # 34 "data/maps/SaffronCity_House_Frlg/scripts.pory"
-	.string "PIDGEY: Kurukkoo!$"
+	.string "Pidgey: Kurukkoo!$"
 # 35 "data/maps/SaffronCity_House_Frlg/scripts.pory"
 
 # 36 "data/maps/SaffronCity_House_Frlg/scripts.pory"
 SaffronCity_House_Text_GettingCopycatPokeDoll::
 # 37 "data/maps/SaffronCity_House_Frlg/scripts.pory"
-	.string "The COPYCAT is cute!\n"
+	.string "The Copycat is cute!\n"
 # 38 "data/maps/SaffronCity_House_Frlg/scripts.pory"
-	.string "I'm getting her a POKé DOLL.$"
+	.string "I'm getting her a Poké Doll.$"
 # 39 "data/maps/SaffronCity_House_Frlg/scripts.pory"
 
 # 40 "data/maps/SaffronCity_House_Frlg/scripts.pory"
 SaffronCity_House_Text_ExplainPPUp::
 # 41 "data/maps/SaffronCity_House_Frlg/scripts.pory"
-	.string "I was given a PP UP as a gift.\p"
+	.string "I was given a PP Up as a gift.\p"
 # 42 "data/maps/SaffronCity_House_Frlg/scripts.pory"
 	.string "It's used to increase the PP of\n"
 # 43 "data/maps/SaffronCity_House_Frlg/scripts.pory"
-	.string "a POKéMON's move.\p"
+	.string "a Pokémon's move.\p"
 # 44 "data/maps/SaffronCity_House_Frlg/scripts.pory"
 	.string "I should use it on a powerful move\n"
 # 45 "data/maps/SaffronCity_House_Frlg/scripts.pory"

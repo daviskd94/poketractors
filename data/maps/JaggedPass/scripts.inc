@@ -301,7 +301,7 @@ JaggedPass_EventScript_Autumn::
 # 151 "data/maps/JaggedPass/scripts.pory"
 JaggedPass_Text_EricIntro:
 # 152 "data/maps/JaggedPass/scripts.pory"
-	.string "MT. CHIMNEY's JAGGED PASS…\p"
+	.string "Mt. Chimney's Jagged Pass…\p"
 # 153 "data/maps/JaggedPass/scripts.pory"
 	.string "Now this is what I've always wanted\n"
 # 154 "data/maps/JaggedPass/scripts.pory"
@@ -321,7 +321,7 @@ JaggedPass_Text_EricDefeat:
 # 161 "data/maps/JaggedPass/scripts.pory"
 JaggedPass_Text_EricPostBattle:
 # 162 "data/maps/JaggedPass/scripts.pory"
-	.string "Yes, I did lose at POKéMON…\p"
+	.string "Yes, I did lose at Pokémon…\p"
 # 163 "data/maps/JaggedPass/scripts.pory"
 	.string "But, when it comes to the love of\n"
 # 164 "data/maps/JaggedPass/scripts.pory"
@@ -367,7 +367,7 @@ JaggedPass_Text_DianaRematchIntro:
 # 184 "data/maps/JaggedPass/scripts.pory"
 	.string "Picnics are fun wherever you go.\n"
 # 185 "data/maps/JaggedPass/scripts.pory"
-	.string "Just like POKéMON!$"
+	.string "Just like Pokémon!$"
 # 186 "data/maps/JaggedPass/scripts.pory"
 
 # 187 "data/maps/JaggedPass/scripts.pory"
@@ -389,7 +389,7 @@ JaggedPass_Text_DianaPostRematch:
 # 195 "data/maps/JaggedPass/scripts.pory"
 JaggedPass_Text_EthanIntro:
 # 196 "data/maps/JaggedPass/scripts.pory"
-	.string "JAGGED PASS is hard to walk on.\n"
+	.string "Jagged Pass is hard to walk on.\n"
 # 197 "data/maps/JaggedPass/scripts.pory"
 	.string "It's a good place for training.$"
 # 198 "data/maps/JaggedPass/scripts.pory"
@@ -405,7 +405,7 @@ JaggedPass_Text_EthanDefeat:
 # 203 "data/maps/JaggedPass/scripts.pory"
 JaggedPass_Text_EthanPostBattle:
 # 204 "data/maps/JaggedPass/scripts.pory"
-	.string "If I had an ACRO BIKE, I'd be able to\n"
+	.string "If I had an Acro Bike, I'd be able to\n"
 # 205 "data/maps/JaggedPass/scripts.pory"
 	.string "jump ledges.$"
 # 206 "data/maps/JaggedPass/scripts.pory"
@@ -417,7 +417,7 @@ JaggedPass_Text_EthanRegister:
 # 209 "data/maps/JaggedPass/scripts.pory"
 	.string "I'll be sure to win!\p"
 # 210 "data/maps/JaggedPass/scripts.pory"
-	.string "Can you register me in your POKéNAV?$"
+	.string "Can you register me in your PokéNav?$"
 # 211 "data/maps/JaggedPass/scripts.pory"
 
 # 212 "data/maps/JaggedPass/scripts.pory"
@@ -439,9 +439,9 @@ JaggedPass_Text_EthanRematchDefeat:
 # 220 "data/maps/JaggedPass/scripts.pory"
 JaggedPass_Text_EthanPostRematch:
 # 221 "data/maps/JaggedPass/scripts.pory"
-	.string "I should get an ACRO BIKE from RYDEL\n"
+	.string "I should get an Acro Bike from Rydel\n"
 # 222 "data/maps/JaggedPass/scripts.pory"
-	.string "in MAUVILLE CITY…$"
+	.string "in Mauville City…$"
 # 223 "data/maps/JaggedPass/scripts.pory"
 
 # 224 "data/maps/JaggedPass/scripts.pory"
@@ -461,7 +461,7 @@ JaggedPass_Text_GruntDefeat:
 # 231 "data/maps/JaggedPass/scripts.pory"
 	.string "Urrrgh…\p"
 # 232 "data/maps/JaggedPass/scripts.pory"
-	.string "I should've ducked into our HIDEOUT\n"
+	.string "I should've ducked into our Hideout\n"
 # 233 "data/maps/JaggedPass/scripts.pory"
 	.string "right away…$"
 # 234 "data/maps/JaggedPass/scripts.pory"
@@ -483,7 +483,7 @@ JaggedPass_Text_BoulderShakingInResponseToEmblem:
 # 242 "data/maps/JaggedPass/scripts.pory"
 	.string "Oh! This boulder is shaking in response\n"
 # 243 "data/maps/JaggedPass/scripts.pory"
-	.string "to the MAGMA EMBLEM!$"
+	.string "to the Magma Emblem!$"
 # 244 "data/maps/JaggedPass/scripts.pory"
 
 # 245 "data/maps/JaggedPass/scripts.pory"

@@ -251,7 +251,7 @@ RocketHideout_B4F_Text_GiovanniIntro::
 # 126 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "got here.\p"
 # 127 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
-	.string "TEAM ROCKET captures POKéMON from\n"
+	.string "Team Rocket captures Pokémon from\n"
 # 128 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "around the world.\p"
 # 129 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
@@ -259,7 +259,7 @@ RocketHideout_B4F_Text_GiovanniIntro::
 # 130 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "our criminal enterprise going.\p"
 # 131 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
-	.string "I am the leader, GIOVANNI!\p"
+	.string "I am the leader, Giovanni!\p"
 # 132 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "For your insolence, you will feel a\n"
 # 133 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
@@ -277,7 +277,7 @@ RocketHideout_B4F_Text_GiovanniDefeat::
 # 139 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 RocketHideout_B4F_Text_GiovanniPostBattle::
 # 140 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
-	.string "I see that you raise POKéMON with\n"
+	.string "I see that you raise Pokémon with\n"
 # 141 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "utmost care.\p"
 # 142 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
@@ -295,7 +295,7 @@ RocketHideout_B4F_Text_Grunt2Intro::
 # 148 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "I know you!\n"
 # 149 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
-	.string "You ruined our plans at MT. MOON!$"
+	.string "You ruined our plans at Mt. Moon!$"
 # 150 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 
 # 151 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
@@ -309,7 +309,7 @@ RocketHideout_B4F_Text_Grunt2PostBattle::
 # 155 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "Do you have something against TEAM\n"
 # 156 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
-	.string "ROCKET?$"
+	.string "Rocket?$"
 # 157 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 
 # 158 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
@@ -329,7 +329,7 @@ RocketHideout_B4F_Text_Grunt3Defeat::
 # 165 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 RocketHideout_B4F_Text_Grunt3PostBattle::
 # 166 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
-	.string "BOSS!\n"
+	.string "Boss!\n"
 # 167 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "I'm sorry I failed you!$"
 # 168 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
@@ -339,7 +339,7 @@ RocketHideout_B4F_Text_Grunt1Intro::
 # 170 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "The elevator doesn't work?\n"
 # 171 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
-	.string "Who has the LIFT KEY?$"
+	.string "Who has the Lift Key?$"
 # 172 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 
 # 173 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
@@ -353,4 +353,4 @@ RocketHideout_B4F_Text_Grunt1PostBattle::
 # 177 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
 	.string "Oh, no!\n"
 # 178 "data/maps/RocketHideout_B4F_Frlg/scripts.pory"
-	.string "I dropped the LIFT KEY!$"
+	.string "I dropped the Lift Key!$"

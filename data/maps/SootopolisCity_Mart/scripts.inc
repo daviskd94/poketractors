@@ -111,11 +111,11 @@ SootopolisCity_Mart_EventScript_GentlemanNoLegendaries::
 # 56 "data/maps/SootopolisCity_Mart/scripts.pory"
 SootopolisCity_Mart_Text_PPUpIsGreat:
 # 57 "data/maps/SootopolisCity_Mart/scripts.pory"
-	.string "PP UP is great!\p"
+	.string "PP Up is great!\p"
 # 58 "data/maps/SootopolisCity_Mart/scripts.pory"
 	.string "It raises the POWER POINTS, the PP,\n"
 # 59 "data/maps/SootopolisCity_Mart/scripts.pory"
-	.string "of a POKéMON move.$"
+	.string "of a Pokémon move.$"
 # 60 "data/maps/SootopolisCity_Mart/scripts.pory"
 
 # 61 "data/maps/SootopolisCity_Mart/scripts.pory"
@@ -133,7 +133,7 @@ SootopolisCity_Mart_Text_TooScaryOutside:
 # 67 "data/maps/SootopolisCity_Mart/scripts.pory"
 SootopolisCity_Mart_Text_FullRestoreItemOfDreams:
 # 68 "data/maps/SootopolisCity_Mart/scripts.pory"
-	.string "Do you know FULL RESTORE?\p"
+	.string "Do you know Full Restore?\p"
 # 69 "data/maps/SootopolisCity_Mart/scripts.pory"
 	.string "Full restoration of HP!\n"
 # 70 "data/maps/SootopolisCity_Mart/scripts.pory"

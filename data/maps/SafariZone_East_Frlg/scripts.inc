@@ -33,13 +33,13 @@ SafariZone_East_EventScript_AreaSign::
 # 17 "data/maps/SafariZone_East_Frlg/scripts.pory"
 SafariZone_East_Text_RestHouse::
 # 18 "data/maps/SafariZone_East_Frlg/scripts.pory"
-	.string "REST HOUSE$"
+	.string "REST house$"
 # 19 "data/maps/SafariZone_East_Frlg/scripts.pory"
 
 # 20 "data/maps/SafariZone_East_Frlg/scripts.pory"
 SafariZone_East_Text_TimeDeclinesOnlyWhileYouWalk::
 # 21 "data/maps/SafariZone_East_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 22 "data/maps/SafariZone_East_Frlg/scripts.pory"
 	.string "The remaining time declines only\n"
 # 23 "data/maps/SafariZone_East_Frlg/scripts.pory"
@@ -51,4 +51,4 @@ SafariZone_East_Text_AreaSign::
 # 26 "data/maps/SafariZone_East_Frlg/scripts.pory"
 	.string "AREA 1\n"
 # 27 "data/maps/SafariZone_East_Frlg/scripts.pory"
-	.string "WEST: CENTER AREA$"
+	.string "WEST: Center AREA$"

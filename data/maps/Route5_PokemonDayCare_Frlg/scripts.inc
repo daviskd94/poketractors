@@ -13,11 +13,11 @@ Route5_PokemonDayCare_Frlg_MapScripts::
 # 7 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 Route5_PokemonDayCare_Text_WantMeToRaiseMon::
 # 8 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
-	.string "I run the DAY-CARE service.\p"
+	.string "I run the Day-Care service.\p"
 # 9 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 	.string "Would you like me to raise one of\n"
 # 10 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
-	.string "your POKéMON?$"
+	.string "your Pokémon?$"
 # 11 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 
 # 12 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
@@ -29,7 +29,7 @@ Route5_PokemonDayCare_Text_ComeAgain::
 # 15 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 Route5_PokemonDayCare_Text_WhichMonShouldIRaise::
 # 16 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
-	.string "Which POKéMON should I raise?$"
+	.string "Which Pokémon should I raise?$"
 # 17 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 
 # 18 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
@@ -69,7 +69,7 @@ Route5_PokemonDayCare_Text_OweMeXForMonsReturn::
 # 35 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 	.string "You owe me ¥{STR_VAR_2} for the return\n"
 # 36 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
-	.string "of this POKéMON.$"
+	.string "of this Pokémon.$"
 # 37 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 
 # 38 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
@@ -77,7 +77,7 @@ Route5_PokemonDayCare_Text_ThankYouHeresMon::
 # 39 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 	.string "Thank you!\n"
 # 40 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
-	.string "Here's your POKéMON.$"
+	.string "Here's your Pokémon.$"
 # 41 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 
 # 42 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
@@ -85,13 +85,13 @@ Route5_PokemonDayCare_Text_PlayerGotMonBack::
 # 43 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 	.string "{PLAYER} got {STR_VAR_1} back\n"
 # 44 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
-	.string "from the DAY-CARE MAN.$"
+	.string "from the Day-Care MAN.$"
 # 45 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 
 # 46 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou::
 # 47 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
-	.string "Oh? You only have one POKéMON\n"
+	.string "Oh? You only have one Pokémon\n"
 # 48 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 	.string "with you.$"
 # 49 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
@@ -99,7 +99,7 @@ Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou::
 # 50 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 Route5_PokemonDayCare_Text_WhatWillYouBattleWith::
 # 51 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
-	.string "If you leave me that POKéMON,\n"
+	.string "If you leave me that Pokémon,\n"
 # 52 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 	.string "what will you battle with?$"
 # 53 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
@@ -121,7 +121,7 @@ Route5_PokemonDayCare_Text_MonHasGrownByXLevels::
 # 61 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 Route5_PokemonDayCare_Text_YouveGotNoRoomForIt::
 # 62 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
-	.string "You can't take this POKéMON back\n"
+	.string "You can't take this Pokémon back\n"
 # 63 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"
 	.string "if you've got no room for it.$"
 # 64 "data/maps/Route5_PokemonDayCare_Frlg/scripts.pory"

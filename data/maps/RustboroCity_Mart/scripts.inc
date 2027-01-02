@@ -139,15 +139,15 @@ RustboroCity_Mart_Text_BuyingHealsInCaseOfShroomish:
 # 70 "data/maps/RustboroCity_Mart/scripts.pory"
 	.string "ANTIDOTES.\p"
 # 71 "data/maps/RustboroCity_Mart/scripts.pory"
-	.string "Just in case I run into SHROOMISH\n"
+	.string "Just in case I run into Shroomish\n"
 # 72 "data/maps/RustboroCity_Mart/scripts.pory"
-	.string "in PETALBURG WOODS.$"
+	.string "in Petalburg Woods.$"
 # 73 "data/maps/RustboroCity_Mart/scripts.pory"
 
 # 74 "data/maps/RustboroCity_Mart/scripts.pory"
 RustboroCity_Mart_Text_ShouldBuySuperPotionsInstead:
 # 75 "data/maps/RustboroCity_Mart/scripts.pory"
-	.string "My POKéMON evolved.\n"
+	.string "My Pokémon evolved.\n"
 # 76 "data/maps/RustboroCity_Mart/scripts.pory"
 	.string "It has a lot of HP now.\p"
 # 77 "data/maps/RustboroCity_Mart/scripts.pory"
@@ -159,7 +159,7 @@ RustboroCity_Mart_Text_ShouldBuySuperPotionsInstead:
 # 80 "data/maps/RustboroCity_Mart/scripts.pory"
 RustboroCity_Mart_Text_GettingEscapeRopeJustInCase:
 # 81 "data/maps/RustboroCity_Mart/scripts.pory"
-	.string "I'm getting an ESCAPE ROPE just in\n"
+	.string "I'm getting an Escape Rope just in\n"
 # 82 "data/maps/RustboroCity_Mart/scripts.pory"
 	.string "case I get lost in a cave.\p"
 # 83 "data/maps/RustboroCity_Mart/scripts.pory"

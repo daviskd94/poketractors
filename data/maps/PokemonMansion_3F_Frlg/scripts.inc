@@ -109,6 +109,6 @@ PokemonMansion_1F_Text_MewGaveBirthToMewtwo::
 # 55 "data/maps/PokemonMansion_3F_Frlg/scripts.pory"
 	.string "Diary: Feb. 6\n"
 # 56 "data/maps/PokemonMansion_3F_Frlg/scripts.pory"
-	.string "MEW gave birth.\p"
+	.string "Mew gave birth.\p"
 # 57 "data/maps/PokemonMansion_3F_Frlg/scripts.pory"
-	.string "We named the newborn MEWTWO.$"
+	.string "We named the newborn Mewtwo.$"

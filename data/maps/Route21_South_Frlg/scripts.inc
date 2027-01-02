@@ -9,7 +9,7 @@ Route21_South_Frlg_MapScripts::
 # 5 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_South_Text_JackIntro::
 # 6 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "I caught my POKéMON at sea.$"
+	.string "I caught my Pokémon at sea.$"
 # 7 "data/maps/Route21_South_Frlg/scripts.pory"
 
 # 8 "data/maps/Route21_South_Frlg/scripts.pory"
@@ -23,7 +23,7 @@ Route21_South_Text_JackDefeat::
 # 12 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_South_Text_JackPostBattle::
 # 13 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "Where'd you catch your POKéMON?$"
+	.string "Where'd you catch your Pokémon?$"
 # 14 "data/maps/Route21_South_Frlg/scripts.pory"
 
 # 15 "data/maps/Route21_South_Frlg/scripts.pory"
@@ -117,15 +117,15 @@ Route21_South_Text_NolanPostBattle::
 # 59 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_North_Text_LilIntro::
 # 60 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "LIL: Huh? A battle?\n"
+	.string "Lil: Huh? A battle?\n"
 # 61 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "IAN, can't you do it alone?$"
+	.string "Ian, can't you do it alone?$"
 # 62 "data/maps/Route21_South_Frlg/scripts.pory"
 
 # 63 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_North_Text_LilDefeat::
 # 64 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "LIL: Oh, see?\n"
+	.string "Lil: Oh, see?\n"
 # 65 "data/maps/Route21_South_Frlg/scripts.pory"
 	.string "We lost. Happy now?$"
 # 66 "data/maps/Route21_South_Frlg/scripts.pory"
@@ -133,7 +133,7 @@ Route21_North_Text_LilDefeat::
 # 67 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_North_Text_LilPostBattle::
 # 68 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "LIL: I'm tired.\n"
+	.string "Lil: I'm tired.\n"
 # 69 "data/maps/Route21_South_Frlg/scripts.pory"
 	.string "Can't we go home already?$"
 # 70 "data/maps/Route21_South_Frlg/scripts.pory"
@@ -141,17 +141,17 @@ Route21_North_Text_LilPostBattle::
 # 71 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_North_Text_LilNotEnoughMons::
 # 72 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "LIL: Huh? A battle?\n"
+	.string "Lil: Huh? A battle?\n"
 # 73 "data/maps/Route21_South_Frlg/scripts.pory"
 	.string "I can't be bothered to do it alone.\l"
 # 74 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "Bring two POKéMON, won't you?$"
+	.string "Bring two Pokémon, won't you?$"
 # 75 "data/maps/Route21_South_Frlg/scripts.pory"
 
 # 76 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_North_Text_IanIntro::
 # 77 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "IAN: My sis doesn't get enough\n"
+	.string "Ian: My sis doesn't get enough\n"
 # 78 "data/maps/Route21_South_Frlg/scripts.pory"
 	.string "exercise, so I made her come.$"
 # 79 "data/maps/Route21_South_Frlg/scripts.pory"
@@ -159,7 +159,7 @@ Route21_North_Text_IanIntro::
 # 80 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_North_Text_IanDefeat::
 # 81 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "IAN: Awww, Sis!\n"
+	.string "Ian: Awww, Sis!\n"
 # 82 "data/maps/Route21_South_Frlg/scripts.pory"
 	.string "Get it together!$"
 # 83 "data/maps/Route21_South_Frlg/scripts.pory"
@@ -167,7 +167,7 @@ Route21_North_Text_IanDefeat::
 # 84 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_North_Text_IanPostBattle::
 # 85 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "IAN: Come on, Sis!\p"
+	.string "Ian: Come on, Sis!\p"
 # 86 "data/maps/Route21_South_Frlg/scripts.pory"
 	.string "You're not going to lose weight\n"
 # 87 "data/maps/Route21_South_Frlg/scripts.pory"
@@ -177,6 +177,6 @@ Route21_North_Text_IanPostBattle::
 # 89 "data/maps/Route21_South_Frlg/scripts.pory"
 Route21_North_Text_IanNotEnoughMons::
 # 90 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "IAN: We want a two-on-two battle.\n"
+	.string "Ian: We want a two-on-two battle.\n"
 # 91 "data/maps/Route21_South_Frlg/scripts.pory"
-	.string "So can you bring two POKéMON?$"
+	.string "So can you bring two Pokémon?$"

@@ -29,7 +29,7 @@ Route3_Text_TunnelFromCeruleanTiring::
 # 15 "data/maps/Route3_Frlg/scripts.pory"
 	.string "Groan…\p"
 # 16 "data/maps/Route3_Frlg/scripts.pory"
-	.string "That tunnel from CERULEAN takes a\n"
+	.string "That tunnel from Cerulean takes a\n"
 # 17 "data/maps/Route3_Frlg/scripts.pory"
 	.string "lot out of you!$"
 # 18 "data/maps/Route3_Frlg/scripts.pory"
@@ -39,7 +39,7 @@ Route3_Text_ColtonIntro::
 # 20 "data/maps/Route3_Frlg/scripts.pory"
 	.string "Hey!\n"
 # 21 "data/maps/Route3_Frlg/scripts.pory"
-	.string "I saw you in VIRIDIAN FOREST!$"
+	.string "I saw you in Viridian Forest!$"
 # 22 "data/maps/Route3_Frlg/scripts.pory"
 
 # 23 "data/maps/Route3_Frlg/scripts.pory"
@@ -51,7 +51,7 @@ Route3_Text_ColtonDefeat::
 # 26 "data/maps/Route3_Frlg/scripts.pory"
 Route3_Text_ColtonPostBattle::
 # 27 "data/maps/Route3_Frlg/scripts.pory"
-	.string "There are other kinds of POKéMON\n"
+	.string "There are other kinds of Pokémon\n"
 # 28 "data/maps/Route3_Frlg/scripts.pory"
 	.string "than the ones you find in forests.$"
 # 29 "data/maps/Route3_Frlg/scripts.pory"
@@ -77,13 +77,13 @@ Route3_Text_BenDefeat::
 # 39 "data/maps/Route3_Frlg/scripts.pory"
 Route3_Text_BenPostBattle::
 # 40 "data/maps/Route3_Frlg/scripts.pory"
-	.string "Are you using a POKéMON CENTER's\n"
+	.string "Are you using a Pokémon Center's\n"
 # 41 "data/maps/Route3_Frlg/scripts.pory"
-	.string "PC for storing your POKéMON?\p"
+	.string "PC for storing your Pokémon?\p"
 # 42 "data/maps/Route3_Frlg/scripts.pory"
-	.string "Each BOX can hold up to\n"
+	.string "Each Box can hold up to\n"
 # 43 "data/maps/Route3_Frlg/scripts.pory"
-	.string "30 POKéMON.$"
+	.string "30 Pokémon.$"
 # 44 "data/maps/Route3_Frlg/scripts.pory"
 
 # 45 "data/maps/Route3_Frlg/scripts.pory"
@@ -111,7 +111,7 @@ Route3_Text_JanicePostBattle::
 # 56 "data/maps/Route3_Frlg/scripts.pory"
 Route3_Text_GregIntro::
 # 57 "data/maps/Route3_Frlg/scripts.pory"
-	.string "Are you a TRAINER?\n"
+	.string "Are you a Trainer?\n"
 # 58 "data/maps/Route3_Frlg/scripts.pory"
 	.string "Let's get with it right away!$"
 # 59 "data/maps/Route3_Frlg/scripts.pory"
@@ -119,7 +119,7 @@ Route3_Text_GregIntro::
 # 60 "data/maps/Route3_Frlg/scripts.pory"
 Route3_Text_GregDefeat::
 # 61 "data/maps/Route3_Frlg/scripts.pory"
-	.string "If I had new POKéMON, I would've\n"
+	.string "If I had new Pokémon, I would've\n"
 # 62 "data/maps/Route3_Frlg/scripts.pory"
 	.string "won!$"
 # 63 "data/maps/Route3_Frlg/scripts.pory"
@@ -127,9 +127,9 @@ Route3_Text_GregDefeat::
 # 64 "data/maps/Route3_Frlg/scripts.pory"
 Route3_Text_GregPostBattle::
 # 65 "data/maps/Route3_Frlg/scripts.pory"
-	.string "If a POKéMON BOX on the PC gets\n"
+	.string "If a Pokémon Box on the PC gets\n"
 # 66 "data/maps/Route3_Frlg/scripts.pory"
-	.string "full, just switch to another BOX.$"
+	.string "full, just switch to another Box.$"
 # 67 "data/maps/Route3_Frlg/scripts.pory"
 
 # 68 "data/maps/Route3_Frlg/scripts.pory"
@@ -151,7 +151,7 @@ Route3_Text_SallyPostBattle::
 # 76 "data/maps/Route3_Frlg/scripts.pory"
 	.string "You can avoid battles by not\n"
 # 77 "data/maps/Route3_Frlg/scripts.pory"
-	.string "letting TRAINERS see you.$"
+	.string "letting Trainers see you.$"
 # 78 "data/maps/Route3_Frlg/scripts.pory"
 
 # 79 "data/maps/Route3_Frlg/scripts.pory"
@@ -181,7 +181,7 @@ Route3_Text_CalvinPostBattle::
 # 91 "data/maps/Route3_Frlg/scripts.pory"
 Route3_Text_JamesIntro::
 # 92 "data/maps/Route3_Frlg/scripts.pory"
-	.string "I'll battle you with the POKéMON\n"
+	.string "I'll battle you with the Pokémon\n"
 # 93 "data/maps/Route3_Frlg/scripts.pory"
 	.string "I just caught.$"
 # 94 "data/maps/Route3_Frlg/scripts.pory"
@@ -195,7 +195,7 @@ Route3_Text_JamesDefeat::
 # 98 "data/maps/Route3_Frlg/scripts.pory"
 Route3_Text_JamesPostBattle::
 # 99 "data/maps/Route3_Frlg/scripts.pory"
-	.string "Trained POKéMON are stronger than\n"
+	.string "Trained Pokémon are stronger than\n"
 # 100 "data/maps/Route3_Frlg/scripts.pory"
 	.string "the wild ones.$"
 # 101 "data/maps/Route3_Frlg/scripts.pory"
@@ -217,14 +217,14 @@ Route3_Text_RobinDefeat::
 # 109 "data/maps/Route3_Frlg/scripts.pory"
 Route3_Text_RobinPostBattle::
 # 110 "data/maps/Route3_Frlg/scripts.pory"
-	.string "ROUTE 4 is at the foot of\n"
+	.string "Route 4 is at the foot of\n"
 # 111 "data/maps/Route3_Frlg/scripts.pory"
-	.string "MT. MOON.$"
+	.string "Mt. Moon.$"
 # 112 "data/maps/Route3_Frlg/scripts.pory"
 
 # 113 "data/maps/Route3_Frlg/scripts.pory"
 Route3_Text_RouteSign::
 # 114 "data/maps/Route3_Frlg/scripts.pory"
-	.string "ROUTE 3\n"
+	.string "Route 3\n"
 # 115 "data/maps/Route3_Frlg/scripts.pory"
-	.string "MT. MOON AHEAD$"
+	.string "Mt. Moon AHEAD$"

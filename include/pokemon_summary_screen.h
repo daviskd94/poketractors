@@ -9,6 +9,10 @@ extern u8 gLastViewedMonIndex;
 
 extern const struct SpriteTemplate gSpriteTemplate_MoveTypes;
 extern const struct CompressedSpriteSheet gSpriteSheet_MoveTypes;
+
+// Same tile layout as gSpriteSheet_MoveTypes, using the active summary style.
+extern const struct CompressedSpriteSheet gSpriteSheet_SummaryStyleMoveTypes;
+extern const u16 *const gSummaryStyleMoveTypesPalette;
 extern const struct CompressedSpriteSheet gSpriteSheet_CategoryIcons;
 extern const struct SpritePalette gSpritePal_CategoryIcons;
 extern const struct SpriteTemplate gSpriteTemplate_CategoryIcons;

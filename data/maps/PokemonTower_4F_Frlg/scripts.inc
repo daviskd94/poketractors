@@ -97,6 +97,6 @@ PokemonTower_4F_Text_JodyDefeat::
 # 49 "data/maps/PokemonTower_4F_Frlg/scripts.pory"
 PokemonTower_4F_Text_JodyPostBattle::
 # 50 "data/maps/PokemonTower_4F_Frlg/scripts.pory"
-	.string "May the departed POKéMON rest in\n"
+	.string "May the departed Pokémon rest in\n"
 # 51 "data/maps/PokemonTower_4F_Frlg/scripts.pory"
 	.string "peace…$"

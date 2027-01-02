@@ -233,15 +233,15 @@ SilphCo_6F_Text_NeedsMeToLookAfterHim::
 # 117 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
 # 118 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "TEAM ROCKET is trying to conquer\n"
+	.string "Team Rocket is trying to conquer\n"
 # 119 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "the world with POKéMON.$"
+	.string "the world with Pokémon.$"
 # 120 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 
 # 121 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
 # 122 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "TEAM ROCKET ran away, and it's all\n"
+	.string "Team Rocket ran away, and it's all\n"
 # 123 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 	.string "because of you!$"
 # 124 "data/maps/SilphCo_6F_Frlg/scripts.pory"
@@ -249,15 +249,15 @@ SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
 # 125 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
 # 126 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "They must have targeted SILPH for\n"
+	.string "They must have targeted Silph for\n"
 # 127 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "our POKéMON products.$"
+	.string "our Pokémon products.$"
 # 128 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 
 # 129 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
 # 130 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "Come work for SILPH when you\n"
+	.string "Come work for Silph when you\n"
 # 131 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 	.string "get older.$"
 # 132 "data/maps/SilphCo_6F_Frlg/scripts.pory"
@@ -265,7 +265,7 @@ SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
 # 133 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 SilphCo_6F_Text_Grunt1Intro::
 # 134 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "I am one of the four ROCKET\n"
+	.string "I am one of the four Rocket\n"
 # 135 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 	.string "BROTHERS!$"
 # 136 "data/maps/SilphCo_6F_Frlg/scripts.pory"
@@ -287,13 +287,13 @@ SilphCo_6F_Text_Grunt1PostBattle::
 # 144 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 SilphCo_6F_Text_TaylorIntro::
 # 145 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "That rotten PRESIDENT!\p"
+	.string "That rotten President!\p"
 # 146 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 	.string "Serves him right for shipping me\n"
 # 147 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 	.string "off to the TIKSI BRANCH!\p"
 # 148 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "That's why TEAM ROCKET came after\n"
+	.string "That's why Team Rocket came after\n"
 # 149 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 	.string "us, I'm sure of it!$"
 # 150 "data/maps/SilphCo_6F_Frlg/scripts.pory"
@@ -315,7 +315,7 @@ SilphCo_6F_Text_TaylorPostBattle::
 # 158 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 SilphCo_6F_Text_Grunt2Intro::
 # 159 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "You dare betray TEAM ROCKET?$"
+	.string "You dare betray Team Rocket?$"
 # 160 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 
 # 161 "data/maps/SilphCo_6F_Frlg/scripts.pory"
@@ -335,6 +335,6 @@ SilphCo_6F_Text_Grunt2PostBattle::
 # 168 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 SilphCo_6F_Text_FloorSign::
 # 169 "data/maps/SilphCo_6F_Frlg/scripts.pory"
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. HEAD Office\n"
 # 170 "data/maps/SilphCo_6F_Frlg/scripts.pory"
 	.string "6F$"

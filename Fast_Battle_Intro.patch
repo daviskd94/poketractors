@@ -1,0 +1,180 @@
+diff --git a/include/battle_main.h b/include/battle_main.h
+index 3b8f4d806ab4f15177ecbe8ad8f300e0d4811511..92e3a4baf37f10d4dc52c11f3a8dd593023363e6 100644
+--- a/include/battle_main.h
++++ b/include/battle_main.h
+@@ -90,6 +90,7 @@ void SpriteCB_TrainerThrowObject(struct Sprite *sprite);
+ void AnimSetCenterToCornerVecX(struct Sprite *sprite);
+ void BeginBattleIntroDummy(void);
+ void BeginBattleIntro(void);
++bool32 IsFastBattleIntroSlideEnabled(void);
+ void SwitchInClearSetData(enum BattlerId battler, struct Volatiles *volatilesCopy);
+ void FaintClearSetData(enum BattlerId battler);
+ void BattleTurnPassed(void);
+diff --git a/include/config/battle.h b/include/config/battle.h
+index 3c82e8c03b8084fd38e603b170e54302ffee6e2e..b144fec56d14f8de380907f5871c4052dd0a618c 100644
+--- a/include/config/battle.h
++++ b/include/config/battle.h
+@@ -353,6 +353,7 @@
+ // Interface settings
+ #define B_FAST_INTRO_PKMN_TEXT              TRUE       // If set to TRUE, battle intro text prints at the same time as the animation of Pokémon, as opposing to waiting for the animation to end.
+ #define B_FAST_INTRO_NO_SLIDE               FALSE      // If set to TRUE, the slide animation that happens at the beginning of battles is skipped.
++#define B_FAST_INTRO_SLIDE                  TRUE       // Play standard battle intro slides at 150% speed. NO_SLIDE overrides this; link/partner/multi intros are unchanged.
+ #define B_FAST_HP_DRAIN                     TRUE       // If set to TRUE, HP bars will move faster.
+ #define B_FAST_EXP_GROW                     TRUE       // If set to TRUE, EXP bars will move faster.
+ #define B_SHOW_TARGETS                      TRUE       // If set to TRUE, all available targets will be shown before selecting a move in Double Battles.
+diff --git a/src/battle_controllers.c b/src/battle_controllers.c
+index 6fa9f8dec67f0f932699e6be2093a576cf586fc1..48e552b0fc7c4273683a6b33cb795eca3287b906 100644
+--- a/src/battle_controllers.c
++++ b/src/battle_controllers.c
+@@ -2440,6 +2440,8 @@ void BtlController_HandleReturnMonToBall(enum BattlerId battler)
+ 
+ void BtlController_HandleDrawTrainerPic(enum BattlerId battler, enum TrainerPicID trainerPicId, bool32 isFrontPic, s16 xPos, s16 yPos, s32 subpriority)
+ {
++    s16 slideSpeed = IsFastBattleIntroSlideEnabled() ? 3 : 2;
++
+     if (!IsOnPlayerSide(battler)) // Always the front sprite for the opponent.
+     {
+         DecompressTrainerFrontPic(trainerPicId, battler);
+@@ -2453,7 +2455,7 @@ void BtlController_HandleDrawTrainerPic(enum BattlerId battler, enum TrainerPicI
+ 
+         gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].oam.paletteNum = IndexOfSpritePaletteTag(GetTrainerPicTag(trainerPicId, TRUE));
+         gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].x2 = -DISPLAY_WIDTH;
+-        gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].sSpeedX = 2;
++        gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].sSpeedX = slideSpeed;
+         gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].oam.affineParam = trainerPicId;
+     }
+     else // Player's side
+@@ -2492,7 +2494,7 @@ void BtlController_HandleDrawTrainerPic(enum BattlerId battler, enum TrainerPicI
+             gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].oam.paletteNum = IndexOfSpritePaletteTag(GetTrainerPicTag(trainerPicId, FALSE));
+         }
+         gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].x2 = DISPLAY_WIDTH;
+-        gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].sSpeedX = -2;
++        gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].sSpeedX = -slideSpeed;
+     }
+     if (B_FAST_INTRO_NO_SLIDE || gTestRunnerHeadless)
+         gSprites[gBattleStruct->trainerSlideSpriteIds[battler]].callback = SpriteCB_TrainerSpawn;
+diff --git a/src/battle_intro.c b/src/battle_intro.c
+index b8acbf7393815a97ab146494d26fb2ea7ec6ac01..267849046e8ca4597633f55389d69e2a0525796d 100644
+--- a/src/battle_intro.c
++++ b/src/battle_intro.c
+@@ -20,9 +20,13 @@ void BattleIntroSlide3(u8);
+ static void BattleIntroSlideLink(u8);
+ static void BattleIntroSlidePartner(u8);
+ static void BattleIntroNoSlide(u8);
++static void BattleIntroSlide1Step(u8);
++static void BattleIntroSlide2Step(u8);
++static void BattleIntroSlide3Step(u8);
+ 
+ #define tState data[0]
+ #define tEnvironment data[1]
++#define tSpeedAccumulator data[7]
+ 
+ void HandleIntroSlide(u8 environment)
+ {
+@@ -55,6 +59,7 @@ void HandleIntroSlide(u8 environment)
+     gTasks[taskId].data[4] = 0;
+     gTasks[taskId].data[5] = 0;
+     gTasks[taskId].data[6] = 0;
++    gTasks[taskId].tSpeedAccumulator = 0;
+ }
+ 
+ static void BattleIntroSlideEnd(u8 taskId)
+@@ -119,7 +124,61 @@ static void BattleIntroNoSlide(u8 taskId)
+     }
+ }
+ 
++bool32 IsFastBattleIntroSlideEnabled(void)
++{
++    return B_FAST_INTRO_SLIDE
++        && !B_FAST_INTRO_NO_SLIDE
++        && !gTestRunnerHeadless
++        && !HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK
++                            | BATTLE_TYPE_INGAME_PARTNER | BATTLE_TYPE_MULTI);
++}
++
++// Alternate one and two logical ticks per frame, keeping the original
++// motion, packed window registers, exact counters and blend steps intact.
++// Preserve frame boundaries between intro phases and never tick a dead task.
++static void RunBattleIntroSlide(u8 taskId, TaskFunc step)
++{
++    if (!IsFastBattleIntroSlideEnabled())
++    {
++        step(taskId);
++        return;
++    }
++
++    s16 state = gTasks[taskId].tState;
++    step(taskId);
++
++    if (!gTasks[taskId].isActive)
++        return;
++
++    if (gTasks[taskId].tState != state)
++    {
++        gTasks[taskId].tSpeedAccumulator = 0;
++        return;
++    }
++
++    if (++gTasks[taskId].tSpeedAccumulator == 2)
++    {
++        gTasks[taskId].tSpeedAccumulator = 0;
++        step(taskId);
++    }
++}
++
+ void BattleIntroSlide1(u8 taskId)
++{
++    RunBattleIntroSlide(taskId, BattleIntroSlide1Step);
++}
++
++void BattleIntroSlide2(u8 taskId)
++{
++    RunBattleIntroSlide(taskId, BattleIntroSlide2Step);
++}
++
++void BattleIntroSlide3(u8 taskId)
++{
++    RunBattleIntroSlide(taskId, BattleIntroSlide3Step);
++}
++
++static void BattleIntroSlide1Step(u8 taskId)
+ {
+     int i;
+     if (B_FAST_INTRO_NO_SLIDE || gTestRunnerHeadless)
+@@ -206,7 +265,7 @@ void BattleIntroSlide1(u8 taskId)
+     }
+ }
+ 
+-void BattleIntroSlide2(u8 taskId)
++static void BattleIntroSlide2Step(u8 taskId)
+ {
+     int i;
+     if (B_FAST_INTRO_NO_SLIDE || gTestRunnerHeadless)
+@@ -321,7 +380,7 @@ void BattleIntroSlide2(u8 taskId)
+         SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(gTasks[taskId].data[4], 0));
+ }
+ 
+-void BattleIntroSlide3(u8 taskId)
++static void BattleIntroSlide3Step(u8 taskId)
+ {
+     int i;
+     if (B_FAST_INTRO_NO_SLIDE || gTestRunnerHeadless)
+diff --git a/src/battle_main.c b/src/battle_main.c
+index 8ad7cf18cc27442aa7c15056fe05dca1bd4be5cc..8edcffe8873092c5fe3f177217cca95f9213575e 100644
+--- a/src/battle_main.c
++++ b/src/battle_main.c
+@@ -2402,7 +2402,13 @@ static void SpriteCB_MoveWildMonToRight(struct Sprite *sprite)
+ {
+     if ((gIntroSlideFlags & 1) == 0)
+     {
+-        if (B_FAST_INTRO_NO_SLIDE == FALSE && !gTestRunnerHeadless)
++        if (IsFastBattleIntroSlideEnabled())
++        {
++            sprite->x2 += 3;
++            if (sprite->x2 > 0)
++                sprite->x2 = 0;
++        }
++        else if (B_FAST_INTRO_NO_SLIDE == FALSE && !gTestRunnerHeadless)
+             sprite->x2 += 2;
+         else
+             sprite->x2 = 0;

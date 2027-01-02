@@ -406,7 +406,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NorthCampus_Cave_Guard",
-      "flag": "0"
+      "flag": "FLAG_FIELDSTONE_CAVERN_ENTER"
     }
   ],
   "warp_events": [
@@ -464,6 +464,13 @@
       "y": 26,
       "elevation": 0,
       "dest_map": "MAP_NORTH_CAMPUS_FOSSIL_RESEARCH_LAB",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 22,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_FIELDSTONE_CAVERN",
       "dest_warp_id": "0"
     }
   ],

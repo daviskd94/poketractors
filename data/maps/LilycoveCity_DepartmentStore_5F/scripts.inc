@@ -289,7 +289,7 @@ LilycoveCity_DepartmentStore_5F_EventScript_LittleGirl::
 # 145 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
 # 146 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	.string "This place is full of cute DOLLS.\p"
+	.string "This place is full of cute Dolls.\p"
 # 147 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 	.string "I should buy some for me, instead of\n"
 # 148 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
@@ -299,9 +299,9 @@ LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
 # 150 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
 # 151 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	.string "I'm not big enough to raise POKéMON,\n"
+	.string "I'm not big enough to raise Pokémon,\n"
 # 152 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
-	.string "so I'm getting a cute DOLL instead.$"
+	.string "so I'm getting a cute Doll instead.$"
 # 153 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"
 
 # 154 "data/maps/LilycoveCity_DepartmentStore_5F/scripts.pory"

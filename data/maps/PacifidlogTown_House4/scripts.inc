@@ -61,9 +61,9 @@ PacifidlogTown_House4_EventScript_No::
 # 31 "data/maps/PacifidlogTown_House4/scripts.pory"
 PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
 # 32 "data/maps/PacifidlogTown_House4/scripts.pory"
-	.string "People were saying they saw a POKéMON\n"
+	.string "People were saying they saw a Pokémon\n"
 # 33 "data/maps/PacifidlogTown_House4/scripts.pory"
-	.string "flying high above HOENN.\p"
+	.string "flying high above Hoenn.\p"
 # 34 "data/maps/PacifidlogTown_House4/scripts.pory"
 	.string "Is it flying around all the time?\n"
 # 35 "data/maps/PacifidlogTown_House4/scripts.pory"
@@ -73,9 +73,9 @@ PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
 # 37 "data/maps/PacifidlogTown_House4/scripts.pory"
 PacifidlogTown_House4_Text_SkyPokemon:
 # 38 "data/maps/PacifidlogTown_House4/scripts.pory"
-	.string "A sky POKéMON!\n"
+	.string "A sky Pokémon!\n"
 # 39 "data/maps/PacifidlogTown_House4/scripts.pory"
-	.string "A sky POKéMON!$"
+	.string "A sky Pokémon!$"
 # 40 "data/maps/PacifidlogTown_House4/scripts.pory"
 
 # 41 "data/maps/PacifidlogTown_House4/scripts.pory"
@@ -89,7 +89,7 @@ PacifidlogTown_House4_Text_YesTown:
 # 45 "data/maps/PacifidlogTown_House4/scripts.pory"
 	.string "Yes?\n"
 # 46 "data/maps/PacifidlogTown_House4/scripts.pory"
-	.string "YES TOWN?\p"
+	.string "Yes Town?\p"
 # 47 "data/maps/PacifidlogTown_House4/scripts.pory"
 	.string "I've never heard of a place like that.$"
 # 48 "data/maps/PacifidlogTown_House4/scripts.pory"

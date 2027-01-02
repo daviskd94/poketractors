@@ -111,7 +111,7 @@ RockTunnel_1F_Text_LennyDefeat::
 # 56 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 RockTunnel_1F_Text_LennyPostBattle::
 # 57 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "Watch for ONIX.\n"
+	.string "Watch for Onix.\n"
 # 58 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 	.string "They appear only occasionally.\p"
 # 59 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
@@ -141,7 +141,7 @@ RockTunnel_1F_Text_OliverDefeat::
 # 71 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 RockTunnel_1F_Text_OliverPostBattle::
 # 72 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "That sleeping POKéMON on ROUTE 12\n"
+	.string "That sleeping Pokémon on Route 12\n"
 # 73 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 	.string "forced me to take this detour.$"
 # 74 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
@@ -169,7 +169,7 @@ RockTunnel_1F_Text_LucasPostBattle::
 # 85 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 RockTunnel_1F_Text_AshtonIntro::
 # 86 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "POKéMON fight!\n"
+	.string "Pokémon fight!\n"
 # 87 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 	.string "Ready, go!$"
 # 88 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
@@ -183,7 +183,7 @@ RockTunnel_1F_Text_AshtonDefeat::
 # 92 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 RockTunnel_1F_Text_AshtonPostBattle::
 # 93 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "Oh well, I'll get a ZUBAT as I go!$"
+	.string "Oh well, I'll get a Zubat as I go!$"
 # 94 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 
 # 95 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
@@ -205,7 +205,7 @@ RockTunnel_1F_Text_LeahDefeat::
 # 103 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 RockTunnel_1F_Text_LeahPostBattle::
 # 104 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "I saw a MACHOP in this tunnel.$"
+	.string "I saw a Machop in this tunnel.$"
 # 105 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 
 # 106 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
@@ -213,13 +213,13 @@ RockTunnel_1F_Text_DanaIntro::
 # 107 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 	.string "I came this far looking for wild\n"
 # 108 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 109 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 
 # 110 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 RockTunnel_1F_Text_DanaDefeat::
 # 111 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "I'm out of POKéMON!$"
+	.string "I'm out of Pokémon!$"
 # 112 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 
 # 113 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
@@ -233,7 +233,7 @@ RockTunnel_1F_Text_DanaPostBattle::
 # 117 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 RockTunnel_1F_Text_ArianaIntro::
 # 118 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "You have POKéMON!\n"
+	.string "You have Pokémon!\n"
 # 119 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 	.string "Let's start!$"
 # 120 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
@@ -255,6 +255,6 @@ RockTunnel_1F_Text_ArianaPostBattle::
 # 128 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
 RockTunnel_1F_Text_RouteSign::
 # 129 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "ROCK TUNNEL\n"
+	.string "Rock Tunnel\n"
 # 130 "data/maps/RockTunnel_1F_Frlg/scripts.pory"
-	.string "CERULEAN CITY - LAVENDER TOWN$"
+	.string "Cerulean City - Lavender Town$"

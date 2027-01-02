@@ -75,7 +75,7 @@ SilphCo_3F_EventScript_Grunt::
 # 38 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 SilphCo_3F_Text_WhatAmIToDo::
 # 39 "data/maps/SilphCo_3F_Frlg/scripts.pory"
-	.string "I work for SILPH CO.\n"
+	.string "I work for Silph Co.\n"
 # 40 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 	.string "What am I to do?$"
 # 41 "data/maps/SilphCo_3F_Frlg/scripts.pory"
@@ -85,7 +85,7 @@ SilphCo_3F_Text_YouAndYourMonsSavedUs::
 # 43 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 	.string "{PLAYER}!\n"
 # 44 "data/maps/SilphCo_3F_Frlg/scripts.pory"
-	.string "You and your POKéMON saved us!$"
+	.string "You and your Pokémon saved us!$"
 # 45 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 
 # 46 "data/maps/SilphCo_3F_Frlg/scripts.pory"
@@ -105,15 +105,15 @@ SilphCo_3F_Text_GruntPostBattle::
 # 53 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 	.string "A hint? You can open doors with\n"
 # 54 "data/maps/SilphCo_3F_Frlg/scripts.pory"
-	.string "a CARD KEY!$"
+	.string "a Card Key!$"
 # 55 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 
 # 56 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 SilphCo_3F_Text_JoseIntro::
 # 57 "data/maps/SilphCo_3F_Frlg/scripts.pory"
-	.string "I support TEAM ROCKET more than\n"
+	.string "I support Team Rocket more than\n"
 # 58 "data/maps/SilphCo_3F_Frlg/scripts.pory"
-	.string "I support SILPH CO.!$"
+	.string "I support Silph Co.!$"
 # 59 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 
 # 60 "data/maps/SilphCo_3F_Frlg/scripts.pory"
@@ -127,14 +127,14 @@ SilphCo_3F_Text_JosePostBattle::
 # 64 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 	.string "Humph…\p"
 # 65 "data/maps/SilphCo_3F_Frlg/scripts.pory"
-	.string "TEAM ROCKET said that if I helped\n"
+	.string "Team Rocket said that if I helped\n"
 # 66 "data/maps/SilphCo_3F_Frlg/scripts.pory"
-	.string "them, they'd let me study POKéMON.$"
+	.string "them, they'd let me study Pokémon.$"
 # 67 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 
 # 68 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 SilphCo_3F_Text_FloorSign::
 # 69 "data/maps/SilphCo_3F_Frlg/scripts.pory"
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. HEAD Office\n"
 # 70 "data/maps/SilphCo_3F_Frlg/scripts.pory"
 	.string "3F$"

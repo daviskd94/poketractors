@@ -37,7 +37,7 @@ SSAnne_B1F_Room5_EventScript_Machoke::
 # 19 "data/maps/SSAnne_B1F_Room5_Frlg/scripts.pory"
 SSAnne_B1F_Room5_Text_MachokeHasStrengthToMoveRocks::
 # 20 "data/maps/SSAnne_B1F_Room5_Frlg/scripts.pory"
-	.string "My buddy MACHOKE is super strong!\p"
+	.string "My buddy Machoke is super strong!\p"
 # 21 "data/maps/SSAnne_B1F_Room5_Frlg/scripts.pory"
 	.string "He has enough STRENGTH to move\n"
 # 22 "data/maps/SSAnne_B1F_Room5_Frlg/scripts.pory"
@@ -47,4 +47,4 @@ SSAnne_B1F_Room5_Text_MachokeHasStrengthToMoveRocks::
 # 24 "data/maps/SSAnne_B1F_Room5_Frlg/scripts.pory"
 SSAnne_B1F_Room5_Text_Machoke::
 # 25 "data/maps/SSAnne_B1F_Room5_Frlg/scripts.pory"
-	.string "MACHOKE: Gwoh! Goggoh!$"
+	.string "Machoke: Gwoh! Goggoh!$"

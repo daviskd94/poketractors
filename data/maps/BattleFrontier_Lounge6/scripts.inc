@@ -59,7 +59,7 @@ BattleFrontier_Lounge6_EventScript_TradeCompleted::
 # 30 "data/maps/BattleFrontier_Lounge6/scripts.pory"
 BattleFrontier_Lounge6_Text_WouldYouLikeToTrade:
 # 31 "data/maps/BattleFrontier_Lounge6/scripts.pory"
-	.string "My POKéMON is a {STR_VAR_2}.\n"
+	.string "My Pokémon is a {STR_VAR_2}.\n"
 # 32 "data/maps/BattleFrontier_Lounge6/scripts.pory"
 	.string "Do you know it?\l"
 # 33 "data/maps/BattleFrontier_Lounge6/scripts.pory"
@@ -113,6 +113,6 @@ BattleFrontier_Lounge6_Text_SkittySoMuchCuterThanImagined:
 # 57 "data/maps/BattleFrontier_Lounge6/scripts.pory"
 	.string "Giggle!\n"
 # 58 "data/maps/BattleFrontier_Lounge6/scripts.pory"
-	.string "A SKITTY is so much cuter than I had\l"
+	.string "A Skitty is so much cuter than I had\l"
 # 59 "data/maps/BattleFrontier_Lounge6/scripts.pory"
 	.string "imagined. I'm delighted!$"

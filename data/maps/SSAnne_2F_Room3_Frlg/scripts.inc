@@ -25,7 +25,7 @@ SSAnne_2F_Room3_EventScript_OldMan::
 # 13 "data/maps/SSAnne_2F_Room3_Frlg/scripts.pory"
 SSAnne_2F_Room3_Text_SeenMonsFerryPeople::
 # 14 "data/maps/SSAnne_2F_Room3_Frlg/scripts.pory"
-	.string "Ah, yes, I have seen some POKéMON\n"
+	.string "Ah, yes, I have seen some Pokémon\n"
 # 15 "data/maps/SSAnne_2F_Room3_Frlg/scripts.pory"
 	.string "ferry people across the water!$"
 # 16 "data/maps/SSAnne_2F_Room3_Frlg/scripts.pory"

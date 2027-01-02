@@ -17,7 +17,7 @@ UndergroundPath_EastEntrance_EventScript_Woman::
 # 9 "data/maps/UndergroundPath_EastEntrance_Frlg/scripts.pory"
 UndergroundPath_EastEntrance_Text_DoYouGoToCeladonDeptStore::
 # 10 "data/maps/UndergroundPath_EastEntrance_Frlg/scripts.pory"
-	.string "The DEPARTMENT STORE in CELADON\n"
+	.string "The Department Store in Celadon\n"
 # 11 "data/maps/UndergroundPath_EastEntrance_Frlg/scripts.pory"
 	.string "has a great selection.\p"
 # 12 "data/maps/UndergroundPath_EastEntrance_Frlg/scripts.pory"

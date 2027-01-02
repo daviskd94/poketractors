@@ -19,7 +19,7 @@ Route14_Text_CarterIntro::
 # 10 "data/maps/Route14_Frlg/scripts.pory"
 	.string "You need to use TMs to teach good\n"
 # 11 "data/maps/Route14_Frlg/scripts.pory"
-	.string "moves to POKéMON.$"
+	.string "moves to Pokémon.$"
 # 12 "data/maps/Route14_Frlg/scripts.pory"
 
 # 13 "data/maps/Route14_Frlg/scripts.pory"
@@ -31,7 +31,7 @@ Route14_Text_CarterDefeat::
 # 16 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_CarterPostBattle::
 # 17 "data/maps/Route14_Frlg/scripts.pory"
-	.string "You have some HMs, right? POKéMON\n"
+	.string "You have some HMs, right? Pokémon\n"
 # 18 "data/maps/Route14_Frlg/scripts.pory"
 	.string "can't forget those moves easily.$"
 # 19 "data/maps/Route14_Frlg/scripts.pory"
@@ -39,7 +39,7 @@ Route14_Text_CarterPostBattle::
 # 20 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_MitchIntro::
 # 21 "data/maps/Route14_Frlg/scripts.pory"
-	.string "My bird POKéMON should be ready\n"
+	.string "My bird Pokémon should be ready\n"
 # 22 "data/maps/Route14_Frlg/scripts.pory"
 	.string "for battle.$"
 # 23 "data/maps/Route14_Frlg/scripts.pory"
@@ -53,7 +53,7 @@ Route14_Text_MitchDefeat::
 # 27 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_MitchPostBattle::
 # 28 "data/maps/Route14_Frlg/scripts.pory"
-	.string "My bird POKéMON need to learn\n"
+	.string "My bird Pokémon need to learn\n"
 # 29 "data/maps/Route14_Frlg/scripts.pory"
 	.string "better moves.$"
 # 30 "data/maps/Route14_Frlg/scripts.pory"
@@ -63,7 +63,7 @@ Route14_Text_BeckIntro::
 # 32 "data/maps/Route14_Frlg/scripts.pory"
 	.string "They have TMs on sale at the\n"
 # 33 "data/maps/Route14_Frlg/scripts.pory"
-	.string "CELADON DEPT. STORE.\p"
+	.string "Celadon Dept. Store.\p"
 # 34 "data/maps/Route14_Frlg/scripts.pory"
 	.string "TMs aren't really rare, but not\n"
 # 35 "data/maps/Route14_Frlg/scripts.pory"
@@ -79,7 +79,7 @@ Route14_Text_BeckDefeat::
 # 40 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_BeckPostBattle::
 # 41 "data/maps/Route14_Frlg/scripts.pory"
-	.string "Try teaching POKéMON a move that's\n"
+	.string "Try teaching Pokémon a move that's\n"
 # 42 "data/maps/Route14_Frlg/scripts.pory"
 	.string "the same type as it.\p"
 # 43 "data/maps/Route14_Frlg/scripts.pory"
@@ -91,7 +91,7 @@ Route14_Text_BeckPostBattle::
 # 46 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_MarlonIntro::
 # 47 "data/maps/Route14_Frlg/scripts.pory"
-	.string "Have you taught your bird POKéMON\n"
+	.string "Have you taught your bird Pokémon\n"
 # 48 "data/maps/Route14_Frlg/scripts.pory"
 	.string "how to FLY?\p"
 # 49 "data/maps/Route14_Frlg/scripts.pory"
@@ -109,7 +109,7 @@ Route14_Text_MarlonDefeat::
 # 55 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_MarlonPostBattle::
 # 56 "data/maps/Route14_Frlg/scripts.pory"
-	.string "Bird POKéMON are my one true love.\n"
+	.string "Bird Pokémon are my one true love.\n"
 # 57 "data/maps/Route14_Frlg/scripts.pory"
 	.string "I don't want to raise anything else.$"
 # 58 "data/maps/Route14_Frlg/scripts.pory"
@@ -135,11 +135,11 @@ Route14_Text_DonaldPostBattle::
 # 68 "data/maps/Route14_Frlg/scripts.pory"
 	.string "Well, the winged mirages are the\n"
 # 69 "data/maps/Route14_Frlg/scripts.pory"
-	.string "legendary bird POKéMON.\p"
+	.string "legendary bird Pokémon.\p"
 # 70 "data/maps/Route14_Frlg/scripts.pory"
-	.string "There are three of them: ARTICUNO,\n"
+	.string "There are three of them: Articuno,\n"
 # 71 "data/maps/Route14_Frlg/scripts.pory"
-	.string "ZAPDOS, and MOLTRES.$"
+	.string "Zapdos, and Moltres.$"
 # 72 "data/maps/Route14_Frlg/scripts.pory"
 
 # 73 "data/maps/Route14_Frlg/scripts.pory"
@@ -207,7 +207,7 @@ Route14_Text_IsaacDefeat::
 # 104 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_IsaacPostBattle::
 # 105 "data/maps/Route14_Frlg/scripts.pory"
-	.string "Raising POKéMON is a drag, man.$"
+	.string "Raising Pokémon is a drag, man.$"
 # 106 "data/maps/Route14_Frlg/scripts.pory"
 
 # 107 "data/maps/Route14_Frlg/scripts.pory"
@@ -227,7 +227,7 @@ Route14_Text_GeraldDefeat::
 # 114 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_GeraldPostBattle::
 # 115 "data/maps/Route14_Frlg/scripts.pory"
-	.string "It's cool you made your POKéMON so\n"
+	.string "It's cool you made your Pokémon so\n"
 # 116 "data/maps/Route14_Frlg/scripts.pory"
 	.string "strong.\p"
 # 117 "data/maps/Route14_Frlg/scripts.pory"
@@ -239,7 +239,7 @@ Route14_Text_GeraldPostBattle::
 # 120 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_MalikIntro::
 # 121 "data/maps/Route14_Frlg/scripts.pory"
-	.string "POKéMON battle?\n"
+	.string "Pokémon battle?\n"
 # 122 "data/maps/Route14_Frlg/scripts.pory"
 	.string "Cool! Rumble!$"
 # 123 "data/maps/Route14_Frlg/scripts.pory"
@@ -261,15 +261,15 @@ Route14_Text_MalikPostBattle::
 # 131 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_RouteSign::
 # 132 "data/maps/Route14_Frlg/scripts.pory"
-	.string "ROUTE 14\n"
+	.string "Route 14\n"
 # 133 "data/maps/Route14_Frlg/scripts.pory"
-	.string "West to FUCHSIA CITY$"
+	.string "West to Fuchsia City$"
 # 134 "data/maps/Route14_Frlg/scripts.pory"
 
 # 135 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_KiriIntro::
 # 136 "data/maps/Route14_Frlg/scripts.pory"
-	.string "KIRI: JAN, let's try really,\n"
+	.string "Kiri: Jan, let's try really,\n"
 # 137 "data/maps/Route14_Frlg/scripts.pory"
 	.string "really hard together.$"
 # 138 "data/maps/Route14_Frlg/scripts.pory"
@@ -277,7 +277,7 @@ Route14_Text_KiriIntro::
 # 139 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_KiriDefeat::
 # 140 "data/maps/Route14_Frlg/scripts.pory"
-	.string "KIRI: Whimper…\n"
+	.string "Kiri: Whimper…\n"
 # 141 "data/maps/Route14_Frlg/scripts.pory"
 	.string "We lost, didn't we?$"
 # 142 "data/maps/Route14_Frlg/scripts.pory"
@@ -285,21 +285,21 @@ Route14_Text_KiriDefeat::
 # 143 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_KiriPostBattle::
 # 144 "data/maps/Route14_Frlg/scripts.pory"
-	.string "KIRI: Did we lose because of me?$"
+	.string "Kiri: Did we lose because of me?$"
 # 145 "data/maps/Route14_Frlg/scripts.pory"
 
 # 146 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_KiriNotEnoughMons::
 # 147 "data/maps/Route14_Frlg/scripts.pory"
-	.string "KIRI: We can battle if you have\n"
+	.string "Kiri: We can battle if you have\n"
 # 148 "data/maps/Route14_Frlg/scripts.pory"
-	.string "two POKéMON.$"
+	.string "two Pokémon.$"
 # 149 "data/maps/Route14_Frlg/scripts.pory"
 
 # 150 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_JanIntro::
 # 151 "data/maps/Route14_Frlg/scripts.pory"
-	.string "JAN: KIRI, here we go!\n"
+	.string "Jan: Kiri, here we go!\n"
 # 152 "data/maps/Route14_Frlg/scripts.pory"
 	.string "We have to try hard!$"
 # 153 "data/maps/Route14_Frlg/scripts.pory"
@@ -307,7 +307,7 @@ Route14_Text_JanIntro::
 # 154 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_JanDefeat::
 # 155 "data/maps/Route14_Frlg/scripts.pory"
-	.string "JAN: Eeeeh!\n"
+	.string "Jan: Eeeeh!\n"
 # 156 "data/maps/Route14_Frlg/scripts.pory"
 	.string "No fair!$"
 # 157 "data/maps/Route14_Frlg/scripts.pory"
@@ -315,7 +315,7 @@ Route14_Text_JanDefeat::
 # 158 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_JanPostBattle::
 # 159 "data/maps/Route14_Frlg/scripts.pory"
-	.string "JAN: KIRI, don't cry!\n"
+	.string "Jan: Kiri, don't cry!\n"
 # 160 "data/maps/Route14_Frlg/scripts.pory"
 	.string "We'll just try harder next time.$"
 # 161 "data/maps/Route14_Frlg/scripts.pory"
@@ -323,6 +323,6 @@ Route14_Text_JanPostBattle::
 # 162 "data/maps/Route14_Frlg/scripts.pory"
 Route14_Text_JanNotEnoughMons::
 # 163 "data/maps/Route14_Frlg/scripts.pory"
-	.string "JAN: You want to battle?\n"
+	.string "Jan: You want to battle?\n"
 # 164 "data/maps/Route14_Frlg/scripts.pory"
-	.string "You don't have enough POKéMON.$"
+	.string "You don't have enough Pokémon.$"

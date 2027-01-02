@@ -21,6 +21,6 @@ SSAnne_1F_Room1_Text_ImAGlobalPoliceAgent::
 # 11 "data/maps/SSAnne_1F_Room1_Frlg/scripts.pory"
 	.string "I'm a GLOBAL POLICE agent.\p"
 # 12 "data/maps/SSAnne_1F_Room1_Frlg/scripts.pory"
-	.string "I'm on the trail of TEAM ROCKET.\n"
+	.string "I'm on the trail of Team Rocket.\n"
 # 13 "data/maps/SSAnne_1F_Room1_Frlg/scripts.pory"
 	.string "They're up to nothing good!$"

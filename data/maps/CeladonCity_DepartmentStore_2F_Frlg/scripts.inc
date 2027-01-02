@@ -127,11 +127,11 @@ CeladonCity_DepartmentStore_2F_TMs::
 # 64 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
 CeladonCity_DepartmentStore_2F_Text_SuperRepelMorePowerfulRepel::
 # 65 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
-	.string "SUPER REPEL keeps weak POKéMON at\n"
+	.string "Super Repel keeps weak Pokémon at\n"
 # 66 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
 	.string "bay…\p"
 # 67 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
-	.string "Hmm, it's a more powerful REPEL.$"
+	.string "Hmm, it's a more powerful Repel.$"
 # 68 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
 
 # 69 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
@@ -139,21 +139,21 @@ CeladonCity_DepartmentStore_2F_Text_BuyReviveForLongOutings::
 # 70 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
 	.string "For long outings, you should buy\n"
 # 71 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
-	.string "REVIVE.$"
+	.string "Revive.$"
 # 72 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
 
 # 73 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
 CeladonCity_DepartmentStore_2F_Text_FloorSign::
 # 74 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
-	.string "Top-Grade Items for TRAINERS!\p"
+	.string "Top-Grade Items for Trainers!\p"
 # 75 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
-	.string "2F: TRAINER'S MARKET$"
+	.string "2F: Trainer's MARKET$"
 # 76 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
 
 # 77 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
 CeladonCity_DepartmentStore_2F_Text_LanceComesToBuyCapes::
 # 78 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
-	.string "We have a customer, LANCE, who\n"
+	.string "We have a customer, Lance, who\n"
 # 79 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"
 	.string "occasionally comes.\p"
 # 80 "data/maps/CeladonCity_DepartmentStore_2F_Frlg/scripts.pory"

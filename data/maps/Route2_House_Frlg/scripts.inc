@@ -85,7 +85,7 @@ Route2_House_EventScript_AlreadyTraded::
 # 43 "data/maps/Route2_House_Frlg/scripts.pory"
 Route2_House_Text_FaintedMonsCanUseFieldMoves::
 # 44 "data/maps/Route2_House_Frlg/scripts.pory"
-	.string "A fainted POKéMON just has no\n"
+	.string "A fainted Pokémon just has no\n"
 # 45 "data/maps/Route2_House_Frlg/scripts.pory"
 	.string "energy left to battle.\p"
 # 46 "data/maps/Route2_House_Frlg/scripts.pory"

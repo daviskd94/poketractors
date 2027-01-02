@@ -1,0 +1,74 @@
+diff --git a/graphics/field_effects/palettes/emotion.pal b/graphics/field_effects/palettes/emotion.pal
+new file mode 100644
+index 0000000..3d02ed0
+--- /dev/null
++++ b/graphics/field_effects/palettes/emotion.pal
+@@ -0,0 +1,19 @@
++JASC-PAL
++0100
++16
++33 153 97
++0 0 0
++249 209 185
++89 89 105
++153 145 177
++81 49 25
++233 233 249
++185 81 113
++179 177 209
++217 161 121
++41 49 65
++233 137 169
++65 105 137
++121 49 73
++255 255 255
++0 0 0
+diff --git a/include/constants/event_objects.h b/include/constants/event_objects.h
+index 06883c3..58c7a2d 100644
+--- a/include/constants/event_objects.h
++++ b/include/constants/event_objects.h
+@@ -772,6 +772,7 @@ enum
+ #define OBJ_EVENT_PAL_TAG_LIGHT_2                 0x8002
+ #define OBJ_EVENT_PAL_TAG_EMOTES                  0x8003
+ #define OBJ_EVENT_PAL_TAG_NEON_LIGHT              0x8004
++#define OBJ_EVENT_PAL_TAG_EMOTION                 0x8005
+ // Not a real OW palette tag; used for the white flash applied to followers
+ #define OBJ_EVENT_PAL_TAG_WHITE                   (OBJ_EVENT_PAL_TAG_NONE - 1)
+ #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
+diff --git a/src/data/object_events/object_event_graphics.h b/src/data/object_events/object_event_graphics.h
+index 025a797..e27e810 100644
+--- a/src/data/object_events/object_event_graphics.h
++++ b/src/data/object_events/object_event_graphics.h
+@@ -577,6 +577,7 @@ const u16 gObjectEventPal_Substitute[] = INCGFX_U16("graphics/object_events/pics
+ 
+ const u16 gObjectEventPaletteEmotes[] = INCGFX_U16("graphics/misc/emotes.pal", ".gbapal");
+ const u16 gObjectEventPaletteNeonLight[] = INCGFX_U16("graphics/object_events/palettes/neon_light.pal", ".gbapal");
++const u16 gObjectEventPaletteEmotion[] = INCGFX_U16("graphics/field_effects/palettes/emotion.pal", ".gbapal");
+ 
+ #if OW_FOLLOWERS_POKEBALLS
+ const u32 gObjectEventPic_MasterBall[] = INCGFX_U32("graphics/object_events/pics/misc/ball_master.png", ".4bpp", "-mwidth 2 -mheight 4");
+diff --git a/src/event_object_movement.c b/src/event_object_movement.c
+index 6929f32..ec42d60 100644
+--- a/src/event_object_movement.c
++++ b/src/event_object_movement.c
+@@ -681,6 +681,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
+     {gObjectEventPaletteLight2,             OBJ_EVENT_PAL_TAG_LIGHT_2},
+     {gObjectEventPaletteEmotes,             OBJ_EVENT_PAL_TAG_EMOTES},
+     {gObjectEventPaletteNeonLight,          OBJ_EVENT_PAL_TAG_NEON_LIGHT},
++    {gObjectEventPaletteEmotion,            OBJ_EVENT_PAL_TAG_EMOTION},
+ #ifdef BUGFIX
+     {NULL,                                  OBJ_EVENT_PAL_TAG_NONE},
+ #else
+diff --git a/src/trainer_see.c b/src/trainer_see.c
+index 0232d57..0e29bd8 100644
+--- a/src/trainer_see.c
++++ b/src/trainer_see.c
+@@ -414,7 +414,7 @@ static const union AnimCmd *const sSpriteAnimTable_Emotes[] =
+ static const struct SpriteTemplate sSpriteTemplate_ExclamationQuestionMark =
+ {
+     .tileTag = TAG_NONE,
+-    .paletteTag = OBJ_EVENT_PAL_TAG_MAY,
++    .paletteTag = OBJ_EVENT_PAL_TAG_EMOTION,
+     .oam = &sOamData_Icons,
+     .anims = sSpriteAnimTable_Icons,
+     .images = sSpriteImageTable_ExclamationQuestionMark,

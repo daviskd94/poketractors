@@ -593,6 +593,8 @@ const u32 gTrainerFrontPic_Mario[] = INCGFX_U32("graphics/trainers/front_pics/ma
 const u16 gTrainerPalette_Mario[] = INCGFX_U16("graphics/trainers/front_pics/mario.png", ".gbapal");
 const u32 gTrainerFrontPic_Jogger[] = INCGFX_U32("graphics/trainers/front_pics/jogger.png", ".4bpp.smol");
 const u16 gTrainerPalette_Jogger[] = INCGFX_U16("graphics/trainers/front_pics/jogger.png", ".gbapal");
+const u32 gTrainerFrontPic_Rancher[] = INCGFX_U32("graphics/trainers/front_pics/rancher.png", ".4bpp.smol");
+const u16 gTrainerPalette_Rancher[] = INCGFX_U16("graphics/trainers/front_pics/rancher.png", ".gbapal");
 const u8 gTrainerBackPic_CyrusTutorial[] = INCGFX_U8("graphics/trainers/back_pics/cyrus.png", ".4bpp");
 const u16 gTrainerPalette_CyrusTutorial[] = INCGFX_U16("graphics/trainers/palettes/cyrus.pal", ".gbapal");
 
@@ -1258,5 +1260,9 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_CYRUS_TUTORIAL] =
     {
         .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_CyrusTutorial, gTrainerPalette_CyrusTutorial, sBackAnims_Hoenn),
+    },
+    [TRAINER_PIC_RANCHER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Rancher, gTrainerPalette_Rancher),
     },
 };

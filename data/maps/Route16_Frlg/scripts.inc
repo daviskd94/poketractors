@@ -173,7 +173,7 @@ Route16_Text_LaoPostBattle::
 # 87 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_KojiIntro::
 # 88 "data/maps/Route16_Frlg/scripts.pory"
-	.string "Nice BIKE!\n"
+	.string "Nice Bike!\n"
 # 89 "data/maps/Route16_Frlg/scripts.pory"
 	.string "Hand it over!$"
 # 90 "data/maps/Route16_Frlg/scripts.pory"
@@ -187,7 +187,7 @@ Route16_Text_KojiDefeat::
 # 94 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_KojiPostBattle::
 # 95 "data/maps/Route16_Frlg/scripts.pory"
-	.string "Forget it, who needs your BIKE!$"
+	.string "Forget it, who needs your Bike!$"
 # 96 "data/maps/Route16_Frlg/scripts.pory"
 
 # 97 "data/maps/Route16_Frlg/scripts.pory"
@@ -229,9 +229,9 @@ Route16_Text_HideoPostBattle::
 # 115 "data/maps/Route16_Frlg/scripts.pory"
 	.string "even if you don't like it.\p"
 # 116 "data/maps/Route16_Frlg/scripts.pory"
-	.string "You can detour to VERMILION from\n"
+	.string "You can detour to Vermilion from\n"
 # 117 "data/maps/Route16_Frlg/scripts.pory"
-	.string "FUCHSIA going along the coast.$"
+	.string "Fuchsia going along the coast.$"
 # 118 "data/maps/Route16_Frlg/scripts.pory"
 
 # 119 "data/maps/Route16_Frlg/scripts.pory"
@@ -251,7 +251,7 @@ Route16_Text_CamronDefeat::
 # 126 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_CamronPostBattle::
 # 127 "data/maps/Route16_Frlg/scripts.pory"
-	.string "If I'm going to have POKéMON, they\n"
+	.string "If I'm going to have Pokémon, they\n"
 # 128 "data/maps/Route16_Frlg/scripts.pory"
 	.string "may as well be ferocious.\p"
 # 129 "data/maps/Route16_Frlg/scripts.pory"
@@ -279,7 +279,7 @@ Route16_Text_RubenPostBattle::
 # 140 "data/maps/Route16_Frlg/scripts.pory"
 	.string "I get my kicks by harassing people\n"
 # 141 "data/maps/Route16_Frlg/scripts.pory"
-	.string "with my stinking POKéMON.\p"
+	.string "with my stinking Pokémon.\p"
 # 142 "data/maps/Route16_Frlg/scripts.pory"
 	.string "They're great for startling people.\n"
 # 143 "data/maps/Route16_Frlg/scripts.pory"
@@ -289,7 +289,7 @@ Route16_Text_RubenPostBattle::
 # 145 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_MonSprawledOutInSlumber::
 # 146 "data/maps/Route16_Frlg/scripts.pory"
-	.string "A POKéMON is sprawled out in\n"
+	.string "A Pokémon is sprawled out in\n"
 # 147 "data/maps/Route16_Frlg/scripts.pory"
 	.string "a deep and comfortable slumber.$"
 # 148 "data/maps/Route16_Frlg/scripts.pory"
@@ -299,21 +299,21 @@ Route16_Text_CyclingRoadSign::
 # 150 "data/maps/Route16_Frlg/scripts.pory"
 	.string "Enjoy the slope!\n"
 # 151 "data/maps/Route16_Frlg/scripts.pory"
-	.string "CYCLING ROAD$"
+	.string "Cycling Road$"
 # 152 "data/maps/Route16_Frlg/scripts.pory"
 
 # 153 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_RouteSign::
 # 154 "data/maps/Route16_Frlg/scripts.pory"
-	.string "ROUTE 16\n"
+	.string "Route 16\n"
 # 155 "data/maps/Route16_Frlg/scripts.pory"
-	.string "CELADON CITY - FUCHSIA CITY$"
+	.string "Celadon City - Fuchsia City$"
 # 156 "data/maps/Route16_Frlg/scripts.pory"
 
 # 157 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_JedIntro::
 # 158 "data/maps/Route16_Frlg/scripts.pory"
-	.string "JED: Our love knows no bounds.\n"
+	.string "Jed: Our love knows no bounds.\n"
 # 159 "data/maps/Route16_Frlg/scripts.pory"
 	.string "We're in love and we show it!$"
 # 160 "data/maps/Route16_Frlg/scripts.pory"
@@ -321,7 +321,7 @@ Route16_Text_JedIntro::
 # 161 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_JedDefeat::
 # 162 "data/maps/Route16_Frlg/scripts.pory"
-	.string "JED: Oh, no!\n"
+	.string "Jed: Oh, no!\n"
 # 163 "data/maps/Route16_Frlg/scripts.pory"
 	.string "My love has seen me as a loser!$"
 # 164 "data/maps/Route16_Frlg/scripts.pory"
@@ -329,7 +329,7 @@ Route16_Text_JedDefeat::
 # 165 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_JedPostBattle::
 # 166 "data/maps/Route16_Frlg/scripts.pory"
-	.string "JED: Listen, LEA.\n"
+	.string "Jed: Listen, Lea.\n"
 # 167 "data/maps/Route16_Frlg/scripts.pory"
 	.string "You need to focus less on me.$"
 # 168 "data/maps/Route16_Frlg/scripts.pory"
@@ -337,7 +337,7 @@ Route16_Text_JedPostBattle::
 # 169 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_JedNotEnoughMons::
 # 170 "data/maps/Route16_Frlg/scripts.pory"
-	.string "JED: You have just one POKéMON?\n"
+	.string "Jed: You have just one Pokémon?\n"
 # 171 "data/maps/Route16_Frlg/scripts.pory"
 	.string "Is there no love in your heart?$"
 # 172 "data/maps/Route16_Frlg/scripts.pory"
@@ -345,7 +345,7 @@ Route16_Text_JedNotEnoughMons::
 # 173 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_LeaIntro::
 # 174 "data/maps/Route16_Frlg/scripts.pory"
-	.string "LEA: Sometimes, the intensity of\n"
+	.string "Lea: Sometimes, the intensity of\n"
 # 175 "data/maps/Route16_Frlg/scripts.pory"
 	.string "our love scares me.$"
 # 176 "data/maps/Route16_Frlg/scripts.pory"
@@ -353,7 +353,7 @@ Route16_Text_LeaIntro::
 # 177 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_LeaDefeat::
 # 178 "data/maps/Route16_Frlg/scripts.pory"
-	.string "LEA: Ohh! But JED looks cool\n"
+	.string "Lea: Ohh! But Jed looks cool\n"
 # 179 "data/maps/Route16_Frlg/scripts.pory"
 	.string "even in a loss!$"
 # 180 "data/maps/Route16_Frlg/scripts.pory"
@@ -361,18 +361,18 @@ Route16_Text_LeaDefeat::
 # 181 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_LeaPostBattle::
 # 182 "data/maps/Route16_Frlg/scripts.pory"
-	.string "LEA: Ehehe, I'm sorry.\n"
+	.string "Lea: Ehehe, I'm sorry.\n"
 # 183 "data/maps/Route16_Frlg/scripts.pory"
-	.string "JED is so cool.$"
+	.string "Jed is so cool.$"
 # 184 "data/maps/Route16_Frlg/scripts.pory"
 
 # 185 "data/maps/Route16_Frlg/scripts.pory"
 Route16_Text_LeaNotEnoughMons::
 # 186 "data/maps/Route16_Frlg/scripts.pory"
-	.string "LEA: Oh, you don't have two\n"
+	.string "Lea: Oh, you don't have two\n"
 # 187 "data/maps/Route16_Frlg/scripts.pory"
-	.string "POKéMON with you?\p"
+	.string "Pokémon with you?\p"
 # 188 "data/maps/Route16_Frlg/scripts.pory"
 	.string "Doesn't it feel lonely for you or\n"
 # 189 "data/maps/Route16_Frlg/scripts.pory"
-	.string "your POKéMON?$"
+	.string "your Pokémon?$"

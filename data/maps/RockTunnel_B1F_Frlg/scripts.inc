@@ -139,7 +139,7 @@ RockTunnel_B1F_Text_DudleyPostBattle::
 # 70 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 RockTunnel_B1F_Text_CooperIntro::
 # 71 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "You have a POKéDEX?\n"
+	.string "You have a Pokédex?\n"
 # 72 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 	.string "I want one, too.$"
 # 73 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
@@ -155,7 +155,7 @@ RockTunnel_B1F_Text_CooperDefeat::
 # 78 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 RockTunnel_B1F_Text_CooperPostBattle::
 # 79 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "When you finish your POKéDEX,\n"
+	.string "When you finish your Pokédex,\n"
 # 80 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 	.string "can I have it?$"
 # 81 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
@@ -163,7 +163,7 @@ RockTunnel_B1F_Text_CooperPostBattle::
 # 82 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 RockTunnel_B1F_Text_SteveIntro::
 # 83 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "Um… Do you know about POKéMON\n"
+	.string "Um… Do you know about Pokémon\n"
 # 84 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 	.string "cosplay?$"
 # 85 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
@@ -177,17 +177,17 @@ RockTunnel_B1F_Text_SteveDefeat::
 # 89 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 RockTunnel_B1F_Text_StevePostBattle::
 # 90 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "POKéMON cosplay is dressing up as\n"
+	.string "Pokémon cosplay is dressing up as\n"
 # 91 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "POKéMON for fun.\p"
+	.string "Pokémon for fun.\p"
 # 92 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "CLEFAIRY is a favorite.$"
+	.string "Clefairy is a favorite.$"
 # 93 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 
 # 94 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 RockTunnel_B1F_Text_AllenIntro::
 # 95 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "My POKéMON techniques will leave\n"
+	.string "My Pokémon techniques will leave\n"
 # 96 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 	.string "you crying!$"
 # 97 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
@@ -205,7 +205,7 @@ RockTunnel_B1F_Text_AllenPostBattle::
 # 103 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 	.string "In mountains, you'll often find\n"
 # 104 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "ROCK-type POKéMON.$"
+	.string "Rock-type Pokémon.$"
 # 105 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 
 # 106 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
@@ -227,7 +227,7 @@ RockTunnel_B1F_Text_MarthaDefeat::
 # 114 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 RockTunnel_B1F_Text_MarthaPostBattle::
 # 115 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "I like tiny POKéMON.\n"
+	.string "I like tiny Pokémon.\n"
 # 116 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 	.string "Big ones are too scary!$"
 # 117 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
@@ -247,7 +247,7 @@ RockTunnel_B1F_Text_EricDefeat::
 # 124 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 RockTunnel_B1F_Text_EricPostBattle::
 # 125 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "I'll raise my POKéMON to beat\n"
+	.string "I'll raise my Pokémon to beat\n"
 # 126 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 	.string "yours, kid.$"
 # 127 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
@@ -255,7 +255,7 @@ RockTunnel_B1F_Text_EricPostBattle::
 # 128 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 RockTunnel_B1F_Text_WinstonIntro::
 # 129 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
-	.string "I draw illustrations of POKéMON\n"
+	.string "I draw illustrations of Pokémon\n"
 # 130 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"
 	.string "when I'm home.$"
 # 131 "data/maps/RockTunnel_B1F_Frlg/scripts.pory"

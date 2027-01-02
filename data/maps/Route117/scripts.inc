@@ -437,7 +437,7 @@ Route117_EventScript_Aisha::
 # 219 "data/maps/Route117/scripts.pory"
 Route117_Text_DayCarePokemonHadNewMove:
 # 220 "data/maps/Route117/scripts.pory"
-	.string "I left my POKéMON at the DAY CARE.\p"
+	.string "I left my Pokémon at the Day Care.\p"
 # 221 "data/maps/Route117/scripts.pory"
 	.string "When I got it back, it had a new move\n"
 # 222 "data/maps/Route117/scripts.pory"
@@ -465,22 +465,22 @@ Route117_Text_AirIsTastyHere:
 # 233 "data/maps/Route117/scripts.pory"
 Route117_Text_RouteSignVerdanturf:
 # 234 "data/maps/Route117/scripts.pory"
-	.string "ROUTE 117\n"
+	.string "Route 117\n"
 # 235 "data/maps/Route117/scripts.pory"
-	.string "{LEFT_ARROW} VERDANTURF TOWN$"
+	.string "{LEFT_ARROW} Verdanturf Town$"
 # 236 "data/maps/Route117/scripts.pory"
 
 # 237 "data/maps/Route117/scripts.pory"
 Route117_Text_RouteSignMauville:
 # 238 "data/maps/Route117/scripts.pory"
-	.string "ROUTE 117\n"
+	.string "Route 117\n"
 # 239 "data/maps/Route117/scripts.pory"
-	.string "{RIGHT_ARROW} MAUVILLE CITY$"
+	.string "{RIGHT_ARROW} Mauville City$"
 # 240 "data/maps/Route117/scripts.pory"
 
 # 241 "data/maps/Route117/scripts.pory"
 Route117_Text_DayCareSign:
 # 242 "data/maps/Route117/scripts.pory"
-	.string "POKéMON DAY CARE\n"
+	.string "Pokémon Day Care\n"
 # 243 "data/maps/Route117/scripts.pory"
-	.string "“Let us raise your POKéMON.”$"
+	.string "“Let us raise your Pokémon.”$"

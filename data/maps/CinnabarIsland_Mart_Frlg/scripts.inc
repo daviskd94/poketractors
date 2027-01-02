@@ -71,11 +71,11 @@ CinnabarIsland_Mart_Items::
 # 36 "data/maps/CinnabarIsland_Mart_Frlg/scripts.pory"
 CinnabarIsland_Mart_Text_DontTheyHaveXAttack::
 # 37 "data/maps/CinnabarIsland_Mart_Frlg/scripts.pory"
-	.string "Don't they have X ATTACK?\p"
+	.string "Don't they have X Attack?\p"
 # 38 "data/maps/CinnabarIsland_Mart_Frlg/scripts.pory"
 	.string "I like it because it raises the\n"
 # 39 "data/maps/CinnabarIsland_Mart_Frlg/scripts.pory"
-	.string "ATTACK stat in battle.$"
+	.string "Attack stat in battle.$"
 # 40 "data/maps/CinnabarIsland_Mart_Frlg/scripts.pory"
 
 # 41 "data/maps/CinnabarIsland_Mart_Frlg/scripts.pory"

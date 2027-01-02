@@ -533,7 +533,7 @@ BattleScript_ButHoopaCantUseIt::
 	goto BattleScript_MoveEnd
 
 BattleScript_WaitMessage::
-	waitmessage B_WAIT_TIME_LONG
+	waitmessage 1
 	return
 
 BattleScript_PrintSavedMessage::

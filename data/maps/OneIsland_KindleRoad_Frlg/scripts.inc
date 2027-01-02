@@ -67,7 +67,7 @@ OneIsland_KindleRoad_Text_AbigailPostBattle::
 # 34 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_FinnIntro::
 # 35 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "Seen from here, MT. EMBER towers\n"
+	.string "Seen from here, Mt. Ember towers\n"
 # 36 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "into the sky.$"
 # 37 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
@@ -267,7 +267,7 @@ OneIsland_KindleRoad_Text_ClairePostBattle::
 # 134 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_KiaIntro::
 # 135 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "KIA: My big brother and I make\n"
+	.string "Kia: My big brother and I make\n"
 # 136 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "an awesome combination!$"
 # 137 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
@@ -275,7 +275,7 @@ OneIsland_KindleRoad_Text_KiaIntro::
 # 138 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_KiaDefeat::
 # 139 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "KIA: Huh?!\n"
+	.string "Kia: Huh?!\n"
 # 140 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "I can't believe it!$"
 # 141 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
@@ -283,7 +283,7 @@ OneIsland_KindleRoad_Text_KiaDefeat::
 # 142 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_KiaPostBattle::
 # 143 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "KIA: How could there be anyone\n"
+	.string "Kia: How could there be anyone\n"
 # 144 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "better than my big brother?$"
 # 145 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
@@ -291,17 +291,17 @@ OneIsland_KindleRoad_Text_KiaPostBattle::
 # 146 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_KiaNotEnoughMons::
 # 147 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "KIA: If you want to battle with\n"
+	.string "Kia: If you want to battle with\n"
 # 148 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "us, you have to bring at least two\l"
 # 149 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "POKéMON with you.$"
+	.string "Pokémon with you.$"
 # 150 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 
 # 151 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_MikIntro::
 # 152 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "MIK: Together with KIA, I'm afraid\n"
+	.string "Mik: Together with Kia, I'm afraid\n"
 # 153 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "of nothing!$"
 # 154 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
@@ -309,7 +309,7 @@ OneIsland_KindleRoad_Text_MikIntro::
 # 155 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_MikDefeat::
 # 156 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "MIK: Whoa!\n"
+	.string "Mik: Whoa!\n"
 # 157 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "That's too much!$"
 # 158 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
@@ -317,19 +317,19 @@ OneIsland_KindleRoad_Text_MikDefeat::
 # 159 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_MikPostBattle::
 # 160 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "MIK: How could my combination\n"
+	.string "Mik: How could my combination\n"
 # 161 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "with KIA fail?$"
+	.string "with Kia fail?$"
 # 162 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 
 # 163 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_MikNotEnoughMons::
 # 164 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "MIK: Hey, do you want to battle\n"
+	.string "Mik: Hey, do you want to battle\n"
 # 165 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "with us two?\p"
 # 166 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "Bring two or more POKéMON with\n"
+	.string "Bring two or more Pokémon with\n"
 # 167 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "you, then.$"
 # 168 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
@@ -337,9 +337,9 @@ OneIsland_KindleRoad_Text_MikNotEnoughMons::
 # 169 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 OneIsland_KindleRoad_Text_RouteSign::
 # 170 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "This is KINDLE ROAD.\p"
+	.string "This is Kindle Road.\p"
 # 171 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "Go straight for MT. EMBER.$"
+	.string "Go straight for Mt. Ember.$"
 # 172 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 
 # 173 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
@@ -347,4 +347,4 @@ OneIsland_KindleRoad_Text_EmberSpaSign::
 # 174 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
 	.string "Light the Fire in Your Heart!\n"
 # 175 "data/maps/OneIsland_KindleRoad_Frlg/scripts.pory"
-	.string "EMBER SPA$"
+	.string "Ember Spa$"

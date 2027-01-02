@@ -55,7 +55,7 @@ Route19_Text_ReeceDefeat::
 # 28 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_ReecePostBattle::
 # 29 "data/maps/Route19_Frlg/scripts.pory"
-	.string "Watch out for TENTACOOL.\n"
+	.string "Watch out for Tentacool.\n"
 # 30 "data/maps/Route19_Frlg/scripts.pory"
 	.string "They sting so painfully.$"
 # 31 "data/maps/Route19_Frlg/scripts.pory"
@@ -77,7 +77,7 @@ Route19_Text_MatthewDefeat::
 # 39 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_MatthewPostBattle::
 # 40 "data/maps/Route19_Frlg/scripts.pory"
-	.string "I can beat even marine POKéMON\n"
+	.string "I can beat even marine Pokémon\n"
 # 41 "data/maps/Route19_Frlg/scripts.pory"
 	.string "at swimming.$"
 # 42 "data/maps/Route19_Frlg/scripts.pory"
@@ -105,7 +105,7 @@ Route19_Text_DouglasPostBattle::
 # 53 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_DavidIntro::
 # 54 "data/maps/Route19_Frlg/scripts.pory"
-	.string "I tried diving for POKéMON, but it\n"
+	.string "I tried diving for Pokémon, but it\n"
 # 55 "data/maps/Route19_Frlg/scripts.pory"
 	.string "was a no-go.$"
 # 56 "data/maps/Route19_Frlg/scripts.pory"
@@ -121,7 +121,7 @@ Route19_Text_DavidPostBattle::
 # 61 "data/maps/Route19_Frlg/scripts.pory"
 	.string "I guess you have to fish for sea\n"
 # 62 "data/maps/Route19_Frlg/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 63 "data/maps/Route19_Frlg/scripts.pory"
 
 # 64 "data/maps/Route19_Frlg/scripts.pory"
@@ -167,9 +167,9 @@ Route19_Text_AnyaPostBattle::
 # 84 "data/maps/Route19_Frlg/scripts.pory"
 	.string "It's still a long way to go to\n"
 # 85 "data/maps/Route19_Frlg/scripts.pory"
-	.string "SEAFOAM ISLANDS…\p"
+	.string "Seafoam Islands…\p"
 # 86 "data/maps/Route19_Frlg/scripts.pory"
-	.string "I want to go back to FUCHSIA…$"
+	.string "I want to go back to Fuchsia…$"
 # 87 "data/maps/Route19_Frlg/scripts.pory"
 
 # 88 "data/maps/Route19_Frlg/scripts.pory"
@@ -191,7 +191,7 @@ Route19_Text_AlicePostBattle::
 # 96 "data/maps/Route19_Frlg/scripts.pory"
 	.string "My boyfriend wanted to swim to\n"
 # 97 "data/maps/Route19_Frlg/scripts.pory"
-	.string "SEAFOAM ISLANDS.$"
+	.string "Seafoam Islands.$"
 # 98 "data/maps/Route19_Frlg/scripts.pory"
 
 # 99 "data/maps/Route19_Frlg/scripts.pory"
@@ -235,11 +235,11 @@ Route19_Text_ConnieDefeat::
 # 118 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_ConniePostBattle::
 # 119 "data/maps/Route19_Frlg/scripts.pory"
-	.string "If I were to ride a POKéMON on\n"
+	.string "If I were to ride a Pokémon on\n"
 # 120 "data/maps/Route19_Frlg/scripts.pory"
-	.string "the sea, I'd like a LAPRAS.\p"
+	.string "the sea, I'd like a Lapras.\p"
 # 121 "data/maps/Route19_Frlg/scripts.pory"
-	.string "LAPRAS is so big, I bet it\n"
+	.string "Lapras is so big, I bet it\n"
 # 122 "data/maps/Route19_Frlg/scripts.pory"
 	.string "would keep me dry on water.$"
 # 123 "data/maps/Route19_Frlg/scripts.pory"
@@ -247,23 +247,23 @@ Route19_Text_ConniePostBattle::
 # 124 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_RouteSign::
 # 125 "data/maps/Route19_Frlg/scripts.pory"
-	.string "SEA ROUTE 19\n"
+	.string "SEA Route 19\n"
 # 126 "data/maps/Route19_Frlg/scripts.pory"
-	.string "FUCHSIA CITY - SEAFOAM ISLANDS$"
+	.string "Fuchsia City - Seafoam Islands$"
 # 127 "data/maps/Route19_Frlg/scripts.pory"
 
 # 128 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_LiaIntro::
 # 129 "data/maps/Route19_Frlg/scripts.pory"
-	.string "LIA: I'm looking after my brother.\n"
+	.string "Lia: I'm looking after my brother.\n"
 # 130 "data/maps/Route19_Frlg/scripts.pory"
-	.string "He just became a TRAINER.$"
+	.string "He just became a Trainer.$"
 # 131 "data/maps/Route19_Frlg/scripts.pory"
 
 # 132 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_LiaDefeat::
 # 133 "data/maps/Route19_Frlg/scripts.pory"
-	.string "LIA: That's no way to treat my\n"
+	.string "Lia: That's no way to treat my\n"
 # 134 "data/maps/Route19_Frlg/scripts.pory"
 	.string "little brother!$"
 # 135 "data/maps/Route19_Frlg/scripts.pory"
@@ -271,7 +271,7 @@ Route19_Text_LiaDefeat::
 # 136 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_LiaPostBattle::
 # 137 "data/maps/Route19_Frlg/scripts.pory"
-	.string "LIA: Do you have a younger\n"
+	.string "Lia: Do you have a younger\n"
 # 138 "data/maps/Route19_Frlg/scripts.pory"
 	.string "brother?\p"
 # 139 "data/maps/Route19_Frlg/scripts.pory"
@@ -283,25 +283,25 @@ Route19_Text_LiaPostBattle::
 # 142 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_LiaNotEnoughMons::
 # 143 "data/maps/Route19_Frlg/scripts.pory"
-	.string "LIA: I want to battle together\n"
+	.string "Lia: I want to battle together\n"
 # 144 "data/maps/Route19_Frlg/scripts.pory"
 	.string "with my little brother.\p"
 # 145 "data/maps/Route19_Frlg/scripts.pory"
-	.string "Don't you have two POKéMON?$"
+	.string "Don't you have two Pokémon?$"
 # 146 "data/maps/Route19_Frlg/scripts.pory"
 
 # 147 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_LucIntro::
 # 148 "data/maps/Route19_Frlg/scripts.pory"
-	.string "LUC: My big sis taught me how\n"
+	.string "Luc: My big sis taught me how\n"
 # 149 "data/maps/Route19_Frlg/scripts.pory"
-	.string "to swim and train POKéMON.$"
+	.string "to swim and train Pokémon.$"
 # 150 "data/maps/Route19_Frlg/scripts.pory"
 
 # 151 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_LucDefeat::
 # 152 "data/maps/Route19_Frlg/scripts.pory"
-	.string "LUC: Oh, wow!\n"
+	.string "Luc: Oh, wow!\n"
 # 153 "data/maps/Route19_Frlg/scripts.pory"
 	.string "Someone tougher than my big sis!$"
 # 154 "data/maps/Route19_Frlg/scripts.pory"
@@ -309,7 +309,7 @@ Route19_Text_LucDefeat::
 # 155 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_LucPostBattle::
 # 156 "data/maps/Route19_Frlg/scripts.pory"
-	.string "LUC: My big sis is strong and nice.\n"
+	.string "Luc: My big sis is strong and nice.\n"
 # 157 "data/maps/Route19_Frlg/scripts.pory"
 	.string "I think she's awesome!$"
 # 158 "data/maps/Route19_Frlg/scripts.pory"
@@ -317,8 +317,8 @@ Route19_Text_LucPostBattle::
 # 159 "data/maps/Route19_Frlg/scripts.pory"
 Route19_Text_LucNotEnoughMons::
 # 160 "data/maps/Route19_Frlg/scripts.pory"
-	.string "LUC: I don't want to if I can't\n"
+	.string "Luc: I don't want to if I can't\n"
 # 161 "data/maps/Route19_Frlg/scripts.pory"
 	.string "battle you with my big sis.\p"
 # 162 "data/maps/Route19_Frlg/scripts.pory"
-	.string "Don't you have two POKéMON?$"
+	.string "Don't you have two Pokémon?$"

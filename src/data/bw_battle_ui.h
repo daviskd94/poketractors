@@ -9,13 +9,12 @@ static const u32 sBWBattleUI_TextboxTilemap[] = INCBIN_U32("graphics/battle_inte
 static const u8 sBWBattleUI_ActionBox[] = INCGFX_U8("graphics/battle_interface/bw/actionbox.png", ".4bpp");
 static const u8 *const sBWBattleUI_ActionBoxFields[][BUI_ACTION_BOX_ENTRY_COUNT] =
 {
-    // left-top -> right-bottom
     { // default
         COMPOUND_STRING("FIGHT!"),  COMPOUND_STRING("BAG"),
         COMPOUND_STRING("POKÉMON"), COMPOUND_STRING("RUN"),
     },
     { // safari
-        COMPOUND_STRING("BALL!"),    COMPOUND_STRING("{POKEBLOCK}"),
+        COMPOUND_STRING("BALL!"),   COMPOUND_STRING("{POKEBLOCK}"),
         COMPOUND_STRING("GO NEAR"),  COMPOUND_STRING("RUN"),
     },
 };
@@ -317,7 +316,7 @@ static const struct SpriteTemplate sBWBattleUI_GimmickTriggerTemplate =
 static const struct SpriteTemplate sBWBattleUI_MoveInfoTriggerTemplate =
 {
     .tileTag = MOVE_INFO_WINDOW_TAG,
-    .paletteTag = TAG_ABILITY_POP_UP,
+    .paletteTag = TAG_BW_WINDOW_PAL,
     .oam = &(const struct OamData){
         .shape = SPRITE_SHAPE(32x32),
         .size = SPRITE_SIZE(32x32),
@@ -329,7 +328,7 @@ static const struct SpriteTemplate sBWBattleUI_MoveInfoTriggerTemplate =
 static const struct SpriteTemplate sBWBattleUI_LastBallTriggerTemplate =
 {
     .tileTag = TAG_LAST_BALL_WINDOW,
-    .paletteTag = TAG_ABILITY_POP_UP,
+    .paletteTag = TAG_BW_WINDOW_PAL,
     .oam = &(const struct OamData){
         .shape = SPRITE_SHAPE(32x64),
         .size = SPRITE_SIZE(32x64),

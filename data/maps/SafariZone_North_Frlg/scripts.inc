@@ -49,15 +49,15 @@ SafariZone_North_EventScript_TrainerTips3::
 # 25 "data/maps/SafariZone_North_Frlg/scripts.pory"
 SafariZone_North_Text_RestHouse::
 # 26 "data/maps/SafariZone_North_Frlg/scripts.pory"
-	.string "REST HOUSE$"
+	.string "REST house$"
 # 27 "data/maps/SafariZone_North_Frlg/scripts.pory"
 
 # 28 "data/maps/SafariZone_North_Frlg/scripts.pory"
 SafariZone_North_Text_SecretHouseStillAhead::
 # 29 "data/maps/SafariZone_North_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 30 "data/maps/SafariZone_North_Frlg/scripts.pory"
-	.string "The SECRET HOUSE is still ahead.$"
+	.string "The SECRET house is still ahead.$"
 # 31 "data/maps/SafariZone_North_Frlg/scripts.pory"
 
 # 32 "data/maps/SafariZone_North_Frlg/scripts.pory"
@@ -69,9 +69,9 @@ SafariZone_North_Text_Area2::
 # 35 "data/maps/SafariZone_North_Frlg/scripts.pory"
 SafariZone_North_Text_ZigzagThroughTallGrass::
 # 36 "data/maps/SafariZone_North_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 37 "data/maps/SafariZone_North_Frlg/scripts.pory"
-	.string "POKéMON hide in tall grass.\p"
+	.string "Pokémon hide in tall grass.\p"
 # 38 "data/maps/SafariZone_North_Frlg/scripts.pory"
 	.string "Zigzag through grassy areas to\n"
 # 39 "data/maps/SafariZone_North_Frlg/scripts.pory"
@@ -81,8 +81,8 @@ SafariZone_North_Text_ZigzagThroughTallGrass::
 # 41 "data/maps/SafariZone_North_Frlg/scripts.pory"
 SafariZone_North_Text_WinFreeHMFindSecretHouse::
 # 42 "data/maps/SafariZone_North_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 43 "data/maps/SafariZone_North_Frlg/scripts.pory"
 	.string "Win a free HM for finding the\n"
 # 44 "data/maps/SafariZone_North_Frlg/scripts.pory"
-	.string "SECRET HOUSE.$"
+	.string "SECRET house.$"

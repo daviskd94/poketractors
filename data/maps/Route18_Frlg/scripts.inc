@@ -63,7 +63,7 @@ Route18_Text_WiltonIntro::
 # 32 "data/maps/Route18_Frlg/scripts.pory"
 	.string "I always check every grassy area\n"
 # 33 "data/maps/Route18_Frlg/scripts.pory"
-	.string "for new POKéMON.$"
+	.string "for new Pokémon.$"
 # 34 "data/maps/Route18_Frlg/scripts.pory"
 
 # 35 "data/maps/Route18_Frlg/scripts.pory"
@@ -75,7 +75,7 @@ Route18_Text_WiltonDefeat::
 # 38 "data/maps/Route18_Frlg/scripts.pory"
 Route18_Text_WiltonPostBattle::
 # 39 "data/maps/Route18_Frlg/scripts.pory"
-	.string "I wish I had a BIKE!$"
+	.string "I wish I had a Bike!$"
 # 40 "data/maps/Route18_Frlg/scripts.pory"
 
 # 41 "data/maps/Route18_Frlg/scripts.pory"
@@ -95,7 +95,7 @@ Route18_Text_RamiroDefeat::
 # 48 "data/maps/Route18_Frlg/scripts.pory"
 Route18_Text_RamiroPostBattle::
 # 49 "data/maps/Route18_Frlg/scripts.pory"
-	.string "I collect sea POKéMON on weekends\n"
+	.string "I collect sea Pokémon on weekends\n"
 # 50 "data/maps/Route18_Frlg/scripts.pory"
 	.string "because the sea is so close.$"
 # 51 "data/maps/Route18_Frlg/scripts.pory"
@@ -119,20 +119,20 @@ Route18_Text_JacobPostBattle::
 # 60 "data/maps/Route18_Frlg/scripts.pory"
 	.string "This is my fave area for catching\n"
 # 61 "data/maps/Route18_Frlg/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 62 "data/maps/Route18_Frlg/scripts.pory"
 
 # 63 "data/maps/Route18_Frlg/scripts.pory"
 Route18_Text_RouteSign::
 # 64 "data/maps/Route18_Frlg/scripts.pory"
-	.string "ROUTE 18\n"
+	.string "Route 18\n"
 # 65 "data/maps/Route18_Frlg/scripts.pory"
-	.string "CELADON CITY - FUCHSIA CITY$"
+	.string "Celadon City - Fuchsia City$"
 # 66 "data/maps/Route18_Frlg/scripts.pory"
 
 # 67 "data/maps/Route18_Frlg/scripts.pory"
 Route18_Text_CyclingRoadSign::
 # 68 "data/maps/Route18_Frlg/scripts.pory"
-	.string "CYCLING ROAD\n"
+	.string "Cycling Road\n"
 # 69 "data/maps/Route18_Frlg/scripts.pory"
 	.string "No pedestrians permitted!$"

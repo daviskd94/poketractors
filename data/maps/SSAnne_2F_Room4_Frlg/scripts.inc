@@ -31,7 +31,7 @@ SSAnne_2F_Room4_Text_LamarIntro::
 # 16 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
 	.string "Which do you find more worthy,\n"
 # 17 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
-	.string "a strong or a rare POKéMON?$"
+	.string "a strong or a rare Pokémon?$"
 # 18 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
 
 # 19 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
@@ -45,7 +45,7 @@ SSAnne_2F_Room4_Text_LamarPostBattle::
 # 23 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
 	.string "Personally, I prefer strong and\n"
 # 24 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
-	.string "rare POKéMON.$"
+	.string "rare Pokémon.$"
 # 25 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
 
 # 26 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
@@ -65,6 +65,6 @@ SSAnne_2F_Room4_Text_DawnDefeat::
 # 33 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
 SSAnne_2F_Room4_Text_DawnPostBattle::
 # 34 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
-	.string "Oh, I adore your strong POKéMON!\n"
+	.string "Oh, I adore your strong Pokémon!\n"
 # 35 "data/maps/SSAnne_2F_Room4_Frlg/scripts.pory"
 	.string "Oh, how I envy you for them!$"

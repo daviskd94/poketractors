@@ -23,7 +23,7 @@ SSAnne_1F_Room7_Text_ThomasIntro::
 # 12 "data/maps/SSAnne_1F_Room7_Frlg/scripts.pory"
 	.string "My sole companions and friends are\n"
 # 13 "data/maps/SSAnne_1F_Room7_Frlg/scripts.pory"
-	.string "POKéMON I caught on my journeys…$"
+	.string "Pokémon I caught on my journeys…$"
 # 14 "data/maps/SSAnne_1F_Room7_Frlg/scripts.pory"
 
 # 15 "data/maps/SSAnne_1F_Room7_Frlg/scripts.pory"

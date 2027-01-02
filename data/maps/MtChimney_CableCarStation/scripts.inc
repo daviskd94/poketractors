@@ -171,7 +171,7 @@ MtChimney_CableCarStation_Movement_ExitCableCar:
 # 86 "data/maps/MtChimney_CableCarStation/scripts.pory"
 MtChimney_CableCarStation_Text_CableCarReadyGetOn:
 # 87 "data/maps/MtChimney_CableCarStation/scripts.pory"
-	.string "The CABLE CAR is ready to go down.\n"
+	.string "The Cable Car is ready to go down.\n"
 # 88 "data/maps/MtChimney_CableCarStation/scripts.pory"
 	.string "Would you like to be on it?$"
 # 89 "data/maps/MtChimney_CableCarStation/scripts.pory"

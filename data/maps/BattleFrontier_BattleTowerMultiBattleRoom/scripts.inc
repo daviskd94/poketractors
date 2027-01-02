@@ -997,6 +997,6 @@ gText_YourPartnerHasRetired::
 # 499 "data/maps/BattleFrontier_BattleTowerMultiBattleRoom/scripts.pory"
 	.string "Your partner has retired.\p"
 # 500 "data/maps/BattleFrontier_BattleTowerMultiBattleRoom/scripts.pory"
-	.string "Your BATTLE ROOM challenge\n"
+	.string "Your Battle Room challenge\n"
 # 501 "data/maps/BattleFrontier_BattleTowerMultiBattleRoom/scripts.pory"
 	.string "will be canceled.$"

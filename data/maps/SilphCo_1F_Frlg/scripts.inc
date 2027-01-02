@@ -37,7 +37,7 @@ SilphCo_1F_Text_WelcomePresidentInBoardroom::
 # 19 "data/maps/SilphCo_1F_Frlg/scripts.pory"
 	.string "Welcome.\p"
 # 20 "data/maps/SilphCo_1F_Frlg/scripts.pory"
-	.string "The PRESIDENT is in the boardroom\n"
+	.string "The President is in the boardroom\n"
 # 21 "data/maps/SilphCo_1F_Frlg/scripts.pory"
 	.string "on 11F.$"
 # 22 "data/maps/SilphCo_1F_Frlg/scripts.pory"
@@ -45,6 +45,6 @@ SilphCo_1F_Text_WelcomePresidentInBoardroom::
 # 23 "data/maps/SilphCo_1F_Frlg/scripts.pory"
 SilphCo_1F_Text_FloorSign::
 # 24 "data/maps/SilphCo_1F_Frlg/scripts.pory"
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. HEAD Office\n"
 # 25 "data/maps/SilphCo_1F_Frlg/scripts.pory"
 	.string "1F$"

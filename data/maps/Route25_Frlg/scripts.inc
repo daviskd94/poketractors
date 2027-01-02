@@ -25,7 +25,7 @@ Route25_EventScript_Man::
 # 13 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_JoeyIntro::
 # 14 "data/maps/Route25_Frlg/scripts.pory"
-	.string "Local TRAINERS come here to\n"
+	.string "Local Trainers come here to\n"
 # 15 "data/maps/Route25_Frlg/scripts.pory"
 	.string "practice.$"
 # 16 "data/maps/Route25_Frlg/scripts.pory"
@@ -39,13 +39,13 @@ Route25_Text_JoeyDefeat::
 # 20 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_JoeyPostBattle::
 # 21 "data/maps/Route25_Frlg/scripts.pory"
-	.string "All POKéMON have weaknesses.\n"
+	.string "All Pokémon have weaknesses.\n"
 # 22 "data/maps/Route25_Frlg/scripts.pory"
 	.string "Even the strongest ones.\p"
 # 23 "data/maps/Route25_Frlg/scripts.pory"
 	.string "That's why it's best to raise\n"
 # 24 "data/maps/Route25_Frlg/scripts.pory"
-	.string "POKéMON of different types.$"
+	.string "Pokémon of different types.$"
 # 25 "data/maps/Route25_Frlg/scripts.pory"
 
 # 26 "data/maps/Route25_Frlg/scripts.pory"
@@ -53,7 +53,7 @@ Route25_Text_DanIntro::
 # 27 "data/maps/Route25_Frlg/scripts.pory"
 	.string "Dad took me to a great party on\n"
 # 28 "data/maps/Route25_Frlg/scripts.pory"
-	.string "the S.S. ANNE at VERMILION CITY.$"
+	.string "the S.S. Anne at Vermilion City.$"
 # 29 "data/maps/Route25_Frlg/scripts.pory"
 
 # 30 "data/maps/Route25_Frlg/scripts.pory"
@@ -65,7 +65,7 @@ Route25_Text_DanDefeat::
 # 33 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_DanPostBattle::
 # 34 "data/maps/Route25_Frlg/scripts.pory"
-	.string "On the S.S. ANNE, I saw TRAINERS\n"
+	.string "On the S.S. Anne, I saw Trainers\n"
 # 35 "data/maps/Route25_Frlg/scripts.pory"
 	.string "from around the world.$"
 # 36 "data/maps/Route25_Frlg/scripts.pory"
@@ -131,7 +131,7 @@ Route25_Text_ChadDefeat::
 # 66 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_ChadPostBattle::
 # 67 "data/maps/Route25_Frlg/scripts.pory"
-	.string "If your POKéMON gets confused,\n"
+	.string "If your Pokémon gets confused,\n"
 # 68 "data/maps/Route25_Frlg/scripts.pory"
 	.string "switch it out.\p"
 # 69 "data/maps/Route25_Frlg/scripts.pory"
@@ -141,7 +141,7 @@ Route25_Text_ChadPostBattle::
 # 71 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_HaleyIntro::
 # 72 "data/maps/Route25_Frlg/scripts.pory"
-	.string "My friend has many cute POKéMON.\n"
+	.string "My friend has many cute Pokémon.\n"
 # 73 "data/maps/Route25_Frlg/scripts.pory"
 	.string "I'm so jealous!$"
 # 74 "data/maps/Route25_Frlg/scripts.pory"
@@ -155,15 +155,15 @@ Route25_Text_HaleyDefeat::
 # 78 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_HaleyPostBattle::
 # 79 "data/maps/Route25_Frlg/scripts.pory"
-	.string "You came from MT. MOON?\n"
+	.string "You came from Mt. Moon?\n"
 # 80 "data/maps/Route25_Frlg/scripts.pory"
-	.string "May I have a CLEFAIRY?$"
+	.string "May I have a Clefairy?$"
 # 81 "data/maps/Route25_Frlg/scripts.pory"
 
 # 82 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_FranklinIntro::
 # 83 "data/maps/Route25_Frlg/scripts.pory"
-	.string "I just got down from MT. MOON,\n"
+	.string "I just got down from Mt. Moon,\n"
 # 84 "data/maps/Route25_Frlg/scripts.pory"
 	.string "but I've still got gas in the tank!$"
 # 85 "data/maps/Route25_Frlg/scripts.pory"
@@ -179,13 +179,13 @@ Route25_Text_FranklinPostBattle::
 # 90 "data/maps/Route25_Frlg/scripts.pory"
 	.string "Drat!\n"
 # 91 "data/maps/Route25_Frlg/scripts.pory"
-	.string "A ZUBAT bit me back in that cave.$"
+	.string "A Zubat bit me back in that cave.$"
 # 92 "data/maps/Route25_Frlg/scripts.pory"
 
 # 93 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_NobIntro::
 # 94 "data/maps/Route25_Frlg/scripts.pory"
-	.string "I'm off to see a POKéMANIAC's\n"
+	.string "I'm off to see a Pokémaniac's\n"
 # 95 "data/maps/Route25_Frlg/scripts.pory"
 	.string "collection at the cape.$"
 # 96 "data/maps/Route25_Frlg/scripts.pory"
@@ -201,19 +201,19 @@ Route25_Text_NobDefeat::
 # 101 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_NobPostBattle::
 # 102 "data/maps/Route25_Frlg/scripts.pory"
-	.string "The POKéMANIAC sure lives up to\n"
+	.string "The Pokémaniac sure lives up to\n"
 # 103 "data/maps/Route25_Frlg/scripts.pory"
 	.string "his name.\p"
 # 104 "data/maps/Route25_Frlg/scripts.pory"
 	.string "His collection includes many rare\n"
 # 105 "data/maps/Route25_Frlg/scripts.pory"
-	.string "species of POKéMON.$"
+	.string "species of Pokémon.$"
 # 106 "data/maps/Route25_Frlg/scripts.pory"
 
 # 107 "data/maps/Route25_Frlg/scripts.pory"
 Route25_Text_WayneIntro::
 # 108 "data/maps/Route25_Frlg/scripts.pory"
-	.string "You're going to see BILL?\n"
+	.string "You're going to see Bill?\n"
 # 109 "data/maps/Route25_Frlg/scripts.pory"
 	.string "First, we battle!$"
 # 110 "data/maps/Route25_Frlg/scripts.pory"
@@ -229,7 +229,7 @@ Route25_Text_WaynePostBattle::
 # 115 "data/maps/Route25_Frlg/scripts.pory"
 	.string "The trail below is a shortcut to\n"
 # 116 "data/maps/Route25_Frlg/scripts.pory"
-	.string "CERULEAN CITY.$"
+	.string "Cerulean City.$"
 # 117 "data/maps/Route25_Frlg/scripts.pory"
 
 # 118 "data/maps/Route25_Frlg/scripts.pory"
@@ -237,7 +237,7 @@ Route25_Text_SeaCottageSign::
 # 119 "data/maps/Route25_Frlg/scripts.pory"
 	.string "SEA COTTAGE\n"
 # 120 "data/maps/Route25_Frlg/scripts.pory"
-	.string "BILL lives here!$"
+	.string "Bill lives here!$"
 # 121 "data/maps/Route25_Frlg/scripts.pory"
 
 # 122 "data/maps/Route25_Frlg/scripts.pory"
@@ -245,7 +245,7 @@ Route25_Text_MistyHighHopesAboutThisPlace::
 # 123 "data/maps/Route25_Frlg/scripts.pory"
 	.string "This cape is a famous date spot.\p"
 # 124 "data/maps/Route25_Frlg/scripts.pory"
-	.string "MISTY, the GYM LEADER, has high\n"
+	.string "Misty, the Gym Leader, has high\n"
 # 125 "data/maps/Route25_Frlg/scripts.pory"
 	.string "hopes about this place.$"
 # 126 "data/maps/Route25_Frlg/scripts.pory"
@@ -255,6 +255,6 @@ Route25_Text_AreYouHereAlone::
 # 128 "data/maps/Route25_Frlg/scripts.pory"
 	.string "Hello, are you here alone?\p"
 # 129 "data/maps/Route25_Frlg/scripts.pory"
-	.string "If you're out at CERULEAN's cape…\n"
+	.string "If you're out at Cerulean's cape…\n"
 # 130 "data/maps/Route25_Frlg/scripts.pory"
 	.string "Well, it should be as a couple.$"

@@ -25,7 +25,7 @@ Route21_North_Text_RonaldPostBattle::
 # 13 "data/maps/Route21_North_Frlg/scripts.pory"
 	.string "I can't catch anything good.\n"
 # 14 "data/maps/Route21_North_Frlg/scripts.pory"
-	.string "Not one good POKéMON to be had!$"
+	.string "Not one good Pokémon to be had!$"
 # 15 "data/maps/Route21_North_Frlg/scripts.pory"
 
 # 16 "data/maps/Route21_North_Frlg/scripts.pory"
@@ -39,7 +39,7 @@ Route21_North_Text_WadeIntro::
 # 20 "data/maps/Route21_North_Frlg/scripts.pory"
 Route21_North_Text_WadeDefeat::
 # 21 "data/maps/Route21_North_Frlg/scripts.pory"
-	.string "Heheh, MAGIKARP just don't make\n"
+	.string "Heheh, Magikarp just don't make\n"
 # 22 "data/maps/Route21_North_Frlg/scripts.pory"
 	.string "the grade, do they?$"
 # 23 "data/maps/Route21_North_Frlg/scripts.pory"
@@ -47,7 +47,7 @@ Route21_North_Text_WadeDefeat::
 # 24 "data/maps/Route21_North_Frlg/scripts.pory"
 Route21_North_Text_WadePostBattle::
 # 25 "data/maps/Route21_North_Frlg/scripts.pory"
-	.string "I seem to only catch MAGIKARP!$"
+	.string "I seem to only catch Magikarp!$"
 # 26 "data/maps/Route21_North_Frlg/scripts.pory"
 
 # 27 "data/maps/Route21_North_Frlg/scripts.pory"

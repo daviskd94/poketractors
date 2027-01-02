@@ -73,7 +73,7 @@ SevenIsland_PokemonCenter_1F_Text_EventsDependingOnConnections::
 # 37 "data/maps/SevenIsland_PokemonCenter_1F_Frlg/scripts.pory"
 SevenIsland_PokemonCenter_1F_Text_DidYouRideSeagallopHere::
 # 38 "data/maps/SevenIsland_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "Did you ride a SEAGALLOP ferry\n"
+	.string "Did you ride a Seagallop ferry\n"
 # 39 "data/maps/SevenIsland_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "to get here?\p"
 # 40 "data/maps/SevenIsland_PokemonCenter_1F_Frlg/scripts.pory"
@@ -91,4 +91,4 @@ SevenIsland_PokemonCenter_1F_Text_CheckOutTrainerTower::
 # 46 "data/maps/SevenIsland_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "If you're confident, you should\n"
 # 47 "data/maps/SevenIsland_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "check out TRAINER TOWER.$"
+	.string "check out Trainer Tower.$"

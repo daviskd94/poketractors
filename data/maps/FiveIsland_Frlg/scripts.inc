@@ -43,7 +43,7 @@ FiveIsland_EventScript_Fisher::
 # 22 "data/maps/FiveIsland_Frlg/scripts.pory"
 FiveIsland_Text_IslandSign::
 # 23 "data/maps/FiveIsland_Frlg/scripts.pory"
-	.string "FIVE ISLAND\n"
+	.string "Five Island\n"
 # 24 "data/maps/FiveIsland_Frlg/scripts.pory"
 	.string "Chrono Island: Where Time Goes$"
 # 25 "data/maps/FiveIsland_Frlg/scripts.pory"

@@ -25,7 +25,7 @@ PewterCity_House2_EventScript_LittleBoy::
 # 13 "data/maps/PewterCity_House2_Frlg/scripts.pory"
 PewterCity_House2_Text_MonsLearnTechniquesAsTheyGrow::
 # 14 "data/maps/PewterCity_House2_Frlg/scripts.pory"
-	.string "POKéMON learn new techniques as\n"
+	.string "Pokémon learn new techniques as\n"
 # 15 "data/maps/PewterCity_House2_Frlg/scripts.pory"
 	.string "they grow.\p"
 # 16 "data/maps/PewterCity_House2_Frlg/scripts.pory"
@@ -37,7 +37,7 @@ PewterCity_House2_Text_MonsLearnTechniquesAsTheyGrow::
 # 19 "data/maps/PewterCity_House2_Frlg/scripts.pory"
 PewterCity_House2_Text_MonsEasierCatchIfStatused::
 # 20 "data/maps/PewterCity_House2_Frlg/scripts.pory"
-	.string "A POKéMON becomes easier to \n"
+	.string "A Pokémon becomes easier to \n"
 # 21 "data/maps/PewterCity_House2_Frlg/scripts.pory"
 	.string "catch if it has a status problem.\p"
 # 22 "data/maps/PewterCity_House2_Frlg/scripts.pory"
@@ -45,6 +45,6 @@ PewterCity_House2_Text_MonsEasierCatchIfStatused::
 # 23 "data/maps/PewterCity_House2_Frlg/scripts.pory"
 	.string "Those are all effective.\p"
 # 24 "data/maps/PewterCity_House2_Frlg/scripts.pory"
-	.string "But catching POKéMON is never\n"
+	.string "But catching Pokémon is never\n"
 # 25 "data/maps/PewterCity_House2_Frlg/scripts.pory"
 	.string "a sure thing!$"

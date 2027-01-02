@@ -51,7 +51,7 @@ TwoIsland_PokemonCenter_1F_EventScript_BugCatcher::
 # 26 "data/maps/TwoIsland_PokemonCenter_1F_Frlg/scripts.pory"
 TwoIsland_PokemonCenter_1F_Text_HaveYouVisitedGameCorner::
 # 27 "data/maps/TwoIsland_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "Have you visited the GAME CORNER\n"
+	.string "Have you visited the Game Corner\n"
 # 28 "data/maps/TwoIsland_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "already?\p"
 # 29 "data/maps/TwoIsland_PokemonCenter_1F_Frlg/scripts.pory"
@@ -65,7 +65,7 @@ TwoIsland_PokemonCenter_1F_Text_OldLadyLivesOutOnCape::
 # 33 "data/maps/TwoIsland_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "Not many people live on\n"
 # 34 "data/maps/TwoIsland_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "TWO ISLAND.\p"
+	.string "Two Island.\p"
 # 35 "data/maps/TwoIsland_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "There is this old lady who lives\n"
 # 36 "data/maps/TwoIsland_PokemonCenter_1F_Frlg/scripts.pory"

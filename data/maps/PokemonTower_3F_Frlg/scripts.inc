@@ -57,7 +57,7 @@ PokemonTower_3F_Text_HopePostBattle::
 # 29 "data/maps/PokemonTower_3F_Frlg/scripts.pory"
 	.string "The ghosts can be identified by\n"
 # 30 "data/maps/PokemonTower_3F_Frlg/scripts.pory"
-	.string "the SILPH SCOPE.$"
+	.string "the Silph Scope.$"
 # 31 "data/maps/PokemonTower_3F_Frlg/scripts.pory"
 
 # 32 "data/maps/PokemonTower_3F_Frlg/scripts.pory"

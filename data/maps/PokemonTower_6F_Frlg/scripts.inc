@@ -169,7 +169,7 @@ PokemonTower_6F_Text_GhostWasCubonesMother::
 # 85 "data/maps/PokemonTower_6F_Frlg/scripts.pory"
 	.string "The ghost was the restless spirit\n"
 # 86 "data/maps/PokemonTower_6F_Frlg/scripts.pory"
-	.string "of CUBONE's mother!$"
+	.string "of Cubone's mother!$"
 # 87 "data/maps/PokemonTower_6F_Frlg/scripts.pory"
 
 # 88 "data/maps/PokemonTower_6F_Frlg/scripts.pory"

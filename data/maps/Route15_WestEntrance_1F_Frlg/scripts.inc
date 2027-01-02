@@ -19,6 +19,6 @@ Route15_WestEntrance_1F_Text_OaksAideCameByHere::
 # 10 "data/maps/Route15_WestEntrance_1F_Frlg/scripts.pory"
 	.string "Are you the kid who's working on\n"
 # 11 "data/maps/Route15_WestEntrance_1F_Frlg/scripts.pory"
-	.string "a POKéDEX?\p"
+	.string "a Pokédex?\p"
 # 12 "data/maps/Route15_WestEntrance_1F_Frlg/scripts.pory"
-	.string "PROF. OAK's AIDE came by here.$"
+	.string "Prof. Oak's Aide came by here.$"

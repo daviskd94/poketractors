@@ -361,4 +361,4 @@ SkyPillar_Top_Movement_CameraPanDown:
 # 181 "data/maps/SkyPillar_Top/scripts.pory"
 SkyPillar_Top_Text_RayquazaFlewOff:
 # 182 "data/maps/SkyPillar_Top/scripts.pory"
-	.string "The awakened RAYQUAZA flew off…$"
+	.string "The awakened Rayquaza flew off…$"

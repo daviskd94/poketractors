@@ -37,4 +37,4 @@ OneIsland_House1_Text_LastTimeMtEmberErupted::
 # 19 "data/maps/OneIsland_House1_Frlg/scripts.pory"
 	.string "Let me think… When was the last\n"
 # 20 "data/maps/OneIsland_House1_Frlg/scripts.pory"
-	.string "time MT. EMBER erupted?$"
+	.string "time Mt. Ember erupted?$"

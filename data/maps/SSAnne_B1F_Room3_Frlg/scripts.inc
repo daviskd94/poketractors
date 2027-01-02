@@ -33,6 +33,6 @@ SSAnne_B1F_Room3_Text_DylanDefeat::
 # 17 "data/maps/SSAnne_B1F_Room3_Frlg/scripts.pory"
 SSAnne_B1F_Room3_Text_DylanPostBattle::
 # 18 "data/maps/SSAnne_B1F_Room3_Frlg/scripts.pory"
-	.string "Sea POKéMON live in deep water.\n"
+	.string "Sea Pokémon live in deep water.\n"
 # 19 "data/maps/SSAnne_B1F_Room3_Frlg/scripts.pory"
-	.string "You'll need a ROD to fish them up!$"
+	.string "You'll need a Rod to fish them up!$"

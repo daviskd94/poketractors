@@ -71,7 +71,7 @@ VermilionCity_House1_EventScript_NoRoomForOldRod::
 # 36 "data/maps/VermilionCity_House1_Frlg/scripts.pory"
 VermilionCity_House1_Text_ImFishingGuruDoYouLikeToFish::
 # 37 "data/maps/VermilionCity_House1_Frlg/scripts.pory"
-	.string "I'm the FISHING GURU!\p"
+	.string "I'm the Fishing Guru!\p"
 # 38 "data/maps/VermilionCity_House1_Frlg/scripts.pory"
 	.string "I simply looove fishing!\n"
 # 39 "data/maps/VermilionCity_House1_Frlg/scripts.pory"
@@ -93,9 +93,9 @@ VermilionCity_House1_Text_TakeThisAndFish::
 # 47 "data/maps/VermilionCity_House1_Frlg/scripts.pory"
 VermilionCity_House1_Text_ReceivedOldRodFromFishingGuru::
 # 48 "data/maps/VermilionCity_House1_Frlg/scripts.pory"
-	.string "{PLAYER} received an OLD ROD from\n"
+	.string "{PLAYER} received an Old Rod from\n"
 # 49 "data/maps/VermilionCity_House1_Frlg/scripts.pory"
-	.string "the FISHING GURU.$"
+	.string "the Fishing Guru.$"
 # 50 "data/maps/VermilionCity_House1_Frlg/scripts.pory"
 
 # 51 "data/maps/VermilionCity_House1_Frlg/scripts.pory"

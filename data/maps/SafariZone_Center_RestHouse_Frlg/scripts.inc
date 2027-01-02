@@ -27,12 +27,12 @@ SafariZone_Center_Text_WhereDidErikGo::
 # 14 "data/maps/SafariZone_Center_RestHouse_Frlg/scripts.pory"
 	.string "SARA: Where did my boyfriend,\n"
 # 15 "data/maps/SafariZone_Center_RestHouse_Frlg/scripts.pory"
-	.string "ERIK, go?$"
+	.string "Erik, go?$"
 # 16 "data/maps/SafariZone_Center_RestHouse_Frlg/scripts.pory"
 
 # 17 "data/maps/SafariZone_Center_RestHouse_Frlg/scripts.pory"
 SafariZone_Center_Text_CatchingMonsAsGifts::
 # 18 "data/maps/SafariZone_Center_RestHouse_Frlg/scripts.pory"
-	.string "I'm catching POKéMON to take home\n"
+	.string "I'm catching Pokémon to take home\n"
 # 19 "data/maps/SafariZone_Center_RestHouse_Frlg/scripts.pory"
 	.string "as gifts.$"

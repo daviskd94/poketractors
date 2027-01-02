@@ -115,7 +115,7 @@ SilphCo_9F_Text_ThankYouSoMuch::
 # 58 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 SilphCo_9F_Text_Grunt1Intro::
 # 59 "data/maps/SilphCo_9F_Frlg/scripts.pory"
-	.string "Your POKéMON seem to adore you,\n"
+	.string "Your Pokémon seem to adore you,\n"
 # 60 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 	.string "kid!$"
 # 61 "data/maps/SilphCo_9F_Frlg/scripts.pory"
@@ -129,7 +129,7 @@ SilphCo_9F_Text_Grunt1Defeat::
 # 65 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 SilphCo_9F_Text_Grunt1PostBattle::
 # 66 "data/maps/SilphCo_9F_Frlg/scripts.pory"
-	.string "If I had started as a TRAINER at\n"
+	.string "If I had started as a Trainer at\n"
 # 67 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 	.string "your age…$"
 # 68 "data/maps/SilphCo_9F_Frlg/scripts.pory"
@@ -137,7 +137,7 @@ SilphCo_9F_Text_Grunt1PostBattle::
 # 69 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 SilphCo_9F_Text_EdIntro::
 # 70 "data/maps/SilphCo_9F_Frlg/scripts.pory"
-	.string "Your POKéMON have weak points!\n"
+	.string "Your Pokémon have weak points!\n"
 # 71 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 	.string "I can nail them!$"
 # 72 "data/maps/SilphCo_9F_Frlg/scripts.pory"
@@ -159,7 +159,7 @@ SilphCo_9F_Text_EdPostBattle::
 # 80 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 SilphCo_9F_Text_Grunt2Intro::
 # 81 "data/maps/SilphCo_9F_Frlg/scripts.pory"
-	.string "I am one of the four ROCKET\n"
+	.string "I am one of the four Rocket\n"
 # 82 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 	.string "BROTHERS!$"
 # 83 "data/maps/SilphCo_9F_Frlg/scripts.pory"
@@ -181,6 +181,6 @@ SilphCo_9F_Text_Grunt2PostBattle::
 # 91 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 SilphCo_9F_Text_FloorSign::
 # 92 "data/maps/SilphCo_9F_Frlg/scripts.pory"
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. HEAD Office\n"
 # 93 "data/maps/SilphCo_9F_Frlg/scripts.pory"
 	.string "9F$"

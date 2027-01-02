@@ -69,18 +69,18 @@ SaffronCity_Mart_Items::
 # 35 "data/maps/SaffronCity_Mart_Frlg/scripts.pory"
 SaffronCity_Mart_Text_MaxRepelMoreEffectiveThanSuper::
 # 36 "data/maps/SaffronCity_Mart_Frlg/scripts.pory"
-	.string "MAX REPEL keeps weaker POKéMON\n"
+	.string "Max Repel keeps weaker Pokémon\n"
 # 37 "data/maps/SaffronCity_Mart_Frlg/scripts.pory"
 	.string "from appearing.\p"
 # 38 "data/maps/SaffronCity_Mart_Frlg/scripts.pory"
-	.string "MAX REPEL stays effective longer\n"
+	.string "Max Repel stays effective longer\n"
 # 39 "data/maps/SaffronCity_Mart_Frlg/scripts.pory"
-	.string "than SUPER REPEL.$"
+	.string "than Super Repel.$"
 # 40 "data/maps/SaffronCity_Mart_Frlg/scripts.pory"
 
 # 41 "data/maps/SaffronCity_Mart_Frlg/scripts.pory"
 SaffronCity_Mart_Text_ReviveIsCostly::
 # 42 "data/maps/SaffronCity_Mart_Frlg/scripts.pory"
-	.string "REVIVE is costly, but it revives\n"
+	.string "Revive is costly, but it revives\n"
 # 43 "data/maps/SaffronCity_Mart_Frlg/scripts.pory"
-	.string "fainted POKéMON!$"
+	.string "fainted Pokémon!$"

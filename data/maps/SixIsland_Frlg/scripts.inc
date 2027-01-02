@@ -43,7 +43,7 @@ SixIsland_EventScript_IslandSign::
 # 22 "data/maps/SixIsland_Frlg/scripts.pory"
 SixIsland_Text_IslandSign::
 # 23 "data/maps/SixIsland_Frlg/scripts.pory"
-	.string "SIX ISLAND\n"
+	.string "Six Island\n"
 # 24 "data/maps/SixIsland_Frlg/scripts.pory"
 	.string "Fortune Island of Aged Wisdom$"
 # 25 "data/maps/SixIsland_Frlg/scripts.pory"
@@ -53,11 +53,11 @@ SixIsland_Text_ThatWayToWaterPathRuinValley::
 # 27 "data/maps/SixIsland_Frlg/scripts.pory"
 	.string "Keep going this way and you'll get\n"
 # 28 "data/maps/SixIsland_Frlg/scripts.pory"
-	.string "to the WATER PATH.\p"
+	.string "to the Water Path.\p"
 # 29 "data/maps/SixIsland_Frlg/scripts.pory"
 	.string "Stay on that and you'll get to\n"
 # 30 "data/maps/SixIsland_Frlg/scripts.pory"
-	.string "the RUIN VALLEY.$"
+	.string "the Ruin Valley.$"
 # 31 "data/maps/SixIsland_Frlg/scripts.pory"
 
 # 32 "data/maps/SixIsland_Frlg/scripts.pory"

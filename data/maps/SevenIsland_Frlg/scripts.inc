@@ -53,7 +53,7 @@ Text_SwordsDanceTeach::
 # 27 "data/maps/SevenIsland_Frlg/scripts.pory"
 	.string "How would you like to learn a move\n"
 # 28 "data/maps/SevenIsland_Frlg/scripts.pory"
-	.string "like that? It's SWORDS DANCE.$"
+	.string "like that? It's Swords Dance.$"
 # 29 "data/maps/SevenIsland_Frlg/scripts.pory"
 
 # 30 "data/maps/SevenIsland_Frlg/scripts.pory"
@@ -65,7 +65,7 @@ Text_SwordsDanceDeclined::
 # 33 "data/maps/SevenIsland_Frlg/scripts.pory"
 Text_SwordsDanceWhichMon::
 # 34 "data/maps/SevenIsland_Frlg/scripts.pory"
-	.string "All right, pick which POKéMON\n"
+	.string "All right, pick which Pokémon\n"
 # 35 "data/maps/SevenIsland_Frlg/scripts.pory"
 	.string "I should teach it to.$"
 # 36 "data/maps/SevenIsland_Frlg/scripts.pory"
@@ -81,7 +81,7 @@ Text_SwordsDanceTaught::
 # 41 "data/maps/SevenIsland_Frlg/scripts.pory"
 SevenIsland_Text_IslandSign::
 # 42 "data/maps/SevenIsland_Frlg/scripts.pory"
-	.string "SEVEN ISLAND\n"
+	.string "Seven Island\n"
 # 43 "data/maps/SevenIsland_Frlg/scripts.pory"
 	.string "Quest Island of Infinity$"
 # 44 "data/maps/SevenIsland_Frlg/scripts.pory"
@@ -89,9 +89,9 @@ SevenIsland_Text_IslandSign::
 # 45 "data/maps/SevenIsland_Frlg/scripts.pory"
 SevenIsland_Text_IslandsMadeInSevenDays::
 # 46 "data/maps/SevenIsland_Frlg/scripts.pory"
-	.string "These islands are called the SEVII\n"
+	.string "These islands are called the Sevii\n"
 # 47 "data/maps/SevenIsland_Frlg/scripts.pory"
-	.string "ISLANDS because there are seven.\p"
+	.string "Islands because there are seven.\p"
 # 48 "data/maps/SevenIsland_Frlg/scripts.pory"
 	.string "…Or at least that's what the young\n"
 # 49 "data/maps/SevenIsland_Frlg/scripts.pory"

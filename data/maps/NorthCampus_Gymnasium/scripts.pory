@@ -25,14 +25,6 @@ mapscripts NorthCampus_Gymnasium_MapScripts {
 }
 
 script NorthCampus_Gymnasium_Enter {
-    keepobjectloaded(LOCALID_GYMNASIUM_COACH_CEDAR)
-    keepobjectloaded(LOCALID_GYMNASIUM_TRACIE)
-    keepobjectloaded(LOCALID_GYMNASIUM_ACE_TRAINER_F)
-    keepobjectloaded(LOCALID_GYMNASIUM_BREEDER_F)
-    keepobjectloaded(LOCALID_GYMNASIUM_COLTON)
-    keepobjectloaded(LOCALID_GYMNASIUM_BLACK_BELT)
-    keepobjectloaded(LOCALID_GYMNASIUM_TRACIE_2)
-    keepobjectloaded(LOCALID_GYMNASIUM_ROTCART)
     applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_up*4, walk_right))
     waitmovementall
     applymovement(LOCALID_GYMNASIUM_TRACIE, moves(face_left))
@@ -45,9 +37,7 @@ script NorthCampus_Gymnasium_Enter {
     closemessage
     specialvar(VAR_RESULT, SpawnCameraObject)
     setobjectxy(LOCALID_CAMERA, 20, 16)
-    if (var(VAR_RESULT) == TRUE) {
-        applymovement(LOCALID_CAMERA, moves(walk_left, walk_up*2))
-    }
+    applymovement(LOCALID_CAMERA, moves(walk_left, walk_up*2))
     applymovement(LOCALID_GYMNASIUM_COACH_CEDAR, moves(walk_down*4))
     waitmovementall
     delay(10)
@@ -62,6 +52,14 @@ script NorthCampus_Gymnasium_Enter {
     applymovement(LOCALID_GYMNASIUM_BLACK_BELT, moves(face_up))
     waitmovementall
     lockall
+    keepobjectloaded(LOCALID_GYMNASIUM_COACH_CEDAR)
+    keepobjectloaded(LOCALID_GYMNASIUM_TRACIE)
+    keepobjectloaded(LOCALID_GYMNASIUM_ACE_TRAINER_F)
+    keepobjectloaded(LOCALID_GYMNASIUM_BREEDER_F)
+    keepobjectloaded(LOCALID_GYMNASIUM_COLTON)
+    keepobjectloaded(LOCALID_GYMNASIUM_BLACK_BELT)
+    keepobjectloaded(LOCALID_GYMNASIUM_TRACIE_2)
+    keepobjectloaded(LOCALID_GYMNASIUM_ROTCART)
     setspeaker(SP_NAME_CEDAR)
     msgbox(format("Welcome back, seniors!\nI hope you're all ready for today's review.\pAs you all know, battling is a crucial\npart of being a Pokémon Trainer.\pWhether you end up doing research, athletics, engineering, or competitive battling, you've gotta remember the basics."))
     closemessage
@@ -126,13 +124,11 @@ script NorthCampus_Gymnasium_Enter {
     {
         setspeaker(SP_NAME_ROTCART)
         msgbox(format("Won't matter, his ass is mine."))
-        closemessage
     }
     else
     {
         setspeaker(SP_NAME_ROTCART)
         msgbox(format("Won't matter, her ass is mine."))
-        closemessage
     }
     setspeaker(SP_NAME_CEDAR)
     msgbox(format("Very well.\p{PLAYER}, Rotcart,\ntake your positions."))
@@ -144,7 +140,7 @@ script NorthCampus_Gymnasium_Enter {
     applymovement(LOCALID_GYMNASIUM_ROTCART, moves(face_right))
     applymovement(OBJ_EVENT_ID_PLAYER, moves(face_left))
     waitmovementall
-    delay(40)
+    delay(10)
     setspeaker(SP_NAME_ROTCART)
     msgbox(format("Just because this is a practice match, don't expect me to go easy on the weak.\pFollow me."))
     closemessage

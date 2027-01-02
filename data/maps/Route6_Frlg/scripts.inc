@@ -79,7 +79,7 @@ Route6_Text_KeigoPostBattle::
 # 40 "data/maps/Route6_Frlg/scripts.pory"
 	.string "I like bugs, so I'm going back to\n"
 # 41 "data/maps/Route6_Frlg/scripts.pory"
-	.string "VIRIDIAN FOREST.$"
+	.string "Viridian Forest.$"
 # 42 "data/maps/Route6_Frlg/scripts.pory"
 
 # 43 "data/maps/Route6_Frlg/scripts.pory"
@@ -101,7 +101,7 @@ Route6_Text_JeffDefeat::
 # 51 "data/maps/Route6_Frlg/scripts.pory"
 Route6_Text_JeffPostBattle::
 # 52 "data/maps/Route6_Frlg/scripts.pory"
-	.string "I should bring more POKéMON with\n"
+	.string "I should bring more Pokémon with\n"
 # 53 "data/maps/Route6_Frlg/scripts.pory"
 	.string "me. I'll feel safer that way.$"
 # 54 "data/maps/Route6_Frlg/scripts.pory"
@@ -145,7 +145,7 @@ Route6_Text_ElijahDefeat::
 # 73 "data/maps/Route6_Frlg/scripts.pory"
 Route6_Text_ElijahPostBattle::
 # 74 "data/maps/Route6_Frlg/scripts.pory"
-	.string "Are my POKéMON weak?\n"
+	.string "Are my Pokémon weak?\n"
 # 75 "data/maps/Route6_Frlg/scripts.pory"
 	.string "Or, am I just bad?\l"
 # 76 "data/maps/Route6_Frlg/scripts.pory"
@@ -155,6 +155,6 @@ Route6_Text_ElijahPostBattle::
 # 78 "data/maps/Route6_Frlg/scripts.pory"
 Route6_Text_UndergroundPathSign::
 # 79 "data/maps/Route6_Frlg/scripts.pory"
-	.string "UNDERGROUND PATH\n"
+	.string "Underground Path\n"
 # 80 "data/maps/Route6_Frlg/scripts.pory"
-	.string "CERULEAN CITY - VERMILION CITY$"
+	.string "Cerulean City - Vermilion City$"

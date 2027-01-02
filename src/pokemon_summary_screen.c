@@ -757,7 +757,7 @@ static const TaskFunc sTextPrinterTasks[] =
     [PSS_PAGE_CONTEST_MOVES] = Task_PrintContestMoves
 };
 
-static const u8 sText_Relearn[] = _("{START_BUTTON} RELEARN"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
+static const u8 sText_Relearn[] = _("{START_BUTTON} Relearn"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
 
 static const u8 sMemoNatureTextColor[] = _("{COLOR LIGHT_RED}{SHADOW GREEN}");
 static const u8 sMemoMiscTextColor[] = _("{COLOR WHITE}{SHADOW DARK_GRAY}"); // This is also affected by palettes, apparently
@@ -982,6 +982,34 @@ const struct CompressedSpriteSheet gSpriteSheet_MoveTypes =
     .size = (NUMBER_OF_MON_TYPES + CONTEST_CATEGORIES_COUNT) * 0x100,
     .tag = TAG_MOVE_TYPES
 };
+// Shared by the SwSh summary, HGSS Pokédex and Battle Status. Keep the
+// original expansion sheet/palette available to other menus.
+#if SWSH_SUMMARY_SCREEN == TRUE && SWSH_SUMMARY_SWSH_TYPE_ICONS == TRUE
+static const u32 sSwshMoveTypes_Gfx[] = INCGFX_U32("graphics/summary_screen/swsh/move_types.png", ".4bpp.smol");
+#if SWSH_SUMMARY_SWSH_TYPE_ICONS_SV_PAL == TRUE
+static const u16 sSwshMoveTypes_Pal[] = INCGFX_U16("graphics/summary_screen/swsh/tera_types.png", ".gbapal");
+#else
+static const u16 sSwshMoveTypes_Pal[] = INCGFX_U16("graphics/summary_screen/swsh/move_types.png", ".gbapal");
+#endif
+#endif
+
+const struct CompressedSpriteSheet gSpriteSheet_SummaryStyleMoveTypes =
+{
+#if SWSH_SUMMARY_SCREEN == TRUE && SWSH_SUMMARY_SWSH_TYPE_ICONS == TRUE
+    .data = sSwshMoveTypes_Gfx,
+#else
+    .data = gMoveTypes_Gfx,
+#endif
+    .size = (NUMBER_OF_MON_TYPES + CONTEST_CATEGORIES_COUNT) * 0x100,
+    .tag = TAG_MOVE_TYPES,
+};
+
+#if SWSH_SUMMARY_SCREEN == TRUE && SWSH_SUMMARY_SWSH_TYPE_ICONS == TRUE
+const u16 *const gSummaryStyleMoveTypesPalette = sSwshMoveTypes_Pal;
+#else
+const u16 *const gSummaryStyleMoveTypesPalette = gMoveTypes_Pal;
+#endif
+
 const struct SpriteTemplate gSpriteTemplate_MoveTypes =
 {
     .tileTag = TAG_MOVE_TYPES,
@@ -3865,7 +3893,7 @@ static void PrintHeldItemName(void)
     }
     else if (sMonSummaryScreen->summary.item == ITEM_NONE)
     {
-        StringCopy(gStringVar1, COMPOUND_STRING("NONE"));
+        StringCopy(gStringVar1, COMPOUND_STRING("None"));
 
         if (!BXPY_SummaryScreen_ShouldShowFullItem(sMonSummaryScreen->mode))
             StringCopy(gStringVar1, BXPY_ReturnItemText(ITEM_NONE));
@@ -4928,8 +4956,8 @@ static inline void ShowUtilityPrompt(s16 mode)
     const u8* promptText = NULL;
     const u8* gText_SkillPageIvs = COMPOUND_STRING("IVs");
     const u8* gText_SkillPageEvs = COMPOUND_STRING("EVs");
-    const u8* gText_SkillPageStats = COMPOUND_STRING("STATS");
-    const u8* gText_Rename = COMPOUND_STRING("RENAME");
+    const u8* gText_SkillPageStats = COMPOUND_STRING("Stats");
+    const u8* gText_Rename = COMPOUND_STRING("Rename");
 
     if (sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
     {

@@ -179,13 +179,13 @@ MtMoon_1F_Text_JovanIntro::
 # 90 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 MtMoon_1F_Text_JovanDefeat::
 # 91 "data/maps/MtMoon_1F_Frlg/scripts.pory"
-	.string "My POKéMON won't do!$"
+	.string "My Pokémon won't do!$"
 # 92 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 
 # 93 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 MtMoon_1F_Text_JovanPostBattle::
 # 94 "data/maps/MtMoon_1F_Frlg/scripts.pory"
-	.string "I have to find stronger POKéMON.\n"
+	.string "I have to find stronger Pokémon.\n"
 # 95 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 	.string "Where might they be?$"
 # 96 "data/maps/MtMoon_1F_Frlg/scripts.pory"
@@ -233,7 +233,7 @@ MtMoon_1F_Text_KentPostBattle::
 # 117 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 	.string "I saw them!\n"
 # 118 "data/maps/MtMoon_1F_Frlg/scripts.pory"
-	.string "I'm sure they're from TEAM ROCKET!$"
+	.string "I'm sure they're from Team Rocket!$"
 # 119 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 
 # 120 "data/maps/MtMoon_1F_Frlg/scripts.pory"
@@ -241,7 +241,7 @@ MtMoon_1F_Text_RobbyIntro::
 # 121 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 	.string "You need to go through this cave\n"
 # 122 "data/maps/MtMoon_1F_Frlg/scripts.pory"
-	.string "to get to CERULEAN CITY.$"
+	.string "to get to Cerulean City.$"
 # 123 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 
 # 124 "data/maps/MtMoon_1F_Frlg/scripts.pory"
@@ -253,7 +253,7 @@ MtMoon_1F_Text_RobbyDefeat::
 # 127 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 MtMoon_1F_Text_RobbyPostBattle::
 # 128 "data/maps/MtMoon_1F_Frlg/scripts.pory"
-	.string "ZUBAT is tough!\n"
+	.string "Zubat is tough!\n"
 # 129 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 	.string "But if you can catch one, you'll\l"
 # 130 "data/maps/MtMoon_1F_Frlg/scripts.pory"
@@ -265,7 +265,7 @@ MtMoon_1F_Text_ZubatIsABloodsucker::
 # 133 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 	.string "Beware!\n"
 # 134 "data/maps/MtMoon_1F_Frlg/scripts.pory"
-	.string "ZUBAT is a bloodsucker!$"
+	.string "Zubat is a bloodsucker!$"
 # 135 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 
 # 136 "data/maps/MtMoon_1F_Frlg/scripts.pory"
@@ -273,8 +273,8 @@ MtMoon_1F_Text_BrockHelpsExcavateFossils::
 # 137 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 	.string "Hi, I'm excavating for fossils here\n"
 # 138 "data/maps/MtMoon_1F_Frlg/scripts.pory"
-	.string "under MT. MOON.\p"
+	.string "under Mt. Moon.\p"
 # 139 "data/maps/MtMoon_1F_Frlg/scripts.pory"
-	.string "Sometimes, BROCK of PEWTER GYM\n"
+	.string "Sometimes, Brock of Pewter Gym\n"
 # 140 "data/maps/MtMoon_1F_Frlg/scripts.pory"
 	.string "lends me a hand.$"

@@ -697,7 +697,7 @@ BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
 # 349 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Hello, this is the EXCHANGE SERVICE\n"
 # 350 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "CORNER.\p"
+	.string "Corner.\p"
 # 351 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "We exchange the Battle Points you\n"
 # 352 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -779,9 +779,9 @@ BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
 # 390 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Cute cushions!\l"
 # 391 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Big plush DOLLS!\l"
+	.string "Big plush Dolls!\l"
 # 392 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Little plush DOLLS!\l"
+	.string "Little plush Dolls!\l"
 # 393 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "I wish I had them all!$"
 # 394 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -801,7 +801,7 @@ BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
 # 401 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "If I can get hold of the items here,\n"
 # 402 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "my POKéMON will get tougher.\p"
+	.string "my Pokémon will get tougher.\p"
 # 403 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "You bet they will!\n"
 # 404 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -821,7 +821,7 @@ BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
 # 411 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "If you want it, go get one yourself!\n"
 # 412 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Isn't that right, SMOOCHUM?$"
+	.string "Isn't that right, Smoochum?$"
 # 413 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 414 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -831,7 +831,7 @@ BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
 # 416 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "If you stretch your record at any of\n"
 # 417 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "the BATTLE facilities, they start\l"
+	.string "the Battle facilities, they start\l"
 # 418 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "giving you more and more Battle Points.$"
 # 419 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -839,13 +839,13 @@ BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
 # 420 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc::
 # 421 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A large poster with a SMOOCHUM print.$"
+	.string "A large poster with a Smoochum print.$"
 # 422 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 423 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
 # 424 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A SMOOCHUM cushion.\n"
+	.string "A Smoochum cushion.\n"
 # 425 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 426 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -853,7 +853,7 @@ BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
 # 427 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
 # 428 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A SMOOCHUM DOLL.\n"
+	.string "A Smoochum Doll.\n"
 # 429 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 430 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -861,7 +861,7 @@ BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
 # 431 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
 # 432 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A TOGEPI DOLL.\n"
+	.string "A Togepi Doll.\n"
 # 433 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 434 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -869,7 +869,7 @@ BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
 # 435 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
 # 436 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A MEOWTH DOLL.\n"
+	.string "A Meowth Doll.\n"
 # 437 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 438 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -877,7 +877,7 @@ BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
 # 439 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
 # 440 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A CLEFAIRY DOLL.\n"
+	.string "A Clefairy Doll.\n"
 # 441 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 442 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -885,7 +885,7 @@ BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
 # 443 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
 # 444 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A DITTO DOLL.\n"
+	.string "A Ditto Doll.\n"
 # 445 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 446 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -893,7 +893,7 @@ BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
 # 447 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
 # 448 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A CYNDAQUIL DOLL.\n"
+	.string "A Cyndaquil Doll.\n"
 # 449 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 450 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -901,7 +901,7 @@ BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
 # 451 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
 # 452 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A CHIKORITA DOLL.\n"
+	.string "A Chikorita Doll.\n"
 # 453 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 454 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -909,7 +909,7 @@ BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
 # 455 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
 # 456 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A TOTODILE DOLL.\n"
+	.string "A Totodile Doll.\n"
 # 457 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 458 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -917,7 +917,7 @@ BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
 # 459 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
 # 460 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A large DOLL.\n"
+	.string "A large Doll.\n"
 # 461 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Place it on a mat or a desk.$"
 # 462 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -925,47 +925,47 @@ BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
 # 463 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
 # 464 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat ATTACK of one\n"
+	.string "Raises the stat Attack of one\n"
 # 465 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 466 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 467 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
 # 468 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat SP. ATK of one\n"
+	.string "Raises the stat Sp. Atk of one\n"
 # 469 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 470 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 471 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
 # 472 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat DEFENSE of one\n"
+	.string "Raises the stat Defense of one\n"
 # 473 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 474 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 475 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
 # 476 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat SP. DEF of one\n"
+	.string "Raises the stat Sp. Def of one\n"
 # 477 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 478 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 479 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
 # 480 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat SPEED of one\n"
+	.string "Raises the stat Speed of one\n"
 # 481 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+	.string "Pokémon.$"
 # 482 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 483 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
 # 484 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the HP of one POKéMON.$"
+	.string "Raises the HP of one Pokémon.$"
 # 485 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 486 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
@@ -995,7 +995,7 @@ BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
 # 498 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
 # 499 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that snaps POKéMON out\n"
+	.string "A hold item that snaps Pokémon out\n"
 # 500 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "of infatuation.$"
 # 501 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"

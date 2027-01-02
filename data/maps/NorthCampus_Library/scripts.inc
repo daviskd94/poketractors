@@ -233,163 +233,175 @@ NorthCampus_Library_ProfessorHanzneestoz::
 	faceplayer
 # 140 "data/maps/NorthCampus_Library/scripts.pory"
 	setspeaker SP_NAME_HANZNEESTOZ
-# 141 "data/maps/NorthCampus_Library/scripts.pory"
-	goto_if_set FLAG_POST_PROFESSOR_HANZNEESTOZ, NorthCampus_Library_ProfessorHanzneestoz_2
-# 141 "data/maps/NorthCampus_Library/scripts.pory"
+# 142 "data/maps/NorthCampus_Library/scripts.pory"
+	goto_if_set FLAG_FIELDSTONE_CAVERN_ENTER, NorthCampus_Library_ProfessorHanzneestoz_2
+NorthCampus_Library_ProfessorHanzneestoz_1:
+# 146 "data/maps/NorthCampus_Library/scripts.pory"
+	goto_if_set FLAG_POST_PROFESSOR_HANZNEESTOZ, NorthCampus_Library_ProfessorHanzneestoz_5
+# 146 "data/maps/NorthCampus_Library/scripts.pory"
 	compare VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_CAVERN_REVIEW
-	goto_if_gt NorthCampus_Library_ProfessorHanzneestoz_2
-# 152 "data/maps/NorthCampus_Library/scripts.pory"
+	goto_if_gt NorthCampus_Library_ProfessorHanzneestoz_5
+# 157 "data/maps/NorthCampus_Library/scripts.pory"
 	checkitem ITEM_ESCAPE_ROPE
-# 153 "data/maps/NorthCampus_Library/scripts.pory"
+# 158 "data/maps/NorthCampus_Library/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_10
-NorthCampus_Library_ProfessorHanzneestoz_9:
-# 180 "data/maps/NorthCampus_Library/scripts.pory"
-	goto_if_set FLAG_FIELDSTONE_CAVERN_ENTER, NorthCampus_Library_ProfessorHanzneestoz_7
-# 192 "data/maps/NorthCampus_Library/scripts.pory"
-	setspeaker SP_NAME_HANZNEESTOZ
-# 193 "data/maps/NorthCampus_Library/scripts.pory"
-	checkplayergender
-# 194 "data/maps/NorthCampus_Library/scripts.pory"
-	compare VAR_RESULT, MALE
-	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_26
+	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_13
+NorthCampus_Library_ProfessorHanzneestoz_12:
+# 185 "data/maps/NorthCampus_Library/scripts.pory"
+	goto_if_set FLAG_FIELDSTONE_CAVERN_ENTER, NorthCampus_Library_ProfessorHanzneestoz_10
 # 197 "data/maps/NorthCampus_Library/scripts.pory"
-	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_10
-NorthCampus_Library_ProfessorHanzneestoz_25:
+	setspeaker SP_NAME_HANZNEESTOZ
+# 198 "data/maps/NorthCampus_Library/scripts.pory"
+	checkplayergender
 # 199 "data/maps/NorthCampus_Library/scripts.pory"
-	closemessage
-# 200 "data/maps/NorthCampus_Library/scripts.pory"
-	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW
-# 201 "data/maps/NorthCampus_Library/scripts.pory"
-	playse SE_DEX_SEARCH
+	compare VAR_RESULT, MALE
+	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_29
 # 202 "data/maps/NorthCampus_Library/scripts.pory"
-	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_11
-# 203 "data/maps/NorthCampus_Library/scripts.pory"
-	waitse
+	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_10
+NorthCampus_Library_ProfessorHanzneestoz_28:
 # 204 "data/maps/NorthCampus_Library/scripts.pory"
-	openquestmenu_active
-# 205 "data/maps/NorthCampus_Library/scripts.pory"
-	setflag FLAG_FIELDSTONE_CAVERN_ENTER
+	closemessage
 # 206 "data/maps/NorthCampus_Library/scripts.pory"
-	release
+	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW
 # 207 "data/maps/NorthCampus_Library/scripts.pory"
+	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_LIBRARY
+# 208 "data/maps/NorthCampus_Library/scripts.pory"
+	setflag FLAG_FIELDSTONE_CAVERN_ENTER
+# 209 "data/maps/NorthCampus_Library/scripts.pory"
+	playse SE_DEX_SEARCH
+# 210 "data/maps/NorthCampus_Library/scripts.pory"
+	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_11
+# 211 "data/maps/NorthCampus_Library/scripts.pory"
+	waitse
+# 212 "data/maps/NorthCampus_Library/scripts.pory"
+	openquestmenu_active
+# 213 "data/maps/NorthCampus_Library/scripts.pory"
+	release
+# 214 "data/maps/NorthCampus_Library/scripts.pory"
 	closemessage
 	return
 
 NorthCampus_Library_ProfessorHanzneestoz_2:
-# 142 "data/maps/NorthCampus_Library/scripts.pory"
-	checkplayergender
 # 143 "data/maps/NorthCampus_Library/scripts.pory"
-	compare VAR_RESULT, MALE
-	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_14
-# 146 "data/maps/NorthCampus_Library/scripts.pory"
-	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_1
-NorthCampus_Library_ProfessorHanzneestoz_13:
+	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_READY_SET_THROW
+# 144 "data/maps/NorthCampus_Library/scripts.pory"
+	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_LIBRARY
+	goto NorthCampus_Library_ProfessorHanzneestoz_1
+
+NorthCampus_Library_ProfessorHanzneestoz_5:
+# 147 "data/maps/NorthCampus_Library/scripts.pory"
+	checkplayergender
 # 148 "data/maps/NorthCampus_Library/scripts.pory"
+	compare VAR_RESULT, MALE
+	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_17
+# 151 "data/maps/NorthCampus_Library/scripts.pory"
+	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_1
+NorthCampus_Library_ProfessorHanzneestoz_16:
+# 153 "data/maps/NorthCampus_Library/scripts.pory"
 	closemessage
-# 149 "data/maps/NorthCampus_Library/scripts.pory"
-	release
-	end
-
-NorthCampus_Library_ProfessorHanzneestoz_6:
 # 154 "data/maps/NorthCampus_Library/scripts.pory"
-	checkplayergender
-# 155 "data/maps/NorthCampus_Library/scripts.pory"
-	compare VAR_RESULT, MALE
-	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_18
-# 158 "data/maps/NorthCampus_Library/scripts.pory"
-	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_3
-NorthCampus_Library_ProfessorHanzneestoz_17:
-# 160 "data/maps/NorthCampus_Library/scripts.pory"
-	closemessage
-# 161 "data/maps/NorthCampus_Library/scripts.pory"
-	call NorthCampus_Library_Intercom
-# 162 "data/maps/NorthCampus_Library/scripts.pory"
-	setspeaker SP_NAME_HANZNEESTOZ
-# 163 "data/maps/NorthCampus_Library/scripts.pory"
-	checkplayergender
-# 164 "data/maps/NorthCampus_Library/scripts.pory"
-	compare VAR_RESULT, MALE
-	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_30
-# 167 "data/maps/NorthCampus_Library/scripts.pory"
-	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_5
-NorthCampus_Library_ProfessorHanzneestoz_29:
-# 169 "data/maps/NorthCampus_Library/scripts.pory"
-	closemessage
-# 170 "data/maps/NorthCampus_Library/scripts.pory"
-	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_SUBTERRANEAN_HUNT
-# 171 "data/maps/NorthCampus_Library/scripts.pory"
-	playse SE_DEX_SEARCH
-# 172 "data/maps/NorthCampus_Library/scripts.pory"
-	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_6
-# 173 "data/maps/NorthCampus_Library/scripts.pory"
-	waitse
-# 174 "data/maps/NorthCampus_Library/scripts.pory"
-	openquestmenu_active
-# 175 "data/maps/NorthCampus_Library/scripts.pory"
-	setflag FLAG_POST_PROFESSOR_HANZNEESTOZ
-# 176 "data/maps/NorthCampus_Library/scripts.pory"
-	setvar VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL
-# 177 "data/maps/NorthCampus_Library/scripts.pory"
 	release
 	end
 
-NorthCampus_Library_ProfessorHanzneestoz_7:
-# 181 "data/maps/NorthCampus_Library/scripts.pory"
+NorthCampus_Library_ProfessorHanzneestoz_9:
+# 159 "data/maps/NorthCampus_Library/scripts.pory"
 	checkplayergender
-# 182 "data/maps/NorthCampus_Library/scripts.pory"
+# 160 "data/maps/NorthCampus_Library/scripts.pory"
 	compare VAR_RESULT, MALE
-	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_22
-# 185 "data/maps/NorthCampus_Library/scripts.pory"
-	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_8
-NorthCampus_Library_ProfessorHanzneestoz_21:
-# 187 "data/maps/NorthCampus_Library/scripts.pory"
+	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_21
+# 163 "data/maps/NorthCampus_Library/scripts.pory"
+	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_3
+NorthCampus_Library_ProfessorHanzneestoz_20:
+# 165 "data/maps/NorthCampus_Library/scripts.pory"
 	closemessage
-# 188 "data/maps/NorthCampus_Library/scripts.pory"
+# 166 "data/maps/NorthCampus_Library/scripts.pory"
+	call NorthCampus_Library_Intercom
+# 167 "data/maps/NorthCampus_Library/scripts.pory"
+	setspeaker SP_NAME_HANZNEESTOZ
+# 168 "data/maps/NorthCampus_Library/scripts.pory"
+	checkplayergender
+# 169 "data/maps/NorthCampus_Library/scripts.pory"
+	compare VAR_RESULT, MALE
+	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_33
+# 172 "data/maps/NorthCampus_Library/scripts.pory"
+	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_5
+NorthCampus_Library_ProfessorHanzneestoz_32:
+# 174 "data/maps/NorthCampus_Library/scripts.pory"
+	closemessage
+# 175 "data/maps/NorthCampus_Library/scripts.pory"
+	subquestmenu QUEST_MENU_COMPLETE_QUEST, QUEST_ORIENTATION, ORIENTATION_SUB_SUBTERRANEAN_HUNT
+# 176 "data/maps/NorthCampus_Library/scripts.pory"
+	playse SE_DEX_SEARCH
+# 177 "data/maps/NorthCampus_Library/scripts.pory"
+	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_6
+# 178 "data/maps/NorthCampus_Library/scripts.pory"
+	waitse
+# 179 "data/maps/NorthCampus_Library/scripts.pory"
+	openquestmenu_active
+# 180 "data/maps/NorthCampus_Library/scripts.pory"
+	setflag FLAG_POST_PROFESSOR_HANZNEESTOZ
+# 181 "data/maps/NorthCampus_Library/scripts.pory"
+	setvar VAR_NORTH_CAMPUS_STATE, NORTH_CAMPUS_STATE_RETURN_TO_LECTURE_HALL
+# 182 "data/maps/NorthCampus_Library/scripts.pory"
 	release
 	end
 
 NorthCampus_Library_ProfessorHanzneestoz_10:
-# 153 "data/maps/NorthCampus_Library/scripts.pory"
-	goto_if_set FLAG_FIELDSTONE_CAVERN_ENTER, NorthCampus_Library_ProfessorHanzneestoz_6
-	goto NorthCampus_Library_ProfessorHanzneestoz_9
+# 186 "data/maps/NorthCampus_Library/scripts.pory"
+	checkplayergender
+# 187 "data/maps/NorthCampus_Library/scripts.pory"
+	compare VAR_RESULT, MALE
+	goto_if_eq NorthCampus_Library_ProfessorHanzneestoz_25
+# 190 "data/maps/NorthCampus_Library/scripts.pory"
+	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_8
+NorthCampus_Library_ProfessorHanzneestoz_24:
+# 192 "data/maps/NorthCampus_Library/scripts.pory"
+	closemessage
+# 193 "data/maps/NorthCampus_Library/scripts.pory"
+	release
+	end
 
-NorthCampus_Library_ProfessorHanzneestoz_14:
-# 144 "data/maps/NorthCampus_Library/scripts.pory"
+NorthCampus_Library_ProfessorHanzneestoz_13:
+# 158 "data/maps/NorthCampus_Library/scripts.pory"
+	goto_if_set FLAG_FIELDSTONE_CAVERN_ENTER, NorthCampus_Library_ProfessorHanzneestoz_9
+	goto NorthCampus_Library_ProfessorHanzneestoz_12
+
+NorthCampus_Library_ProfessorHanzneestoz_17:
+# 149 "data/maps/NorthCampus_Library/scripts.pory"
 	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_0
-	goto NorthCampus_Library_ProfessorHanzneestoz_13
+	goto NorthCampus_Library_ProfessorHanzneestoz_16
 
-NorthCampus_Library_ProfessorHanzneestoz_18:
-# 156 "data/maps/NorthCampus_Library/scripts.pory"
+NorthCampus_Library_ProfessorHanzneestoz_21:
+# 161 "data/maps/NorthCampus_Library/scripts.pory"
 	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_2
-	goto NorthCampus_Library_ProfessorHanzneestoz_17
+	goto NorthCampus_Library_ProfessorHanzneestoz_20
 
-NorthCampus_Library_ProfessorHanzneestoz_22:
-# 183 "data/maps/NorthCampus_Library/scripts.pory"
+NorthCampus_Library_ProfessorHanzneestoz_25:
+# 188 "data/maps/NorthCampus_Library/scripts.pory"
 	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_7
-	goto NorthCampus_Library_ProfessorHanzneestoz_21
+	goto NorthCampus_Library_ProfessorHanzneestoz_24
 
-NorthCampus_Library_ProfessorHanzneestoz_26:
-# 195 "data/maps/NorthCampus_Library/scripts.pory"
+NorthCampus_Library_ProfessorHanzneestoz_29:
+# 200 "data/maps/NorthCampus_Library/scripts.pory"
 	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_9
-	goto NorthCampus_Library_ProfessorHanzneestoz_25
+	goto NorthCampus_Library_ProfessorHanzneestoz_28
 
-NorthCampus_Library_ProfessorHanzneestoz_30:
-# 165 "data/maps/NorthCampus_Library/scripts.pory"
+NorthCampus_Library_ProfessorHanzneestoz_33:
+# 170 "data/maps/NorthCampus_Library/scripts.pory"
 	msgbox NorthCampus_Library_ProfessorHanzneestoz_Text_4
-	goto NorthCampus_Library_ProfessorHanzneestoz_29
+	goto NorthCampus_Library_ProfessorHanzneestoz_32
 
 
 NorthCampus_Library_Intercom::
-# 212 "data/maps/NorthCampus_Library/scripts.pory"
+# 219 "data/maps/NorthCampus_Library/scripts.pory"
 	playse SE_DING_DONG
-# 213 "data/maps/NorthCampus_Library/scripts.pory"
+# 220 "data/maps/NorthCampus_Library/scripts.pory"
 	waitse
-# 214 "data/maps/NorthCampus_Library/scripts.pory"
+# 221 "data/maps/NorthCampus_Library/scripts.pory"
 	setspeaker SP_NAME_INTERCOM
-# 215 "data/maps/NorthCampus_Library/scripts.pory"
+# 222 "data/maps/NorthCampus_Library/scripts.pory"
 	msgbox NorthCampus_Library_Intercom_Text_0
-# 216 "data/maps/NorthCampus_Library/scripts.pory"
+# 223 "data/maps/NorthCampus_Library/scripts.pory"
 	closemessage
 	return
 
@@ -533,7 +545,7 @@ NorthCampus_Library_NPC5_Text_0:
 	.string "school named after them!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_0:
-# 144 "data/maps/NorthCampus_Library/scripts.pory"
+# 149 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Ah, Herr {PLAYER}!\p"
 	.string "I trust your explorations are going\n"
 	.string "vell, ja?\p"
@@ -542,7 +554,7 @@ NorthCampus_Library_ProfessorHanzneestoz_Text_0:
 	.string "Vunderbar!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_1:
-# 146 "data/maps/NorthCampus_Library/scripts.pory"
+# 151 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Ah, Frau {PLAYER}!\p"
 	.string "I trust your explorations are going\n"
 	.string "vell, ja?\p"
@@ -551,7 +563,7 @@ NorthCampus_Library_ProfessorHanzneestoz_Text_1:
 	.string "Vunderbar!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_2:
-# 156 "data/maps/NorthCampus_Library/scripts.pory"
+# 161 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Ah, Herr {PLAYER}!\p"
 	.string "I see you found the {COLOR GREEN}Escape Rope!\p"
 	.string "{COLOR DARK_GRAY}Vunderbar!\n"
@@ -562,7 +574,7 @@ NorthCampus_Library_ProfessorHanzneestoz_Text_2:
 	.string "Use it visely!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_3:
-# 158 "data/maps/NorthCampus_Library/scripts.pory"
+# 163 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Ah, Frau {PLAYER}!\p"
 	.string "I see you found the {COLOR GREEN}Escape Rope!\p"
 	.string "{COLOR DARK_GRAY}Vunderbar!\n"
@@ -573,24 +585,24 @@ NorthCampus_Library_ProfessorHanzneestoz_Text_3:
 	.string "Use it visely!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_4:
-# 165 "data/maps/NorthCampus_Library/scripts.pory"
+# 170 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Now, off you go, Herr {PLAYER}!\p"
 	.string "I vill see you around, ja?\n"
 	.string "Good luck on your journey!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_5:
-# 167 "data/maps/NorthCampus_Library/scripts.pory"
+# 172 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Now, off you go, Frau {PLAYER}!\p"
 	.string "I vill see you around, ja?\n"
 	.string "Good luck on your journey!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_6:
-# 172 "data/maps/NorthCampus_Library/scripts.pory"
+# 177 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p"
 	.string "{COLOR BLUE}Back to the Lab, Again{COLOR DARK_GRAY} is now active.$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_7:
-# 183 "data/maps/NorthCampus_Library/scripts.pory"
+# 188 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Herr {PLAYER}, have you found ze rope I\n"
 	.string "asked for?\p"
 	.string "Nein!?\p"
@@ -598,7 +610,7 @@ NorthCampus_Library_ProfessorHanzneestoz_Text_7:
 	.string "retrieve it, vith haste!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_8:
-# 185 "data/maps/NorthCampus_Library/scripts.pory"
+# 190 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Frau {PLAYER}, have you found ze rope I\n"
 	.string "asked for?\p"
 	.string "Nein!?\p"
@@ -606,7 +618,7 @@ NorthCampus_Library_ProfessorHanzneestoz_Text_8:
 	.string "retrieve it, vith haste!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_9:
-# 195 "data/maps/NorthCampus_Library/scripts.pory"
+# 200 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Ahh, guten tag, Herr {PLAYER}!\p"
 	.string "You are here for the review, ja?\p"
 	.string "Vunderbar!\p"
@@ -636,7 +648,7 @@ NorthCampus_Library_ProfessorHanzneestoz_Text_9:
 	.string "Now, off you go!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_10:
-# 197 "data/maps/NorthCampus_Library/scripts.pory"
+# 202 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Ahh, guten tag, Frau {PLAYER}!\p"
 	.string "You are here for the review, ja?\p"
 	.string "Vunderbar!\p"
@@ -666,12 +678,12 @@ NorthCampus_Library_ProfessorHanzneestoz_Text_10:
 	.string "Now, off you go!$"
 
 NorthCampus_Library_ProfessorHanzneestoz_Text_11:
-# 202 "data/maps/NorthCampus_Library/scripts.pory"
+# 210 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "{COLOR BLUE}Orientation{COLOR DARK_GRAY} updated!\p"
 	.string "{COLOR BLUE}Subterranean Hunt{COLOR DARK_GRAY} is now active.$"
 
 NorthCampus_Library_Intercom_Text_0:
-# 215 "data/maps/NorthCampus_Library/scripts.pory"
+# 222 "data/maps/NorthCampus_Library/scripts.pory"
 	.string "Attention seniors.\p"
 	.string "Please report back to {COLOR GREEN}Main Hall{COLOR DARK_GRAY} to\n"
 	.string "complete your review.$"

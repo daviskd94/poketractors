@@ -41,7 +41,7 @@ Route10_Text_MarkIntro::
 # 21 "data/maps/Route10_Frlg/scripts.pory"
 	.string "Wow, you came all the way here?\n"
 # 22 "data/maps/Route10_Frlg/scripts.pory"
-	.string "Maybe you're a POKéMANIAC, too?\l"
+	.string "Maybe you're a Pokémaniac, too?\l"
 # 23 "data/maps/Route10_Frlg/scripts.pory"
 	.string "Want to see my collection?$"
 # 24 "data/maps/Route10_Frlg/scripts.pory"
@@ -57,7 +57,7 @@ Route10_Text_MarkDefeat::
 # 29 "data/maps/Route10_Frlg/scripts.pory"
 Route10_Text_MarkPostBattle::
 # 30 "data/maps/Route10_Frlg/scripts.pory"
-	.string "I have more rare POKéMON at home!$"
+	.string "I have more rare Pokémon at home!$"
 # 31 "data/maps/Route10_Frlg/scripts.pory"
 
 # 32 "data/maps/Route10_Frlg/scripts.pory"
@@ -91,7 +91,7 @@ Route10_Text_HermanIntro::
 # 46 "data/maps/Route10_Frlg/scripts.pory"
 	.string "Hi, kid!\n"
 # 47 "data/maps/Route10_Frlg/scripts.pory"
-	.string "Want to see my POKéMON?$"
+	.string "Want to see my Pokémon?$"
 # 48 "data/maps/Route10_Frlg/scripts.pory"
 
 # 49 "data/maps/Route10_Frlg/scripts.pory"
@@ -99,7 +99,7 @@ Route10_Text_HermanDefeat::
 # 50 "data/maps/Route10_Frlg/scripts.pory"
 	.string "Oh, no!\n"
 # 51 "data/maps/Route10_Frlg/scripts.pory"
-	.string "My POKéMON!$"
+	.string "My Pokémon!$"
 # 52 "data/maps/Route10_Frlg/scripts.pory"
 
 # 53 "data/maps/Route10_Frlg/scripts.pory"
@@ -113,7 +113,7 @@ Route10_Text_HermanPostBattle::
 # 57 "data/maps/Route10_Frlg/scripts.pory"
 Route10_Text_HeidiIntro::
 # 58 "data/maps/Route10_Frlg/scripts.pory"
-	.string "I've been out at a POKéMON GYM\n"
+	.string "I've been out at a Pokémon Gym\n"
 # 59 "data/maps/Route10_Frlg/scripts.pory"
 	.string "a few times.\p"
 # 60 "data/maps/Route10_Frlg/scripts.pory"
@@ -179,11 +179,11 @@ Route10_Text_CarolDefeat::
 # 90 "data/maps/Route10_Frlg/scripts.pory"
 Route10_Text_CarolPostBattle::
 # 91 "data/maps/Route10_Frlg/scripts.pory"
-	.string "The POKéMON here in the mountains\n"
+	.string "The Pokémon here in the mountains\n"
 # 92 "data/maps/Route10_Frlg/scripts.pory"
 	.string "are so chunky…\p"
 # 93 "data/maps/Route10_Frlg/scripts.pory"
-	.string "I wish there were pink POKéMON\n"
+	.string "I wish there were pink Pokémon\n"
 # 94 "data/maps/Route10_Frlg/scripts.pory"
 	.string "with a floral pattern!$"
 # 95 "data/maps/Route10_Frlg/scripts.pory"
@@ -191,18 +191,18 @@ Route10_Text_CarolPostBattle::
 # 96 "data/maps/Route10_Frlg/scripts.pory"
 Route10_Text_RockTunnelDetourToLavender::
 # 97 "data/maps/Route10_Frlg/scripts.pory"
-	.string "ROCK TUNNEL\n"
+	.string "Rock Tunnel\n"
 # 98 "data/maps/Route10_Frlg/scripts.pory"
-	.string "Detour to LAVENDER TOWN$"
+	.string "Detour to Lavender Town$"
 # 99 "data/maps/Route10_Frlg/scripts.pory"
 
 # 100 "data/maps/Route10_Frlg/scripts.pory"
 Route10_Text_RockTunnel::
 # 101 "data/maps/Route10_Frlg/scripts.pory"
-	.string "ROCK TUNNEL$"
+	.string "Rock Tunnel$"
 # 102 "data/maps/Route10_Frlg/scripts.pory"
 
 # 103 "data/maps/Route10_Frlg/scripts.pory"
 Route10_Text_PowerPlant::
 # 104 "data/maps/Route10_Frlg/scripts.pory"
-	.string "POWER PLANT$"
+	.string "Power Plant$"

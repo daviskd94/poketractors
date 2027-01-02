@@ -59,9 +59,9 @@ CeladonCity_PokemonCenter_1F_EventScript_Youngster::
 # 30 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
 CeladonCity_PokemonCenter_1F_Text_PokeFluteAwakensSleepingMons::
 # 31 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "A POKé FLUTE awakens sleeping\n"
+	.string "A Poké Flute awakens sleeping\n"
 # 32 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "POKéMON. You know that.\p"
+	.string "Pokémon. You know that.\p"
 # 33 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "It does so with a sound that only\n"
 # 34 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
@@ -71,7 +71,7 @@ CeladonCity_PokemonCenter_1F_Text_PokeFluteAwakensSleepingMons::
 # 36 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
 CeladonCity_PokemonCenter_1F_Text_RodeHereFromFuchsia::
 # 37 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "I rode here from FUCHSIA.\p"
+	.string "I rode here from Fuchsia.\p"
 # 38 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "It's an uphill ride on CYCLING\n"
 # 39 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
@@ -81,6 +81,6 @@ CeladonCity_PokemonCenter_1F_Text_RodeHereFromFuchsia::
 # 41 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
 CeladonCity_PokemonCenter_1F_Text_GoToCyclingRoadIfIHadBike::
 # 42 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "If I had a BIKE, I would go to\n"
+	.string "If I had a Bike, I would go to\n"
 # 43 "data/maps/CeladonCity_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "CYCLING ROAD!$"
+	.string "Cycling Road!$"

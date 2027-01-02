@@ -61,9 +61,9 @@ PacifidlogTown_EventScript_TownSign::
 # 31 "data/maps/PacifidlogTown/scripts.pory"
 PacifidlogTown_Text_FastRunningCurrent:
 # 32 "data/maps/PacifidlogTown/scripts.pory"
-	.string "The sea between PACIFIDLOG and\n"
+	.string "The sea between Pacifidlog and\n"
 # 33 "data/maps/PacifidlogTown/scripts.pory"
-	.string "SLATEPORT has a fast-running tide.\p"
+	.string "Slateport has a fast-running tide.\p"
 # 34 "data/maps/PacifidlogTown/scripts.pory"
 	.string "If you decide to SURF, you could end\n"
 # 35 "data/maps/PacifidlogTown/scripts.pory"
@@ -83,7 +83,7 @@ PacifidlogTown_Text_NeatHousesOnWater:
 # 42 "data/maps/PacifidlogTown/scripts.pory"
 PacifidlogTown_Text_SkyPillarTooScary:
 # 43 "data/maps/PacifidlogTown/scripts.pory"
-	.string "The SKY PILLAR?\p"
+	.string "The Sky Pillar?\p"
 # 44 "data/maps/PacifidlogTown/scripts.pory"
 	.string "…Oh, you must mean that tall, tall\n"
 # 45 "data/maps/PacifidlogTown/scripts.pory"
@@ -93,7 +93,7 @@ PacifidlogTown_Text_SkyPillarTooScary:
 # 47 "data/maps/PacifidlogTown/scripts.pory"
 	.string "It's too scary to get up that high.\p"
 # 48 "data/maps/PacifidlogTown/scripts.pory"
-	.string "Life at sea level in PACIFIDLOG,\n"
+	.string "Life at sea level in Pacifidlog,\n"
 # 49 "data/maps/PacifidlogTown/scripts.pory"
 	.string "that suits me fine.$"
 # 50 "data/maps/PacifidlogTown/scripts.pory"
@@ -101,7 +101,7 @@ PacifidlogTown_Text_SkyPillarTooScary:
 # 51 "data/maps/PacifidlogTown/scripts.pory"
 PacifidlogTown_Text_TownSign:
 # 52 "data/maps/PacifidlogTown/scripts.pory"
-	.string "PACIFIDLOG TOWN\p"
+	.string "Pacifidlog Town\p"
 # 53 "data/maps/PacifidlogTown/scripts.pory"
 	.string "“Where the morning sun smiles upon\n"
 # 54 "data/maps/PacifidlogTown/scripts.pory"

@@ -61,7 +61,7 @@ FiveIsland_PokemonCenter_1F_Text_YoureOnQuestToCatchEveryMon::
 # 31 "data/maps/FiveIsland_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "You're on a quest to catch every\n"
 # 32 "data/maps/FiveIsland_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "single kind of POKéMON?\p"
+	.string "single kind of Pokémon?\p"
 # 33 "data/maps/FiveIsland_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "…How incredible. Please tell me if\n"
 # 34 "data/maps/FiveIsland_PokemonCenter_1F_Frlg/scripts.pory"

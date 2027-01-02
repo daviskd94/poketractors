@@ -93,7 +93,7 @@ Route110_TrickHousePuzzle4_Text_CoraPostBattle:
 # 47 "data/maps/Route110_TrickHousePuzzle4/scripts.pory"
 	.string "Wouldn't you agree? You would go\n"
 # 48 "data/maps/Route110_TrickHousePuzzle4/scripts.pory"
-	.string "anywhere if TRAINERS were there.$"
+	.string "anywhere if Trainers were there.$"
 # 49 "data/maps/Route110_TrickHousePuzzle4/scripts.pory"
 
 # 50 "data/maps/Route110_TrickHousePuzzle4/scripts.pory"
@@ -123,7 +123,7 @@ Route110_TrickHousePuzzle4_Text_YujiPostBattle:
 # 62 "data/maps/Route110_TrickHousePuzzle4/scripts.pory"
 Route110_TrickHousePuzzle4_Text_PaulaIntro:
 # 63 "data/maps/Route110_TrickHousePuzzle4/scripts.pory"
-	.string "The TRICK HOUSE is getting trickier,\n"
+	.string "The Trick House is getting trickier,\n"
 # 64 "data/maps/Route110_TrickHousePuzzle4/scripts.pory"
 	.string "isn't it?$"
 # 65 "data/maps/Route110_TrickHousePuzzle4/scripts.pory"

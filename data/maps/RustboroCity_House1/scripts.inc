@@ -67,7 +67,7 @@ RustboroCity_House1_EventScript_Hiker::
 # 34 "data/maps/RustboroCity_House1/scripts.pory"
 RustboroCity_House1_Text_IllTradeIfYouWant:
 # 35 "data/maps/RustboroCity_House1/scripts.pory"
-	.string "Huh? My POKéMON is cute?\n"
+	.string "Huh? My Pokémon is cute?\n"
 # 36 "data/maps/RustboroCity_House1/scripts.pory"
 	.string "Sure, I knew that.\p"
 # 37 "data/maps/RustboroCity_House1/scripts.pory"
@@ -85,7 +85,7 @@ RustboroCity_House1_Text_PleaseBeGoodToMyPokemon:
 # 43 "data/maps/RustboroCity_House1/scripts.pory"
 	.string "Eheheh…\n"
 # 44 "data/maps/RustboroCity_House1/scripts.pory"
-	.string "Please be good to my POKéMON.$"
+	.string "Please be good to my Pokémon.$"
 # 45 "data/maps/RustboroCity_House1/scripts.pory"
 
 # 46 "data/maps/RustboroCity_House1/scripts.pory"
@@ -101,13 +101,13 @@ RustboroCity_House1_Text_YouDontWantToThatsOkay:
 # 51 "data/maps/RustboroCity_House1/scripts.pory"
 	.string "Oh, if you don't want to, that's okay.\n"
 # 52 "data/maps/RustboroCity_House1/scripts.pory"
-	.string "But my POKéMON is cute, you know…$"
+	.string "But my Pokémon is cute, you know…$"
 # 53 "data/maps/RustboroCity_House1/scripts.pory"
 
 # 54 "data/maps/RustboroCity_House1/scripts.pory"
 RustboroCity_House1_Text_AnyPokemonCanBeCute:
 # 55 "data/maps/RustboroCity_House1/scripts.pory"
-	.string "Any POKéMON can be cute if you raise\n"
+	.string "Any Pokémon can be cute if you raise\n"
 # 56 "data/maps/RustboroCity_House1/scripts.pory"
 	.string "it with care and kindness.$"
 # 57 "data/maps/RustboroCity_House1/scripts.pory"
@@ -117,7 +117,7 @@ RustboroCity_House1_Text_AllSortsOfPlaces:
 # 59 "data/maps/RustboroCity_House1/scripts.pory"
 	.string "In all sorts of places, there are all\n"
 # 60 "data/maps/RustboroCity_House1/scripts.pory"
-	.string "sorts of POKéMON and people.\p"
+	.string "sorts of Pokémon and people.\p"
 # 61 "data/maps/RustboroCity_House1/scripts.pory"
 	.string "I find that fascinating, so I go to all\n"
 # 62 "data/maps/RustboroCity_House1/scripts.pory"

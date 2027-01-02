@@ -261,6 +261,6 @@ Route23_EventScript_VictoryRoadGateSign::
 # 131 "data/maps/Route23_Frlg/scripts.pory"
 Route23_Text_VictoryRoadGateSign::
 # 132 "data/maps/Route23_Frlg/scripts.pory"
-	.string "VICTORY ROAD GATE -\n"
+	.string "Victory Road GATE -\n"
 # 133 "data/maps/Route23_Frlg/scripts.pory"
-	.string "POKéMON LEAGUE$"
+	.string "Pokémon League$"

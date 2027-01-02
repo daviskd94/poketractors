@@ -95,7 +95,7 @@ CeladonCity_Restaurant_Text_TakingBreakRightNow::
 # 48 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
 CeladonCity_Restaurant_Text_OftenGoToDrugstore::
 # 49 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
-	.string "My POKéMON are weak, so I often\n"
+	.string "My Pokémon are weak, so I often\n"
 # 50 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
 	.string "have to go to the DRUGSTORE.$"
 # 51 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
@@ -105,7 +105,7 @@ CeladonCity_Restaurant_Text_PsstBasementUnderGameCorner::
 # 53 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
 	.string "Psst! There's a basement under the\n"
 # 54 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
-	.string "GAME CORNER, I hear.$"
+	.string "Game Corner, I hear.$"
 # 55 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
 
 # 56 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
@@ -137,7 +137,7 @@ CeladonCity_Restaurant_Text_TakeThisImBusted::
 # 69 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
 CeladonCity_Restaurant_Text_ReceivedCoinCaseFromMan::
 # 70 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
-	.string "{PLAYER} received a COIN CASE\n"
+	.string "{PLAYER} received a Coin Case\n"
 # 71 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"
 	.string "from the man.$"
 # 72 "data/maps/CeladonCity_Restaurant_Frlg/scripts.pory"

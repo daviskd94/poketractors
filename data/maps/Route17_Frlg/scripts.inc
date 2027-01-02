@@ -73,7 +73,7 @@ Route17_Text_RaulPostBattle::
 # 37 "data/maps/Route17_Frlg/scripts.pory"
 	.string "You can find good stuff lying\n"
 # 38 "data/maps/Route17_Frlg/scripts.pory"
-	.string "around on CYCLING ROAD.\p"
+	.string "around on Cycling Road.\p"
 # 39 "data/maps/Route17_Frlg/scripts.pory"
 	.string "There's good money in picking them\n"
 # 40 "data/maps/Route17_Frlg/scripts.pory"
@@ -105,7 +105,7 @@ Route17_Text_IsaiahPostBattle::
 # 53 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_VirgilIntro::
 # 54 "data/maps/Route17_Frlg/scripts.pory"
-	.string "You heading to FUCHSIA?$"
+	.string "You heading to Fuchsia?$"
 # 55 "data/maps/Route17_Frlg/scripts.pory"
 
 # 56 "data/maps/Route17_Frlg/scripts.pory"
@@ -143,7 +143,7 @@ Route17_Text_BillyPostBattle::
 # 72 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_NikolasIntro::
 # 73 "data/maps/Route17_Frlg/scripts.pory"
-	.string "Let VOLTORB electrify you!$"
+	.string "Let Voltorb electrify you!$"
 # 74 "data/maps/Route17_Frlg/scripts.pory"
 
 # 75 "data/maps/Route17_Frlg/scripts.pory"
@@ -155,15 +155,15 @@ Route17_Text_NikolasDefeat::
 # 78 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_NikolasPostBattle::
 # 79 "data/maps/Route17_Frlg/scripts.pory"
-	.string "I got my VOLTORB at the abandoned\n"
+	.string "I got my Voltorb at the abandoned\n"
 # 80 "data/maps/Route17_Frlg/scripts.pory"
-	.string "POWER PLANT.$"
+	.string "Power Plant.$"
 # 81 "data/maps/Route17_Frlg/scripts.pory"
 
 # 82 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_ZeekIntro::
 # 83 "data/maps/Route17_Frlg/scripts.pory"
-	.string "I leveled up my POKéMON, but it\n"
+	.string "I leveled up my Pokémon, but it\n"
 # 84 "data/maps/Route17_Frlg/scripts.pory"
 	.string "won't evolve. Why?$"
 # 85 "data/maps/Route17_Frlg/scripts.pory"
@@ -177,7 +177,7 @@ Route17_Text_ZeekDefeat::
 # 89 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_ZeekPostBattle::
 # 90 "data/maps/Route17_Frlg/scripts.pory"
-	.string "Maybe some POKéMON need element\n"
+	.string "Maybe some Pokémon need element\n"
 # 91 "data/maps/Route17_Frlg/scripts.pory"
 	.string "STONES to evolve.$"
 # 92 "data/maps/Route17_Frlg/scripts.pory"
@@ -223,7 +223,7 @@ Route17_Text_CoreyPostBattle::
 # 112 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_JaxonIntro::
 # 113 "data/maps/Route17_Frlg/scripts.pory"
-	.string "Nice BIKE!\n"
+	.string "Nice Bike!\n"
 # 114 "data/maps/Route17_Frlg/scripts.pory"
 	.string "How's it handle?$"
 # 115 "data/maps/Route17_Frlg/scripts.pory"
@@ -271,11 +271,11 @@ Route17_Text_WatchOutForDiscardedItems::
 # 136 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_SameSpeciesGrowDifferentRates::
 # 137 "data/maps/Route17_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 138 "data/maps/Route17_Frlg/scripts.pory"
-	.string "All POKéMON are unique.\p"
+	.string "All Pokémon are unique.\p"
 # 139 "data/maps/Route17_Frlg/scripts.pory"
-	.string "Even POKéMON of the same species\n"
+	.string "Even Pokémon of the same species\n"
 # 140 "data/maps/Route17_Frlg/scripts.pory"
 	.string "and level grow at different rates.$"
 # 141 "data/maps/Route17_Frlg/scripts.pory"
@@ -283,7 +283,7 @@ Route17_Text_SameSpeciesGrowDifferentRates::
 # 142 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_PressBToStayInPlace::
 # 143 "data/maps/Route17_Frlg/scripts.pory"
-	.string "TRAINER TIPS\p"
+	.string "Trainer Tips\p"
 # 144 "data/maps/Route17_Frlg/scripts.pory"
 	.string "Press the B Button to stay in place\n"
 # 145 "data/maps/Route17_Frlg/scripts.pory"
@@ -293,9 +293,9 @@ Route17_Text_PressBToStayInPlace::
 # 147 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_RouteSign::
 # 148 "data/maps/Route17_Frlg/scripts.pory"
-	.string "ROUTE 17\n"
+	.string "Route 17\n"
 # 149 "data/maps/Route17_Frlg/scripts.pory"
-	.string "CELADON CITY - FUCHSIA CITY$"
+	.string "Celadon City - Fuchsia City$"
 # 150 "data/maps/Route17_Frlg/scripts.pory"
 
 # 151 "data/maps/Route17_Frlg/scripts.pory"
@@ -303,14 +303,14 @@ Route17_Text_DontThrowGameThrowBalls::
 # 152 "data/maps/Route17_Frlg/scripts.pory"
 	.string "It's a notice!\p"
 # 153 "data/maps/Route17_Frlg/scripts.pory"
-	.string "Don't throw the game, throw POKé\n"
+	.string "Don't throw the game, throw Poké\n"
 # 154 "data/maps/Route17_Frlg/scripts.pory"
-	.string "BALLS instead!$"
+	.string "Balls instead!$"
 # 155 "data/maps/Route17_Frlg/scripts.pory"
 
 # 156 "data/maps/Route17_Frlg/scripts.pory"
 Route17_Text_CyclingRoadSign::
 # 157 "data/maps/Route17_Frlg/scripts.pory"
-	.string "CYCLING ROAD\n"
+	.string "Cycling Road\n"
 # 158 "data/maps/Route17_Frlg/scripts.pory"
 	.string "Slope ends here!$"

@@ -769,7 +769,7 @@ ThreeIsland_EventScript_Biker6::
 # 385 "data/maps/ThreeIsland_Frlg/scripts.pory"
 ThreeIsland_Text_IslandSign::
 # 386 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "THREE ISLAND\n"
+	.string "Three Island\n"
 # 387 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "Kin Island of Family Bonding$"
 # 388 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -793,7 +793,7 @@ ThreeIsland_Text_GoBackToKanto::
 # 397 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "We're asking you to go back to\n"
 # 398 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "KANTO!$"
+	.string "Kanto!$"
 # 399 "data/maps/ThreeIsland_Frlg/scripts.pory"
 
 # 400 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -829,7 +829,7 @@ ThreeIsland_Text_AreYouBossGoBackToKanto::
 # 415 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "Are you the boss?\n"
 # 416 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "Go back to KANTO right now!$"
+	.string "Go back to Kanto right now!$"
 # 417 "data/maps/ThreeIsland_Frlg/scripts.pory"
 
 # 418 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -931,7 +931,7 @@ ThreeIsland_Text_Biker1PostBattle::
 # 466 "data/maps/ThreeIsland_Frlg/scripts.pory"
 ThreeIsland_Text_Biker2Intro::
 # 467 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "Aren't you from KANTO?\n"
+	.string "Aren't you from Kanto?\n"
 # 468 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "You should be on our side!$"
 # 469 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -1019,7 +1019,7 @@ ThreeIsland_Text_ThankYouOhYourMonGotHurt::
 # 510 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "nothing but bad trouble.\p"
 # 511 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "Oh, look, your POKéMON got hurt\n"
+	.string "Oh, look, your Pokémon got hurt\n"
 # 512 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "on my account.$"
 # 513 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -1029,7 +1029,7 @@ ThreeIsland_Text_GivenFullRestore::
 # 515 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "{PLAYER} was given\n"
 # 516 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "a FULL RESTORE.$"
+	.string "a Full Restore.$"
 # 517 "data/maps/ThreeIsland_Frlg/scripts.pory"
 
 # 518 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -1037,7 +1037,7 @@ ThreeIsland_Text_OhYourBagIsFull::
 # 519 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "Oh?\n"
 # 520 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "Your BAG is full.$"
+	.string "Your Bag is full.$"
 # 521 "data/maps/ThreeIsland_Frlg/scripts.pory"
 
 # 522 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -1045,7 +1045,7 @@ ThreeIsland_Text_YouveGotImpressiveMons::
 # 523 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "You've got seriously impressive\n"
 # 524 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "POKéMON with you.$"
+	.string "Pokémon with you.$"
 # 525 "data/maps/ThreeIsland_Frlg/scripts.pory"
 
 # 526 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -1061,9 +1061,9 @@ ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
 # 531 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "…I beg your pardon?\n"
 # 532 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "You're looking for LOSTELLE?\p"
+	.string "You're looking for Lostelle?\p"
 # 533 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "LOSTELLE went off towards BOND\n"
+	.string "Lostelle went off towards BOND\n"
 # 534 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "BRIDGE a while ago.$"
 # 535 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -1071,7 +1071,7 @@ ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
 # 536 "data/maps/ThreeIsland_Frlg/scripts.pory"
 ThreeIsland_Text_WouldntWantToSeeBikersHereAgain::
 # 537 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "THREE ISLAND is actually the most\n"
+	.string "Three Island is actually the most\n"
 # 538 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "populous of the islands here.\p"
 # 539 "data/maps/ThreeIsland_Frlg/scripts.pory"
@@ -1085,16 +1085,16 @@ ThreeIsland_Text_WouldntWantToSeeBikersHereAgain::
 # 543 "data/maps/ThreeIsland_Frlg/scripts.pory"
 ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
 # 544 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "I'm going to train my DODUO in the\n"
+	.string "I'm going to train my Doduo in the\n"
 # 545 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "BERRY FOREST.\p"
+	.string "Berry Forest.\p"
 # 546 "data/maps/ThreeIsland_Frlg/scripts.pory"
 	.string "When it evolves, I'm going to play\n"
 # 547 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "a game on TWO ISLAND.$"
+	.string "a game on Two Island.$"
 # 548 "data/maps/ThreeIsland_Frlg/scripts.pory"
 
 # 549 "data/maps/ThreeIsland_Frlg/scripts.pory"
 ThreeIsland_Text_Doduo::
 # 550 "data/maps/ThreeIsland_Frlg/scripts.pory"
-	.string "DODUO: Gigiih!$"
+	.string "Doduo: Gigiih!$"

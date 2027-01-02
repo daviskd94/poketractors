@@ -27,7 +27,7 @@ SootopolisCity_House5_Text_SootopolisMtPyreConnection:
 # 14 "data/maps/SootopolisCity_House5/scripts.pory"
 	.string "There appears to be some connection\n"
 # 15 "data/maps/SootopolisCity_House5/scripts.pory"
-	.string "between SOOTOPOLIS and MT. PYRE.\p"
+	.string "between Sootopolis and Mt. Pyre.\p"
 # 16 "data/maps/SootopolisCity_House5/scripts.pory"
 	.string "My friends and I did some research on\n"
 # 17 "data/maps/SootopolisCity_House5/scripts.pory"

@@ -131,6 +131,6 @@ SilphCo_10F_Text_KeepMeCryingASecret::
 # 66 "data/maps/SilphCo_10F_Frlg/scripts.pory"
 SilphCo_10F_Text_FloorSign::
 # 67 "data/maps/SilphCo_10F_Frlg/scripts.pory"
-	.string "SILPH CO. HEAD OFFICE\n"
+	.string "Silph Co. HEAD Office\n"
 # 68 "data/maps/SilphCo_10F_Frlg/scripts.pory"
 	.string "10F$"

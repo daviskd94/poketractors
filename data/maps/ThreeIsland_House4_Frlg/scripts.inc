@@ -27,7 +27,7 @@ ThreeIsland_House4_Text_GhostsInBerryForest::
 # 14 "data/maps/ThreeIsland_House4_Frlg/scripts.pory"
 	.string "You must never, ever go out to\n"
 # 15 "data/maps/ThreeIsland_House4_Frlg/scripts.pory"
-	.string "the BERRY FOREST alone.\p"
+	.string "the Berry Forest alone.\p"
 # 16 "data/maps/ThreeIsland_House4_Frlg/scripts.pory"
 	.string "Why?\n"
 # 17 "data/maps/ThreeIsland_House4_Frlg/scripts.pory"

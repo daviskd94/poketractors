@@ -33,7 +33,7 @@ ThreeIsland_House1_EventScript_DisplayCase::
 # 17 "data/maps/ThreeIsland_House1_Frlg/scripts.pory"
 ThreeIsland_House1_Text_YoureAlwaysSoCool::
 # 18 "data/maps/ThreeIsland_House1_Frlg/scripts.pory"
-	.string "LOSTELLE: Hi, {PLAYER}!\n"
+	.string "Lostelle: Hi, {PLAYER}!\n"
 # 19 "data/maps/ThreeIsland_House1_Frlg/scripts.pory"
 	.string "You're always so cool!\p"
 # 20 "data/maps/ThreeIsland_House1_Frlg/scripts.pory"

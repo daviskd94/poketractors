@@ -19,7 +19,7 @@ SSAnne_B1F_Room2_EventScript_Huey::
 # 10 "data/maps/SSAnne_B1F_Room2_Frlg/scripts.pory"
 SSAnne_B1F_Room2_Text_HueyIntro::
 # 11 "data/maps/SSAnne_B1F_Room2_Frlg/scripts.pory"
-	.string "Even us sailors have POKéMON, too!$"
+	.string "Even us sailors have Pokémon, too!$"
 # 12 "data/maps/SSAnne_B1F_Room2_Frlg/scripts.pory"
 
 # 13 "data/maps/SSAnne_B1F_Room2_Frlg/scripts.pory"
@@ -31,6 +31,6 @@ SSAnne_B1F_Room2_Text_HueyDefeat::
 # 16 "data/maps/SSAnne_B1F_Room2_Frlg/scripts.pory"
 SSAnne_B1F_Room2_Text_HueyPostBattle::
 # 17 "data/maps/SSAnne_B1F_Room2_Frlg/scripts.pory"
-	.string "We caught all our POKéMON while\n"
+	.string "We caught all our Pokémon while\n"
 # 18 "data/maps/SSAnne_B1F_Room2_Frlg/scripts.pory"
 	.string "we were out at sea.$"

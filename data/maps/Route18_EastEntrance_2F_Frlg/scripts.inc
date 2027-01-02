@@ -97,7 +97,7 @@ Route18_EastEntrance_2F_Text_PalletTownInWest::
 # 49 "data/maps/Route18_EastEntrance_2F_Frlg/scripts.pory"
 	.string "to show…\p"
 # 50 "data/maps/Route18_EastEntrance_2F_Frlg/scripts.pory"
-	.string "PALLET TOWN is in the west.$"
+	.string "Pallet Town is in the west.$"
 # 51 "data/maps/Route18_EastEntrance_2F_Frlg/scripts.pory"
 
 # 52 "data/maps/Route18_EastEntrance_2F_Frlg/scripts.pory"

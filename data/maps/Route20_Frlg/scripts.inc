@@ -83,7 +83,7 @@ Route20_Text_BarryDefeat::
 # 42 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_BarryPostBattle::
 # 43 "data/maps/Route20_Frlg/scripts.pory"
-	.string "I wish I could ride my POKéMON.\n"
+	.string "I wish I could ride my Pokémon.\n"
 # 44 "data/maps/Route20_Frlg/scripts.pory"
 	.string "I bet you're not tired.$"
 # 45 "data/maps/Route20_Frlg/scripts.pory"
@@ -167,13 +167,13 @@ Route20_Text_DeanPostBattle::
 # 84 "data/maps/Route20_Frlg/scripts.pory"
 	.string "I should've been buffing up my\n"
 # 85 "data/maps/Route20_Frlg/scripts.pory"
-	.string "POKéMON, not me!$"
+	.string "Pokémon, not me!$"
 # 86 "data/maps/Route20_Frlg/scripts.pory"
 
 # 87 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_DarrinIntro::
 # 88 "data/maps/Route20_Frlg/scripts.pory"
-	.string "Why are you riding a POKéMON?\n"
+	.string "Why are you riding a Pokémon?\n"
 # 89 "data/maps/Route20_Frlg/scripts.pory"
 	.string "Can't you swim?$"
 # 90 "data/maps/Route20_Frlg/scripts.pory"
@@ -189,13 +189,13 @@ Route20_Text_DarrinDefeat::
 # 95 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_DarrinPostBattle::
 # 96 "data/maps/Route20_Frlg/scripts.pory"
-	.string "Riding a POKéMON sure looks fun!$"
+	.string "Riding a Pokémon sure looks fun!$"
 # 97 "data/maps/Route20_Frlg/scripts.pory"
 
 # 98 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_RogerIntro::
 # 99 "data/maps/Route20_Frlg/scripts.pory"
-	.string "I rode my bird POKéMON here.$"
+	.string "I rode my bird Pokémon here.$"
 # 100 "data/maps/Route20_Frlg/scripts.pory"
 
 # 101 "data/maps/Route20_Frlg/scripts.pory"
@@ -233,13 +233,13 @@ Route20_Text_NoraPostBattle::
 # 117 "data/maps/Route20_Frlg/scripts.pory"
 	.string "Will my pearls grow bigger inside\n"
 # 118 "data/maps/Route20_Frlg/scripts.pory"
-	.string "CLOYSTER?$"
+	.string "Cloyster?$"
 # 119 "data/maps/Route20_Frlg/scripts.pory"
 
 # 120 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_MissyIntro::
 # 121 "data/maps/Route20_Frlg/scripts.pory"
-	.string "I swam here from CINNABAR ISLAND.\n"
+	.string "I swam here from Cinnabar Island.\n"
 # 122 "data/maps/Route20_Frlg/scripts.pory"
 	.string "It wasn't easy, I tell you.$"
 # 123 "data/maps/Route20_Frlg/scripts.pory"
@@ -253,11 +253,11 @@ Route20_Text_MissyDefeat::
 # 127 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_MissyPostBattle::
 # 128 "data/maps/Route20_Frlg/scripts.pory"
-	.string "POKéMON have taken over an\n"
+	.string "Pokémon have taken over an\n"
 # 129 "data/maps/Route20_Frlg/scripts.pory"
-	.string "abandoned mansion on CINNABAR.\p"
+	.string "abandoned mansion on Cinnabar.\p"
 # 130 "data/maps/Route20_Frlg/scripts.pory"
-	.string "They call it the POKéMON MANSION\n"
+	.string "They call it the Pokémon Mansion\n"
 # 131 "data/maps/Route20_Frlg/scripts.pory"
 	.string "now.$"
 # 132 "data/maps/Route20_Frlg/scripts.pory"
@@ -265,9 +265,9 @@ Route20_Text_MissyPostBattle::
 # 133 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_MelissaIntro::
 # 134 "data/maps/Route20_Frlg/scripts.pory"
-	.string "CINNABAR, in the west, has a LAB\n"
+	.string "Cinnabar, in the west, has a lab\n"
 # 135 "data/maps/Route20_Frlg/scripts.pory"
-	.string "for POKéMON.\p"
+	.string "for Pokémon.\p"
 # 136 "data/maps/Route20_Frlg/scripts.pory"
 	.string "My daddy works there.$"
 # 137 "data/maps/Route20_Frlg/scripts.pory"
@@ -283,7 +283,7 @@ Route20_Text_MelissaDefeat::
 # 142 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_MelissaPostBattle::
 # 143 "data/maps/Route20_Frlg/scripts.pory"
-	.string "CINNABAR is a volcanic island.\p"
+	.string "Cinnabar is a volcanic island.\p"
 # 144 "data/maps/Route20_Frlg/scripts.pory"
 	.string "I heard it rose out of the sea\n"
 # 145 "data/maps/Route20_Frlg/scripts.pory"
@@ -293,16 +293,16 @@ Route20_Text_MelissaPostBattle::
 # 147 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_SeafoamIslands::
 # 148 "data/maps/Route20_Frlg/scripts.pory"
-	.string "SEAFOAM ISLANDS$"
+	.string "Seafoam Islands$"
 # 149 "data/maps/Route20_Frlg/scripts.pory"
 
 # 150 "data/maps/Route20_Frlg/scripts.pory"
 Route20_Text_MistyTrainsHere::
 # 151 "data/maps/Route20_Frlg/scripts.pory"
-	.string "Strong TRAINERS and WATER POKéMON\n"
+	.string "Strong Trainers and WATER Pokémon\n"
 # 152 "data/maps/Route20_Frlg/scripts.pory"
 	.string "are common sights in these parts.\p"
 # 153 "data/maps/Route20_Frlg/scripts.pory"
-	.string "They say that MISTY of the\n"
+	.string "They say that Misty of the\n"
 # 154 "data/maps/Route20_Frlg/scripts.pory"
-	.string "CERULEAN GYM trains here.$"
+	.string "Cerulean Gym trains here.$"

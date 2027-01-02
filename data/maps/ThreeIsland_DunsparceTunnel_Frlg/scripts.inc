@@ -117,7 +117,7 @@ ThreeIsland_DunsparceTunnel_Text_ProspectingForGold::
 # 59 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
 	.string "When I strike it rich, I'm buying\n"
 # 60 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
-	.string "a house in KANTO.$"
+	.string "a house in Kanto.$"
 # 61 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
 
 # 62 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
@@ -143,7 +143,7 @@ ThreeIsland_DunsparceTunnel_Text_StruckGoldThisIsForYou::
 # 72 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
 ThreeIsland_DunsparceTunnel_Text_ThatsANugget::
 # 73 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
-	.string "That's a NUGGET!\p"
+	.string "That's a Nugget!\p"
 # 74 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
 	.string "I can't give you any nuggets of\n"
 # 75 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
@@ -153,6 +153,6 @@ ThreeIsland_DunsparceTunnel_Text_ThatsANugget::
 # 77 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
 ThreeIsland_DunsparceTunnel_Text_WhoopsBagCrammedFull::
 # 78 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
-	.string "Whoops, your BAG is crammed full!\n"
+	.string "Whoops, your Bag is crammed full!\n"
 # 79 "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.pory"
 	.string "I'll give this to you later.$"

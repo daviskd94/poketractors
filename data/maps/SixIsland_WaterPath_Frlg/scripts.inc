@@ -45,7 +45,7 @@ SixIsland_WaterPath_Text_RosePostBattle::
 # 23 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "there, but…\p"
 # 24 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "There are lots of BUG POKéMON.\n"
+	.string "There are lots of BUG Pokémon.\n"
 # 25 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "They scare me a little.$"
 # 26 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -93,7 +93,7 @@ SixIsland_WaterPath_Text_SamirPostBattle::
 # 47 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "I couldn't lift the stigma of being\n"
 # 48 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "a SWIMMER…$"
+	.string "a Swimmer…$"
 # 49 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 
 # 50 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -115,7 +115,7 @@ SixIsland_WaterPath_Text_DenisePostBattle::
 # 58 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "When I can't be with my boyfriend,\n"
 # 59 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "I spend time with the POKéMON he\l"
+	.string "I spend time with the Pokémon he\l"
 # 60 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "gave me.$"
 # 61 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -147,7 +147,7 @@ SixIsland_WaterPath_Text_EarlPostBattle::
 # 74 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 SixIsland_WaterPath_Text_MiuIntro::
 # 75 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "MIU: Hello, POKéMON!\n"
+	.string "Miu: Hello, Pokémon!\n"
 # 76 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "It's time to play!$"
 # 77 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -155,7 +155,7 @@ SixIsland_WaterPath_Text_MiuIntro::
 # 78 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 SixIsland_WaterPath_Text_MiuDefeat::
 # 79 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "MIU: Oh, no!\n"
+	.string "Miu: Oh, no!\n"
 # 80 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "Mommy!$"
 # 81 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -163,7 +163,7 @@ SixIsland_WaterPath_Text_MiuDefeat::
 # 82 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 SixIsland_WaterPath_Text_MiuPostBattle::
 # 83 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "MIU: It makes me all sad inside\n"
+	.string "Miu: It makes me all sad inside\n"
 # 84 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "when we lose…$"
 # 85 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -171,7 +171,7 @@ SixIsland_WaterPath_Text_MiuPostBattle::
 # 86 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 SixIsland_WaterPath_Text_MiuNotEnoughMons::
 # 87 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "MIU: MIA and I are TWINS.\n"
+	.string "Miu: Mia and I are Twins.\n"
 # 88 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "We want to battle together.$"
 # 89 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -179,7 +179,7 @@ SixIsland_WaterPath_Text_MiuNotEnoughMons::
 # 90 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 SixIsland_WaterPath_Text_MiaIntro::
 # 91 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "MIA: Hello, POKéMON!\n"
+	.string "Mia: Hello, Pokémon!\n"
 # 92 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "It's time to battle!$"
 # 93 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -187,7 +187,7 @@ SixIsland_WaterPath_Text_MiaIntro::
 # 94 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 SixIsland_WaterPath_Text_MiaDefeat::
 # 95 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "MIA: You're mean!\n"
+	.string "Mia: You're mean!\n"
 # 96 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "You're bad for winning!$"
 # 97 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -195,17 +195,17 @@ SixIsland_WaterPath_Text_MiaDefeat::
 # 98 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 SixIsland_WaterPath_Text_MiaPostBattle::
 # 99 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "MIA: Ohh…\n"
+	.string "Mia: Ohh…\n"
 # 100 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "I'm sorry, my POKéMON…$"
+	.string "I'm sorry, my Pokémon…$"
 # 101 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 
 # 102 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 SixIsland_WaterPath_Text_MiaNotEnoughMons::
 # 103 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "MIA: Oh, you only have one\n"
+	.string "Mia: Oh, you only have one\n"
 # 104 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "POKéMON?\p"
+	.string "Pokémon?\p"
 # 105 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 	.string "Don't you feel lonesome?$"
 # 106 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
@@ -221,6 +221,6 @@ SixIsland_WaterPath_Text_WantedUltimateHorn::
 # 111 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
 SixIsland_WaterPath_Text_RouteSign::
 # 112 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "WATER PATH\n"
+	.string "Water Path\n"
 # 113 "data/maps/SixIsland_WaterPath_Frlg/scripts.pory"
-	.string "Leads to RUIN VALLEY$"
+	.string "Leads to Ruin Valley$"

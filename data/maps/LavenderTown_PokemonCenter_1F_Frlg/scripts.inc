@@ -59,7 +59,7 @@ LavenderTown_PokemonCenter_1F_EventScript_Youngster::
 # 30 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
 LavenderTown_PokemonCenter_1F_Text_RocketsDoAnythingForMoney::
 # 31 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "TEAM ROCKET will do anything for\n"
+	.string "Team Rocket will do anything for\n"
 # 32 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "the sake of money!\p"
 # 33 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
@@ -71,9 +71,9 @@ LavenderTown_PokemonCenter_1F_Text_RocketsDoAnythingForMoney::
 # 36 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
 LavenderTown_PokemonCenter_1F_Text_CubonesMotherKilledByRockets::
 # 37 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "I saw CUBONE's mother trying to\n"
+	.string "I saw Cubone's mother trying to\n"
 # 38 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "escape from TEAM ROCKET.\p"
+	.string "escape from Team Rocket.\p"
 # 39 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "She was killed trying to get away…$"
 # 40 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
@@ -81,7 +81,7 @@ LavenderTown_PokemonCenter_1F_Text_CubonesMotherKilledByRockets::
 # 41 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
 LavenderTown_PokemonCenter_1F_Text_PeoplePayForCuboneSkulls::
 # 42 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "You know how the CUBONE species\n"
+	.string "You know how the Cubone species\n"
 # 43 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"
 	.string "wears skulls, right?\p"
 # 44 "data/maps/LavenderTown_PokemonCenter_1F_Frlg/scripts.pory"

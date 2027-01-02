@@ -17,10 +17,10 @@ DiglettsCave_NorthEntrance_EventScript_Hiker::
 # 9 "data/maps/DiglettsCave_NorthEntrance_Frlg/scripts.pory"
 DiglettsCave_NorthEntrance_RockTunnelPitchBlack::
 # 10 "data/maps/DiglettsCave_NorthEntrance_Frlg/scripts.pory"
-	.string "I went inside ROCK TUNNEL, but it's\n"
+	.string "I went inside Rock Tunnel, but it's\n"
 # 11 "data/maps/DiglettsCave_NorthEntrance_Frlg/scripts.pory"
 	.string "pitch-black and scary in there.\p"
 # 12 "data/maps/DiglettsCave_NorthEntrance_Frlg/scripts.pory"
-	.string "If I could get a POKéMON to use\n"
+	.string "If I could get a Pokémon to use\n"
 # 13 "data/maps/DiglettsCave_NorthEntrance_Frlg/scripts.pory"
 	.string "FLASH and light it up…$"

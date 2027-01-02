@@ -37,7 +37,7 @@ SSAnne_1F_Room2_EventScript_Tyler::
 # 19 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
 SSAnne_1F_Room2_Text_TylerIntro::
 # 20 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
-	.string "I love POKéMON!\n"
+	.string "I love Pokémon!\n"
 # 21 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
 	.string "Do you?$"
 # 22 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
@@ -57,7 +57,7 @@ SSAnne_1F_Room2_Text_TylerPostBattle::
 # 29 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
 	.string "Let me be your friend, okay?\p"
 # 30 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
-	.string "Then we can trade POKéMON and\n"
+	.string "Then we can trade Pokémon and\n"
 # 31 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
 	.string "do stuff.$"
 # 32 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
@@ -65,7 +65,7 @@ SSAnne_1F_Room2_Text_TylerPostBattle::
 # 33 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
 SSAnne_1F_Room2_Text_AnnIntro::
 # 34 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
-	.string "I collected these POKéMON\n"
+	.string "I collected these Pokémon\n"
 # 35 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
 	.string "from all around the world!$"
 # 36 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
@@ -81,11 +81,11 @@ SSAnne_1F_Room2_Text_AnnDefeat::
 # 41 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
 SSAnne_1F_Room2_Text_AnnPostBattle::
 # 42 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
-	.string "You hurt my poor POKéMON!\p"
+	.string "You hurt my poor Pokémon!\p"
 # 43 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
 	.string "I demand that you heal them at a\n"
 # 44 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
-	.string "POKéMON CENTER!$"
+	.string "Pokémon Center!$"
 # 45 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"
 
 # 46 "data/maps/SSAnne_1F_Room2_Frlg/scripts.pory"

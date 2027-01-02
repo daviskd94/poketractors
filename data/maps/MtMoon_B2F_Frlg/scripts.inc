@@ -307,9 +307,9 @@ MtMoon_B2F_Text_ThenThisFossilIsMine::
 # 154 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils::
 # 155 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "Far away, on CINNABAR ISLAND,\n"
+	.string "Far away, on Cinnabar Island,\n"
 # 156 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "there's a POKéMON LAB.\p"
+	.string "there's a Pokémon Lab.\p"
 # 157 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 	.string "They do research on regenerating\n"
 # 158 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
@@ -319,11 +319,11 @@ MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils::
 # 160 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 MtMoon_B2F_Text_Grunt1Intro::
 # 161 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "We, TEAM ROCKET, shall find the\n"
+	.string "We, Team Rocket, shall find the\n"
 # 162 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 	.string "fossils!\p"
 # 163 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "Reviving POKéMON from them will\n"
+	.string "Reviving Pokémon from them will\n"
 # 164 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 	.string "earn us huge riches!$"
 # 165 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
@@ -341,13 +341,13 @@ MtMoon_B2F_Text_Grunt1PostBattle::
 # 171 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 	.string "You made me mad!\n"
 # 172 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "TEAM ROCKET will blacklist you!$"
+	.string "Team Rocket will blacklist you!$"
 # 173 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 
 # 174 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 MtMoon_B2F_Text_Grunt2Intro::
 # 175 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "We, TEAM ROCKET, are POKéMON\n"
+	.string "We, Team Rocket, are Pokémon\n"
 # 176 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 	.string "gangsters!\l"
 # 177 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
@@ -409,7 +409,7 @@ MtMoon_B2F_Text_Grunt4Defeat::
 # 205 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 MtMoon_B2F_Text_Grunt4PostBattle::
 # 206 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "POKéMON lived here long before\n"
+	.string "Pokémon lived here long before\n"
 # 207 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 	.string "people came.$"
 # 208 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
@@ -417,22 +417,22 @@ MtMoon_B2F_Text_Grunt4PostBattle::
 # 209 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 MtMoon_B2F_Text_YouWantDomeFossil::
 # 210 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "Do you want the DOME FOSSIL?$"
+	.string "Do you want the Dome Fossil?$"
 # 211 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 
 # 212 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 MtMoon_B2F_Text_YouWantHelixFossil::
 # 213 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "Do you want the HELIX FOSSIL?$"
+	.string "Do you want the Helix Fossil?$"
 # 214 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 
 # 215 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 MtMoon_B2F_Text_ObtainedHelixFossil::
 # 216 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "Obtained the HELIX FOSSIL!$"
+	.string "Obtained the Helix Fossil!$"
 # 217 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 
 # 218 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
 MtMoon_B2F_Text_ObtainedDomeFossil::
 # 219 "data/maps/MtMoon_B2F_Frlg/scripts.pory"
-	.string "Obtained the DOME FOSSIL!$"
+	.string "Obtained the Dome Fossil!$"

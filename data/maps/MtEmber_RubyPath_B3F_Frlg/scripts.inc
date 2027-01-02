@@ -29,4 +29,4 @@ MtEmber_RubyPath_B5F_EventScript_Ruby::
 # 15 "data/maps/MtEmber_RubyPath_B3F_Frlg/scripts.pory"
 MtEmber_RubyPath_B3F_Text_FoundARuby::
 # 16 "data/maps/MtEmber_RubyPath_B3F_Frlg/scripts.pory"
-	.string "{PLAYER} found a RUBY!$"
+	.string "{PLAYER} found a Ruby!$"

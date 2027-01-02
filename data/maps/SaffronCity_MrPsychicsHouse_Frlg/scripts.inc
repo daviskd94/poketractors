@@ -65,7 +65,7 @@ SaffronCity_MrPsychicsHouse_Text_ReceivedTM29FromMrPsychic::
 # 33 "data/maps/SaffronCity_MrPsychicsHouse_Frlg/scripts.pory"
 	.string "{PLAYER} received TM29\n"
 # 34 "data/maps/SaffronCity_MrPsychicsHouse_Frlg/scripts.pory"
-	.string "from MR. PSYCHIC.$"
+	.string "from Mr. PSYCHIC.$"
 # 35 "data/maps/SaffronCity_MrPsychicsHouse_Frlg/scripts.pory"
 
 # 36 "data/maps/SaffronCity_MrPsychicsHouse_Frlg/scripts.pory"

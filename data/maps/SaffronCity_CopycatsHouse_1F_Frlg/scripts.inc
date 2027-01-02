@@ -59,10 +59,10 @@ SaffronCity_CopycatsHouse_1F_Text_DaughterLikesToMimicPeople::
 # 30 "data/maps/SaffronCity_CopycatsHouse_1F_Frlg/scripts.pory"
 	.string "Her mimicry has earned her the\n"
 # 31 "data/maps/SaffronCity_CopycatsHouse_1F_Frlg/scripts.pory"
-	.string "nickname COPYCAT around here.$"
+	.string "nickname Copycat around here.$"
 # 32 "data/maps/SaffronCity_CopycatsHouse_1F_Frlg/scripts.pory"
 
 # 33 "data/maps/SaffronCity_CopycatsHouse_1F_Frlg/scripts.pory"
 SaffronCity_CopycatsHouse_1F_Text_Chansey::
 # 34 "data/maps/SaffronCity_CopycatsHouse_1F_Frlg/scripts.pory"
-	.string "CHANSEY: Chaan! Sii!$"
+	.string "Chansey: Chaan! Sii!$"

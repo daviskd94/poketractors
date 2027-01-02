@@ -309,7 +309,7 @@ SaffronCity_Dojo_Text_MasterKoichiIntro::
 # 155 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 	.string "I am the KARATE MASTER!\n"
 # 156 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
-	.string "I am the LEADER here!\p"
+	.string "I am the Leader here!\p"
 # 157 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 	.string "You wish to challenge us?\n"
 # 158 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
@@ -337,7 +337,7 @@ SaffronCity_Dojo_Text_ChoosePrizedFightingMon::
 # 169 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 	.string "In return, I will give you a prized\n"
 # 170 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
-	.string "FIGHTING POKéMON!\p"
+	.string "FIGHTING Pokémon!\p"
 # 171 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 	.string "Choose whichever one you like!$"
 # 172 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
@@ -431,7 +431,7 @@ SaffronCity_Dojo_Text_HitoshiIntro::
 # 216 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 	.string "You're trespassing in our\n"
 # 217 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
-	.string "FIGHTING DOJO!$"
+	.string "Fighting Dojo!$"
 # 218 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 
 # 219 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
@@ -455,7 +455,7 @@ SaffronCity_Dojo_Text_YouWantHitmonlee::
 # 228 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 	.string "You want the hard-kicking\n"
 # 229 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
-	.string "HITMONLEE?$"
+	.string "Hitmonlee?$"
 # 230 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 
 # 231 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
@@ -471,7 +471,7 @@ SaffronCity_Dojo_Text_YouWantHitmonchan::
 # 236 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 	.string "You want the piston-punching\n"
 # 237 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
-	.string "HITMONCHAN?$"
+	.string "Hitmonchan?$"
 # 238 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 
 # 239 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
@@ -503,4 +503,4 @@ SaffronCity_Dojo_Text_GoesAroundComesAround::
 # 252 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
 SaffronCity_Dojo_Text_FightingDojo::
 # 253 "data/maps/SaffronCity_Dojo_Frlg/scripts.pory"
-	.string "FIGHTING DOJO$"
+	.string "Fighting Dojo$"

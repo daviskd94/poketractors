@@ -691,20 +691,38 @@ s32 BattleUI_GetGimmickIndicatorXOffset(enum BattlerId battler)
     return x;
 }
 
+static u32 BattleUI_CreateWindowTriggerSprite(enum BWBattleUISpriteGraphicsType type, u16 tileTag,
+    const struct SpriteTemplate *template, s16 y, u32 subpriority)
+{
+    if (BattleUI_LoadSpritePalette(BUI_SPRITE_PAL_TEXTBOX_0, TAG_BW_WINDOW_PAL) == 0xFF)
+        return MAX_SPRITES;
+
+    BattleUI_LoadSpriteSheet(type, tileTag);
+    if (GetSpriteTileStartByTag(tileTag) == 0xFFFF)
+    {
+        TryFreeBattleHintPalettes();
+        return MAX_SPRITES;
+    }
+
+    u32 spriteId = CreateSpriteUnchecked(template, 16, y, subpriority);
+    if (spriteId == MAX_SPRITES)
+    {
+        FreeSpriteTilesByTag(tileTag);
+        TryFreeBattleHintPalettes();
+    }
+    return spriteId;
+}
+
 u32 BattleUI_CreateMoveInfoTriggerSprite(void)
 {
-    BattleUI_LoadSpriteSheet(BUI_SPRITE_GFX_MOVE_INFO_TRIGGER, MOVE_INFO_WINDOW_TAG);
-    BattleUI_LoadSpritePalette(BUI_SPRITE_PAL_TEXTBOX_0, TAG_ABILITY_POP_UP);
-
-    return CreateSprite(&sBWBattleUI_MoveInfoTriggerTemplate, 0 + 16, TILE_TO_PIXELS(14) + 16, 0);
+    return BattleUI_CreateWindowTriggerSprite(BUI_SPRITE_GFX_MOVE_INFO_TRIGGER, MOVE_INFO_WINDOW_TAG,
+        &sBWBattleUI_MoveInfoTriggerTemplate, TILE_TO_PIXELS(14) + 16, 0);
 }
 
 u32 BattleUI_CreateLastBallTriggerSprite(void)
 {
-    BattleUI_LoadSpriteSheet(BUI_SPRITE_GFX_LAST_BALL_TRIGGER, TAG_LAST_BALL_WINDOW);
-    BattleUI_LoadSpritePalette(BUI_SPRITE_PAL_TEXTBOX_0, TAG_ABILITY_POP_UP);
-
-    return CreateSprite(&sBWBattleUI_LastBallTriggerTemplate, 0 + 16, TILE_TO_PIXELS(14) + 32, 1);
+    return BattleUI_CreateWindowTriggerSprite(BUI_SPRITE_GFX_LAST_BALL_TRIGGER, TAG_LAST_BALL_WINDOW,
+        &sBWBattleUI_LastBallTriggerTemplate, TILE_TO_PIXELS(14) + 32, 1);
 }
 
 void BattleUI_SetLastBallIconAttributes(struct Sprite *sprite)

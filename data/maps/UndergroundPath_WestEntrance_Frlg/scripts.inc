@@ -17,6 +17,6 @@ UndergroundPath_WestEntrance_EventScript_BaldingMan::
 # 9 "data/maps/UndergroundPath_WestEntrance_Frlg/scripts.pory"
 UndergroundPath_WestEntrance_Text_SleepyMonNearCeladon::
 # 10 "data/maps/UndergroundPath_WestEntrance_Frlg/scripts.pory"
-	.string "I heard a sleepy POKéMON appeared\n"
+	.string "I heard a sleepy Pokémon appeared\n"
 # 11 "data/maps/UndergroundPath_WestEntrance_Frlg/scripts.pory"
-	.string "out near CELADON CITY, too.$"
+	.string "out near Celadon City, too.$"

@@ -765,7 +765,7 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_YellowFlute::
 # 383 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
 CeladonCity_GameCorner_PrizeRoom_Text_FancyThatPorygon::
 # 384 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
-	.string "I sure do fancy that PORYGON!\n"
+	.string "I sure do fancy that Porygon!\n"
 # 385 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
 	.string "But, it's hard to win at slots!$"
 # 386 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
@@ -781,13 +781,13 @@ CeladonCity_GameCorner_PrizeRoom_Text_RakedItInToday::
 # 391 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
 CeladonCity_GameCorner_PrizeRoom_Text_CoinCaseRequired::
 # 392 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
-	.string "A COIN CASE is required…$"
+	.string "A Coin Case is required…$"
 # 393 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
 
 # 394 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
 CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForPrizes::
 # 395 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
-	.string "We exchange your COINS for prizes.$"
+	.string "We exchange your Coins for prizes.$"
 # 396 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
 
 # 397 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
@@ -819,7 +819,7 @@ CeladonCity_GameCorner_PrizeRoom_Text_YouWantTM::
 # 410 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
 CeladonCity_GameCorner_PrizeRoom_Text_NeedMoreCoins::
 # 411 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
-	.string "Sorry, you'll need more COINS\n"
+	.string "Sorry, you'll need more Coins\n"
 # 412 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"
 	.string "than that.$"
 # 413 "data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.pory"

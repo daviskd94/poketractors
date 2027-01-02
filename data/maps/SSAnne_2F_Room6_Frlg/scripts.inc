@@ -25,7 +25,7 @@ SSAnne_2F_Room6_EventScript_Woman2::
 # 13 "data/maps/SSAnne_2F_Room6_Frlg/scripts.pory"
 SSAnne_2F_Room6_Text_CaptainIsAwfullySick::
 # 14 "data/maps/SSAnne_2F_Room6_Frlg/scripts.pory"
-	.string "The CAPTAIN said he's awfully sick.\n"
+	.string "The Captain said he's awfully sick.\n"
 # 15 "data/maps/SSAnne_2F_Room6_Frlg/scripts.pory"
 	.string "He was all pale.$"
 # 16 "data/maps/SSAnne_2F_Room6_Frlg/scripts.pory"

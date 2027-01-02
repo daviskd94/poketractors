@@ -67,6 +67,6 @@ SSAnne_B1F_Room4_Text_DuncanDefeat::
 # 34 "data/maps/SSAnne_B1F_Room4_Frlg/scripts.pory"
 SSAnne_B1F_Room4_Text_DuncanPostBattle::
 # 35 "data/maps/SSAnne_B1F_Room4_Frlg/scripts.pory"
-	.string "Did you see the FISHING GURU in\n"
+	.string "Did you see the Fishing Guru in\n"
 # 36 "data/maps/SSAnne_B1F_Room4_Frlg/scripts.pory"
-	.string "VERMILION CITY?$"
+	.string "Vermilion City?$"
